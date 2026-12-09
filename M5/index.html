@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="บทเรียนออนไลน์และสื่อการเรียนรู้แบบมีปฏิสัมพันธ์ วิชา วิทยาศาสตร์กายภาพ 2 (ม.5) บทที่ 1 การเคลื่อนที่และแรง พร้อมแบบจำลองเสมือนจริงและแบบทดสอบท้ายบท 20 ข้อ">
+  <title>บทที่ 1 การเคลื่อนที่และแรง | วิทยาศาสตร์กายภาพ 2 ม.5</title>
+
+  <!-- Google Fonts: Prompt, Sarabun, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- KaTeX for Beautiful LaTeX Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+
+  <!-- Project Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       SITE HEADER & NAVIGATION
+       ========================================== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="brand-wrapper">
+        <div class="brand-icon">⚡</div>
+        <div>
+          <div class="brand-title">การเคลื่อนที่และแรง</div>
+          <div class="brand-subtitle">วิทยาศาสตร์กายภาพ 2 (ม.5 เล่ม 2 บทที่ 1)</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#section-intro" class="nav-link active">บทนำ</a></li>
+          <li><a href="#section-linear-motion" class="nav-link">เคลื่อนที่แนวตรง</a></li>
+          <li><a href="#section-forces" class="nav-link">แรงและการเคลื่อนที่</a></li>
+          <li><a href="#section-motion-types" class="nav-link">การเคลื่อนที่แบบต่าง ๆ</a></li>
+          <li><a href="#section-simulations" class="nav-link">ห้องทดลองจำลอง</a></li>
+          <li><a href="#section-summary" class="nav-link">สรุป</a></li>
+          <li><a href="#section-quiz" class="nav-link">แบบทดสอบ</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="เมนู">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO BANNER & CHAPTER INTRODUCTION
+       ========================================== -->
+  <section class="hero-section" id="section-intro">
+    <div class="container hero-content">
+      <span class="hero-badge">📚 สื่อการเรียนรู้ดิจิทัล </span>
+      <span class="hero-badge">จัดทำโดย ครูสุวรรณษา เดชรักษา</span>
+      <h1 class="hero-title">บทที่ 1 การเคลื่อนที่และแรง</h1>
+      <p class="hero-subtitle">
+        เรียนรู้ปรากฏการณ์การเคลื่อนที่ในชีวิตประจำวัน ตั้งแต่รถไฟฟ้าบีทีเอส (BTS) การตกของลูกมะพร้าว การยิงลูกบาสเกตบอล
+        ไปจนถึงดาวเทียมโคจรรอบโลก ด้วยทฤษฎีทางฟิสิกส์ การทดลองเสมือนจริง และแบบทดสอบประเมินผลครบวงจร
+      </p>
+      <div class="hero-buttons">
+        <a href="#section-linear-motion" class="btn btn-primary">📖 เริ่มศึกษาเนื้อหา</a>
+        <a href="#section-simulations" class="btn btn-teal">🧪 ห้องทดลองเสมือนจริง</a>
+        <a href="#section-quiz" class="btn btn-secondary">📝 ทำแบบทดสอบ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learning Objectives -->
+  <section class="container" style="padding-top: 2.5rem;">
+    <div class="card"
+      style="background: linear-gradient(135deg, #ffffff, #f8fafc); border-left: 4px solid var(--primary);">
+      <h3 class="card-title">🎯 จุดประสงค์การเรียนรู้ประจำบท</h3>
+      <div class="three-col-grid">
+        <div class="concept-box">
+          <h4>1.1 การเคลื่อนที่แนวตรง</h4>
+          <ul style="padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-muted);">
+            <li>วิเคราะห์และแปลความหมายข้อมูลความเร็วกับเวลาเพื่ออธิบายความเร่งของวัตถุ</li>
+            <li>อธิบายการเคลื่อนที่แนวตรงและปริมาณที่เกี่ยวข้อง (ตำแหน่ง, ระยะทาง, การกระจัด, อัตราเร็ว, ความเร็ว,
+              ความเร่ง)</li>
+          </ul>
+        </div>
+        <div class="concept-box">
+          <h4>1.2 แรงและการเคลื่อนที่</h4>
+          <ul style="padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-muted);">
+            <li>อธิบายและวิเคราะห์ความสัมพันธ์ระหว่างแรง มวล และความเร่ง ($\Sigma\overset{\rightharpoonup}{F} =
+              m\overset{\rightharpoonup}{a}$)</li>
+            <li>อธิบายและแสดงการหาแรงลัพธ์จากหลายแรงในระนาบเดียวกัน (วิธีสามเหลี่ยมและสี่เหลี่ยมด้านขนาน)</li>
+            <li>อธิบายแรงกิริยาและแรงปฏิกิริยาระหว่างวัตถุคู่หนึ่ง ๆ ตามกฎข้อ 3 ของนิวตัน</li>
+          </ul>
+        </div>
+        <div class="concept-box">
+          <h4>1.3 การเคลื่อนที่แบบต่าง ๆ</h4>
+          <ul style="padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-muted);">
+            <li>อธิบายการเคลื่อนที่แบบโพรเจกไทล์ (Projectile) และความเร่งที่เกี่ยวข้อง</li>
+            <li>อธิบายการเคลื่อนที่แบบวงกลม (Circular) แรงและความเร่งสู่ศูนย์กลาง</li>
+            <li>อธิบายการเคลื่อนที่แบบสั่น (SHM / Oscillations) และตำแหน่งสมดุล</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 1.1: การเคลื่อนที่แนวตรง
+       ========================================== -->
+  <section class="content-section" id="section-linear-motion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">เนื้อหาบทเรียน หัวข้อ 1.1</span>
+        <h2 class="section-title">1.1 การเคลื่อนที่แนวตรง (Linear Motion)</h2>
+        <p class="section-desc">การเคลื่อนที่ที่ไม่ซับซ้อนในแนวแกนเดียว (1 มิติ) เช่น รถยนต์แล่นบนทางตรง
+          หรือผลไม้ตกจากต้นสู่พื้น</p>
+      </div>
+
+      <!-- 1.1.1 ตำแหน่ง ระยะทาง และการกระจัด -->
+      <div class="card">
+        <h3 class="card-title">1.1.1 ตำแหน่ง ระยะทาง และการกระจัด</h3>
+        <p>
+          เมื่อต้องการระบุว่าวัตถุใด ๆ มีการเคลื่อนที่หรือไม่ เราจำเป็นต้องกำหนด <b>จุดอ้างอิง (Reference Point)</b>
+          ขึ้นมาเปรียบเทียบเสมอ
+          เช่น การระบุตำแหน่งของรถยนต์เทียบกับต้นไม้หรือหอนาฬิกา
+          หากเวลาผ่านไปแล้วระยะห่างหรือทิศทางเทียบกับจุดอ้างอิงเปลี่ยนแปลงไป แสดงว่าวัตถุเกิดการเคลื่อนที่ (Motion)
+        </p>
+
+        <div class="two-col-grid">
+          <div class="concept-box">
+            <h4>📏 ระยะทาง (Distance: $s$)</h4>
+            <p>• คือความยาวตามแนวเส้นทางที่วัตถุเคลื่อนที่ได้จริงทั้งหมด</p>
+            <p>• เป็น <b>ปริมาณสเกลาร์ (Scalar)</b> มีเฉพาะขนาดเท่านั้น ไม่ต้องบอกทิศทาง</p>
+            <p>• หน่วยเอสไอคือ <b>เมตร ($\text{m}$)</b></p>
+          </div>
+          <div class="concept-box">
+            <h4>🧭 การกระจัด (Displacement: $\Delta\overset{\rightharpoonup}{s}$)</h4>
+            <p>• คือการเปลี่ยนแปลงตำแหน่งจากจุดเริ่มต้นตรงไปยังตำแหน่งสุดท้าย</p>
+            <p>• เป็น <b>ปริมาณเวกเตอร์ (Vector)</b> ต้องระบุทั้งขนาดและทิศทาง</p>
+            <p>• หน่วยเอสไอคือ <b>เมตร ($\text{m}$)</b></p>
+          </div>
+        </div>
+
+        <div class="example-box">
+          <div class="example-title">💡 ตัวอย่างสถานการณ์จริง: การเดินหน้าและถอยหลัง</div>
+          <p>
+            ชายคนหนึ่งเดินออกจากประตูบ้าน (จุด A) ไปยังตู้จดหมายหน้าบ้าน (จุด B) เป็นระยะทาง $3\text{ เมตร}$
+            จากนั้นเดินย้อนกลับมาทางเดิม $2\text{ เมตร}$ จนถึงจุด C:
+          </p>
+          <ul style="padding-left: 1.5rem; margin-bottom: 0.5rem;">
+            <li><b>ระยะทางที่เคลื่อนที่ได้ ($s$):</b> ความยาวจริงทั้งหมด $= 3\text{ m} + 2\text{ m} = \mathbf{5\text{
+              เมตร}}$</li>
+            <li><b>การกระจัด ($\Delta\overset{\rightharpoonup}{s}$):</b> เวกเตอร์จากจุดเริ่มต้น A ไปยังจุดสุดท้าย C $=
+              3\text{ m} - 2\text{
+              m} = \mathbf{1\text{ เมตร}}$ มีทิศไปทางขวา (หน้าบ้าน)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 1.1.2 อัตราเร็วและความเร็วของวัตถุ -->
+      <div class="card">
+        <h3 class="card-title">1.1.2 อัตราเร็วและความเร็วของวัตถุ</h3>
+        <p>
+          การเปรียบเทียบว่าวัตถุใดเคลื่อนที่ช้าหรือเร็ว
+          พิจารณาได้จากระยะทางหรือการกระจัดที่เคลื่อนที่ได้ในหนึ่งหน่วยเวลา:
+        </p>
+
+        <div class="two-col-grid">
+          <div class="formula-card">
+            <div class="formula-card-title">🏎️ สูตรอัตราเร็วเฉลี่ย (Average Speed)</div>
+            <div class="formula-display">
+              $$ v_{av} = \frac{s}{\Delta t} $$
+            </div>
+            <div class="unit-table-wrapper">
+              <table class="unit-table">
+                <thead>
+                  <tr>
+                    <th>ตัวแปร</th>
+                    <th>ความหมาย</th>
+                    <th>หน่วย SI</th>
+                    <th>สัญลักษณ์หน่วย</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$v_{av}$</td>
+                    <td>อัตราเร็วเฉลี่ย (สเกลาร์)</td>
+                    <td>เมตรต่อวินาที</td>
+                    <td><span class="unit-badge">m/s</span></td>
+                  </tr>
+                  <tr>
+                    <td>$s$</td>
+                    <td>ระยะทางตามเส้นทางจริง</td>
+                    <td>เมตร</td>
+                    <td><span class="unit-badge">m</span></td>
+                  </tr>
+                  <tr>
+                    <td>$\Delta t$</td>
+                    <td>ช่วงเวลาที่ใช้ในการเคลื่อนที่</td>
+                    <td>วินาที</td>
+                    <td><span class="unit-badge">s</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="formula-card">
+            <div class="formula-card-title">🧭 สูตรความเร็วเฉลี่ย (Average Velocity)</div>
+            <div class="formula-display">
+              $$ \overset{\rightharpoonup}{v}_{av} = \frac{\Delta\overset{\rightharpoonup}{s}}{\Delta t} $$
+            </div>
+            <div class="unit-table-wrapper">
+              <table class="unit-table">
+                <thead>
+                  <tr>
+                    <th>ตัวแปร</th>
+                    <th>ความหมาย</th>
+                    <th>หน่วย SI</th>
+                    <th>สัญลักษณ์หน่วย</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$\overset{\rightharpoonup}{v}_{av}$</td>
+                    <td>ความเร็วเฉลี่ย (เวกเตอร์)</td>
+                    <td>เมตรต่อวินาที</td>
+                    <td><span class="unit-badge">m/s</span></td>
+                  </tr>
+                  <tr>
+                    <td>$\Delta\overset{\rightharpoonup}{s}$</td>
+                    <td>การกระจัด (เวกเตอร์)</td>
+                    <td>เมตร</td>
+                    <td><span class="unit-badge">m</span></td>
+                  </tr>
+                  <tr>
+                    <td>$\Delta t$</td>
+                    <td>ช่วงเวลาที่ใช้ในการเคลื่อนที่</td>
+                    <td>วินาที</td>
+                    <td><span class="unit-badge">s</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <div class="note-box-title">📌 ความรู้เพิ่มเติม: อัตราเร็วขณะหนึ่ง vs อัตราเร็วเฉลี่ย และหน่วยฐาน SI</div>
+          <p>
+            • <b>อัตราเร็วขณะหนึ่ง (Instantaneous Speed):</b> คืออัตราเร็ว ณ ขณะใดขณะหนึ่ง เช่น
+            ตัวเลขที่ปรากฏบนหน้าปัดเข็มไมล์ของรถยนต์หรือรถจักรยานยนต์<br>
+            • <b>อัตราเร็วเฉลี่ย (Average Speed):</b> คืออัตราเร็วตลอดช่วงเวลาหนึ่งของการเดินทาง<br>
+            • <b>หน่วยฐานในระบบเอสไอ (SI Base Units) มี 7 หน่วย:</b> เมตร ($\text{m}$), กิโลกรัม ($\text{kg}$), วินาที
+            ($\text{s}$), แอมแปร์ ($\text{A}$), เคลวิน ($\text{K}$), โมล ($\text{mol}$), และแคนเดลา ($\text{cd}$)
+          </p>
+        </div>
+
+        <!-- หน่วยและการแปลง -->
+        <div class="concept-box" style="margin-bottom: 1.5rem;">
+          <h4>🔄 การแปลงหน่วยความเร็วระหว่าง $\text{km/h}$ กับ $\text{m/s}$</h4>
+          <p>
+            เนื่องจาก $1\text{ km} = 1000\text{ m}$ และ $1\text{ ชั่วโมง} = 3600\text{ วินาที}$ ดังนั้น:
+          </p>
+          <div style="text-align: center; font-size: 1.05rem; margin: 0.5rem 0;">
+            $$ 1\text{ km/h} = \frac{1000\text{ m}}{3600\text{ s}} = \frac{5}{18}\text{ m/s} \approx 0.28\text{ m/s} $$
+            $$ 1\text{ m/s} = \frac{18}{5}\text{ km/h} = 3.60\text{ km/h} $$
+          </div>
+        </div>
+
+        <!-- ตัวอย่างคำนวณ 1.1 -->
+        <div class="example-box">
+          <div class="example-title">📝 ตัวอย่าง 1.1 (จากหนังสือเรียน)</div>
+          <p>
+            นักเรียนเดินทางจากบ้านที่กรุงเทพฯ ไปหาญาติที่จังหวัดนครราชสีมา ซึ่งมีระยะทางประมาณ $260\text{ กิโลเมตร}$
+            ถ้ารถยนต์ที่ใช้เดินทางมีอัตราเร็วเฉลี่ยตลอดเส้นทางเท่ากับ $80\text{ กิโลเมตรต่อชั่วโมง}$
+            นักเรียนคนนี้ใช้เวลาในการเดินทางเท่าใด?
+          </p>
+          <div
+            style="background-color: #ffffff; padding: 1rem; border-radius: var(--radius-sm); border: 1px solid #fed7aa; margin-top: 0.5rem;">
+            <strong>วิธีทำ:</strong><br>
+            จากสูตร $v_{av} = \frac{s}{\Delta t} \implies \Delta t = \frac{s}{v_{av}}$<br>
+            แทนค่า:
+            $$ \Delta t = \frac{260\text{ km}}{80\text{ km/h}} = 3.25\text{ ชั่วโมง} $$
+            แปลงเศษชั่วโมงเป็นนาที:
+            $$ 0.25\text{ ชั่วโมง} = 0.25 \times 60\text{ นาที} = 15\text{ นาที} $$
+            <strong>ตอบ:</strong> ชายคนนี้ใช้เวลาเดินทางเท่ากับ <b>$3.25\text{ ชั่วโมง}$ หรือ $3\text{ ชั่วโมง }
+              15\text{ นาที}$</b>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1.1.3 ความเร่ง และการตกแบบเสรี -->
+      <div class="card">
+        <h3 class="card-title">1.1.3 ความเร่ง (Acceleration) และการตกแบบเสรี (Free Fall)</h3>
+        <p>
+          เมื่อวัตถุเคลื่อนที่โดยมีความเร็วเปลี่ยนแปลงไป (เปลี่ยนขนาด เปลี่ยนทิศทาง หรือเปลี่ยนทั้งสองอย่าง)
+          เรากล่าวว่าวัตถุเคลื่อนที่โดยมี <b>ความเร่ง (Acceleration: $\overset{\rightharpoonup}{a}$)</b>
+          ซึ่งเป็นปริมาณเวกเตอร์
+        </p>
+
+        <div class="formula-card">
+          <div class="formula-card-title">🚀 สูตรความเร่งเฉลี่ย (Average Acceleration)</div>
+          <div class="formula-display">
+            $$ \overset{\rightharpoonup}{a}_{av} = \frac{\Delta\overset{\rightharpoonup}{v}}{\Delta t} =
+            \frac{\overset{\rightharpoonup}{v} - \overset{\rightharpoonup}{u}}{\Delta t} $$
+          </div>
+          <div class="unit-table-wrapper">
+            <table class="unit-table">
+              <thead>
+                <tr>
+                  <th>ตัวแปร</th>
+                  <th>ความหมาย</th>
+                  <th>หน่วย SI</th>
+                  <th>สัญลักษณ์หน่วย</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{a}_{av}$</td>
+                  <td>ความเร่งเฉลี่ย (เวกเตอร์)</td>
+                  <td>เมตรต่อวินาทียกกำลังสอง</td>
+                  <td><span class="unit-badge">m/s²</span></td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{v}$</td>
+                  <td>ความเร็วสุดท้าย (Final velocity)</td>
+                  <td>เมตรต่อวินาที</td>
+                  <td><span class="unit-badge">m/s</span></td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{u}$</td>
+                  <td>ความเร็วเริ่มต้น (Initial velocity)</td>
+                  <td>เมตรต่อวินาที</td>
+                  <td><span class="unit-badge">m/s</span></td>
+                </tr>
+                <tr>
+                  <td>$\Delta t$</td>
+                  <td>ช่วงเวลาของการเปลี่ยนแปลงความเร็ว</td>
+                  <td>วินาที</td>
+                  <td><span class="unit-badge">s</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 3 กฎทิศทางความเร่ง -->
+        <div class="three-col-grid">
+          <div class="concept-box" style="border-top: 3px solid var(--accent-emerald);">
+            <h4>1. ทิศเดียวกับความเร็ว ($\overset{\rightharpoonup}{a} \uparrow\uparrow \overset{\rightharpoonup}{v}$)
+            </h4>
+            <p>ความเร็วจะ <b>เพิ่มขึ้น</b> เรื่อย ๆ วัตถุเคลื่อนที่เร็วขึ้น เช่น รถยนต์เหยียบคันเร่งออกตัวไปข้างหน้า</p>
+          </div>
+          <div class="concept-box" style="border-top: 3px solid var(--accent-rose);">
+            <h4>2. ทิศตรงข้ามกับความเร็ว ($\overset{\rightharpoonup}{a} \uparrow\downarrow
+              \overset{\rightharpoonup}{v}$)</h4>
+            <p>ความเร็วจะ <b>ลดลง</b> เรื่อย ๆ (ความหน่วง) เช่น การเหยียบเบรกรถยนต์เพื่อชะลอจนหยุดนิ่ง</p>
+          </div>
+          <div class="concept-box" style="border-top: 3px solid var(--accent-teal);">
+            <h4>3. ความเร็วคงตัวหรืออยู่นิ่ง</h4>
+            <p>ความเร็วไม่เปลี่ยนทั้งขนาดและทิศทาง ความเร่งจะมีค่าเป็น <b>ศูนย์ ($\overset{\rightharpoonup}{a} = 0$)</b>
+            </p>
+          </div>
+        </div>
+
+        <!-- ตัวอย่างคำนวณ 1.2 -->
+        <div class="example-box">
+          <div class="example-title">📝 ตัวอย่าง 1.2: การเทียบท่าของเรือโดยสาร</div>
+          <p>
+            วิศวกรต้องการออกแบบเรือเพื่อให้เข้าเทียบท่าได้อย่างปลอดภัย โดยเรือที่เข้าเทียบท่ามีความเร็วเท่ากับ
+            $54\text{ km/h}$ ($15\text{ m/s}$) และต้องการให้เรือหยุดนิ่งภายในเวลา $2\text{ นาที}$ ($120\text{ วินาที}$)
+            เรือดังกล่าวต้องมีระบบหยุดเรือที่สามารถทำให้เรือเกิดความเร่งเฉลี่ยเท่าใด?
+          </p>
+          <div
+            style="background-color: #ffffff; padding: 1rem; border-radius: var(--radius-sm); border: 1px solid #fed7aa; margin-top: 0.5rem;">
+            <strong>วิธีทำ:</strong><br>
+            ความเร็วต้น $u = 15\text{ m/s}$, ความเร็วปลาย $v = 0\text{ m/s}$, ช่วงเวลา $\Delta t = 120\text{ s}$<br>
+            จากสูตร:
+            $$ a_{av} = \frac{v - u}{\Delta t} = \frac{0 - 15\text{ m/s}}{120\text{ s}} = -0.125\text{ m/s}^2 $$
+            <strong>ตอบ:</strong> เรือต้องมีระบบหยุดเรือที่มีความเร่งขนาด <b>$0.125\text{ m/s}^2$</b>
+            โดยมีทิศตรงข้ามกับทิศของความเร็วเรือขณะเทียบท่า (เครื่องหมายลบแสดงทิศตรงข้าม)
+          </div>
+        </div>
+
+        <!-- กิจกรรม 1.1 และ Ticker Tape -->
+        <div class="activity-box">
+          <div class="activity-title">🔬 กิจกรรม 1.1: การตกของวัตถุในแนวดิ่งภายใต้แรงโน้มถ่วงของโลก</div>
+          <p>
+            <b>จุดประสงค์:</b> วิเคราะห์จุดบนแถบกระดาษจากเครื่องเคาะสัญญาณเวลา (Ticker Timer คันเคาะสั่นด้วยความถี่คงตัว
+            $50\text{ Hz}$ คือ $\frac{1}{50}\text{ วินาที}$ ต่อช่วงจุด)
+            เพื่ออธิบายความเร่งภายใต้แรงโน้มถ่วง โดยทดลองเปรียบเทียบการตกของถุงทราย 1 ถุง, 2 ถุง และ 3 ถุง
+          </p>
+          <div class="diagram-container">
+            <img src="./assets/images/ticker-tape.svg" alt="การวิเคราะห์จุดบนแถบกระดาษเคาะสัญญาณเวลา">
+            <div class="diagram-caption">รูปภาพแสดงแถบกระดาษเคาะสัญญาณเวลา:
+              ระยะห่างระหว่างจุดที่เพิ่มขึ้นแสดงถึงความเร็วที่เพิ่มขึ้น (มีความเร่ง)</div>
+          </div>
+          <p>
+            <b>ผลการทดลองและข้อสรุป:</b><br>
+            1. จุดบนแถบกระดาษมีระยะห่างเพิ่มขึ้นเรื่อย ๆ แสดงว่าถุงทรายมีความเร็วเพิ่มขึ้นเรื่อย ๆ ในแนวดิ่ง<br>
+            2. จุดบนแถบกระดาษของถุงทราย 1 ถุง, 2 ถุง และ 3 ถุง มีลักษณะเหมือนกันทุกประการ สรุปได้ว่า
+            <b>ความเร่งโน้มถ่วงไม่ขึ้นกับมวลของวัตถุ</b><br>
+            3. การตกแบบเสรี (Free Fall) ในบริเวณใกล้ผิวโลกโดยไม่คิดแรงต้านอากาศ วัตถุจะตกลงมาด้วยความเร่งโน้มถ่วงคงตัว
+            <b>$g \approx 9.8\text{ m/s}^2$</b> ในทิศดิ่งสู่พื้นโลกเสมอ (ทุก ๆ $1$ วินาที ความเร็วจะเพิ่มขึ้น $9.8\text{
+            m/s}$)
+          </p>
+        </div>
+
+        <!-- Simulation: Ticker Timer (เครื่องเคาะสัญญาณเวลา) -->
+        <div class="sim-container" style="margin-top: 1.5rem;">
+          <div class="sim-header">
+            <div>
+              <h3 class="sim-title">⏱️ แบบจำลองเสมือนจริง: เครื่องเคาะสัญญาณเวลา (Ticker Timer 50 Hz)</h3>
+              <div style="font-size: 0.875rem; color: var(--text-muted); margin-top: 0.15rem;">
+                ศึกษาการตกของถุงทรายตามกิจกรรม 1.1 เทียบกับการเคลื่อนที่แบบความเร่งคงตัว ($\Delta t = \frac{1}{50}\text{
+                s} = 0.02\text{ s}$ ต่อช่วงจุด)
+              </div>
+            </div>
+            <div
+              style="font-size: 0.85rem; font-weight: 700; color: var(--primary); background: #f0f7ff; padding: 0.35rem 0.75rem; border-radius: var(--radius-sm); border: 1px solid #bfdbfe;"
+              id="tickerOutput">
+              50 Hz (1 ช่วง = 0.02 s)
+            </div>
+          </div>
+
+          <!-- Presets & Actions Toolbar -->
+          <div class="sim-toolbar"
+            style="padding: 0.85rem 1rem; background-color: #f8fafc; border-bottom: 1px solid var(--border-color); display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between;">
+            <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center;">
+              <span
+                style="font-size: 0.8rem; font-weight: 700; color: #475569; margin-right: 0.2rem;">เลือกการทดลอง:</span>
+              <button type="button" class="btn-preset ticker-preset-btn active" data-ticker-preset="sandbag1">🎒 ถุงทราย
+                1 ถุง (m)</button>
+              <button type="button" class="btn-preset ticker-preset-btn" data-ticker-preset="sandbag2">🎒🎒 ถุงทราย 2
+                ถุง (2m)</button>
+              <button type="button" class="btn-preset ticker-preset-btn" data-ticker-preset="sandbag3">🎒🎒🎒 ถุงทราย 3
+                ถุง (3m)</button>
+              <button type="button" class="btn-preset ticker-preset-btn" data-ticker-preset="const">🚗 ความเร็วคงตัว
+                (a=0)</button>
+              <button type="button" class="btn-preset ticker-preset-btn" data-ticker-preset="accel">⚡ รถเร่ง
+                (+a)</button>
+              <button type="button" class="btn-preset ticker-preset-btn" data-ticker-preset="decel">🛑 รถเบรก
+                (−a)</button>
+            </div>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <button type="button" id="tickerPlayBtn" class="btn btn-primary"
+                style="padding: 0.45rem 0.95rem; font-size: 0.85rem;">▶ ปล่อยถุงทราย / ดึงแถบกระดาษ</button>
+              <button type="button" id="tickerResetBtn" class="btn btn-secondary"
+                style="padding: 0.45rem 0.85rem; font-size: 0.85rem;">↺ แสดงจุดทั้งหมด</button>
+            </div>
+          </div>
+
+          <!-- Main Ticker Canvas -->
+          <div
+            style="padding: 0.75rem; background: #ffffff; border-bottom: 1px solid var(--border-color); position: relative;">
+            <canvas id="tickerCanvas" class="sim-canvas" height="210"
+              style="width: 100%; display: block; border-radius: var(--radius-sm); border: 1px solid #e2e8f0; cursor: pointer;"></canvas>
+            <div style="font-size: 0.75rem; color: #64748b; text-align: center; margin-top: 0.35rem;">
+              👆 <b>คำแนะนำ:</b> สามารถคลิกที่จุดบนแถบกระดาษโดยตรง หรือเลื่อนแถบ 'เลือกจุด b' ด้านล่าง
+              เพื่อวัดความเร็วขณะหนึ่ง ณ จุดนั้น
+            </div>
+          </div>
+
+          <!-- Telemetry 4 Cards (Grid) -->
+          <div class="sim-telemetry"
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; padding: 0.85rem 1rem; background-color: #f8fafc; border-bottom: 1px solid var(--border-color);">
+            <div class="sim-metric"
+              style="padding: 0.65rem 0.85rem; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: var(--radius-sm); background: #ffffff;">
+              <span
+                style="display: block; font-size: 0.75rem; color: #64748b; font-weight: 600;">ความเร็วเฉลี่ยทั้งแถบ</span>
+              <strong id="tickerAvgVal"
+                style="display: block; font-size: 1.05rem; color: #0f172a; margin-top: 0.2rem;">0.0 cm/s</strong>
+            </div>
+            <div class="sim-metric"
+              style="padding: 0.65rem 0.85rem; border: 1px solid #e2e8f0; border-left: 4px solid #f59e0b; border-radius: var(--radius-sm); background: #ffffff;">
+              <span style="display: block; font-size: 0.75rem; color: #64748b; font-weight: 600;">ระยะ 2 ช่วงจุด
+                ($\Delta x_{ac}$, $0.04\text{ s}$)</span>
+              <strong id="tickerDxAcVal"
+                style="display: block; font-size: 1.05rem; color: #0f172a; margin-top: 0.2rem;">— cm</strong>
+            </div>
+            <div class="sim-metric"
+              style="padding: 0.65rem 0.85rem; border: 1px solid #e2e8f0; border-left: 4px solid #0f8c8d; border-radius: var(--radius-sm); background: #ffffff;">
+              <span style="display: block; font-size: 0.75rem; color: #64748b; font-weight: 600;">ความเร็วขณะหนึ่ง ณ จุด
+                b</span>
+              <strong id="tickerVbVal" style="display: block; font-size: 1.05rem; color: #0f8c8d; margin-top: 0.2rem;">—
+                cm/s</strong>
+            </div>
+            <div class="sim-metric"
+              style="padding: 0.65rem 0.85rem; border: 1px solid #e2e8f0; border-left: 4px solid #dc2626; border-radius: var(--radius-sm); background: #ffffff;">
+              <span style="display: block; font-size: 0.75rem; color: #64748b; font-weight: 600;">ความเร่ง / แรงโน้มถ่วง
+                ($a$)</span>
+              <strong id="tickerAReadout"
+                style="display: block; font-size: 1.05rem; color: #dc2626; margin-top: 0.2rem;">+980 cm/s² (9.8
+                m/s²)</strong>
+            </div>
+          </div>
+
+          <!-- Controls Row -->
+          <div
+            style="padding: 0.85rem 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; border-bottom: 1px solid var(--border-color); background: #ffffff;">
+            <div class="control-group" style="margin-bottom: 0;">
+              <div class="control-label-row">
+                <span>เลือกจุด b สำหรับคำนวณ $v_b$:</span>
+                <span class="control-val-badge" id="tickerDotReadout">จุด 4</span>
+              </div>
+              <input type="range" id="tickerDot" min="1" max="12" step="1" value="4">
+            </div>
+
+            <div class="control-group" style="margin-bottom: 0;">
+              <div class="control-label-row">
+                <span>ความเร็วเริ่มต้น ($u$):</span>
+                <span class="control-val-badge" id="tickerUReadout">0.0 cm/s</span>
+              </div>
+              <input type="range" id="tickerU" min="0" max="120" step="5" value="0">
+            </div>
+
+            <div class="control-group" style="margin-bottom: 0;">
+              <div class="control-label-row">
+                <span>ความเร่ง ($a$):</span>
+                <span class="control-val-badge" id="tickerAccSliderVal">+980 cm/s² (9.8 m/s²)</span>
+              </div>
+              <input type="range" id="tickerA" min="-400" max="1200" step="20" value="980">
+            </div>
+          </div>
+
+          <!-- Deep Insight Box (กิจกรรม 1.1) -->
+          <div
+            style="padding: 1rem; background-color: #f0fdf4; border-bottom: 1px solid #bbf7d0; color: #166534; font-size: 0.875rem; line-height: 1.55;"
+            id="tickerInsight">
+            <!-- Filled dynamically by JS -->
+          </div>
+
+          <!-- Interval Analysis Table -->
+          <div style="padding: 1rem; background-color: #ffffff;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <div style="font-size: 0.875rem; font-weight: 700; color: #1e293b;">
+                📊 ตารางบันทึกการคำนวณระยะทางและความเร็วแต่ละช่วงจุด ($\Delta t = 0.02\text{ s}$):
+              </div>
+              <div style="font-size: 0.775rem; color: #64748b;">
+                คำนวณจาก $v = \frac{\Delta s}{\Delta t}$
+              </div>
+            </div>
+            <div
+              style="max-height: 160px; overflow-y: auto; border: 1px solid var(--border-color); border-radius: var(--radius-sm);">
+              <table class="ticker-table"
+                style="width: 100%; font-size: 0.8rem; text-align: center; border-collapse: collapse;">
+                <thead
+                  style="background-color: #f8fafc; position: sticky; top: 0; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
+                  <tr>
+                    <th style="padding: 6px; border-bottom: 1px solid var(--border-color);">ช่วงจุด</th>
+                    <th style="padding: 6px; border-bottom: 1px solid var(--border-color);">เวลา $t\text{ (s)}$</th>
+                    <th style="padding: 6px; border-bottom: 1px solid var(--border-color);">ระยะสะสม $s\text{ (cm)}$
+                    </th>
+                    <th style="padding: 6px; border-bottom: 1px solid var(--border-color);">ระยะช่วง $\Delta s\text{
+                      (cm)}$</th>
+                    <th style="padding: 6px; border-bottom: 1px solid var(--border-color);">อัตราเร็ว $v\text{ (cm/s)}$
+                    </th>
+                    <th style="padding: 6px; border-bottom: 1px solid var(--border-color);">อัตราเร็ว $v\text{ (m/s)}$
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="tickerIntervalsTable">
+                  <!-- Dynamically generated -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 1.2: แรงและการเคลื่อนที่
+       ========================================== -->
+  <section class="content-section" id="section-forces">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">เนื้อหาบทเรียน หัวข้อ 1.2</span>
+        <h2 class="section-title">1.2 แรงและการเคลื่อนที่ (Force and Motion)</h2>
+        <p class="section-desc">ปริมาณที่ทำให้วัตถุเปลี่ยนสภาพการเคลื่อนที่ ความสัมพันธ์ระหว่างแรง มวล ความเร่ง
+          และกฎของนิวตัน</p>
+      </div>
+
+      <!-- 1.2.1 แรงและความเร่ง และกฎของนิวตัน -->
+      <div class="card">
+        <h3 class="card-title">1.2.1 แรงและความเร่ง (Force and Acceleration)</h3>
+        <p>
+          <b>แรง (Force: $\overset{\rightharpoonup}{F}$)</b>
+          คือปริมาณที่กระทำต่อวัตถุแล้วส่งผลให้วัตถุเปลี่ยนสภาพการเคลื่อนที่
+          (จากอยู่นิ่งเป็นเคลื่อนที่ หรือเคลื่อนที่เร็วขึ้น ช้าลง หรือเปลี่ยนทิศทาง)
+          แรงเป็นปริมาณเวกเตอร์ มีหน่วยเอสไอคือ <b>นิวตัน (Newton: $\text{N}$)</b>
+        </p>
+
+        <div class="activity-box">
+          <div class="activity-title">🔬 สรุปผลกิจกรรม 1.2: ความสัมพันธ์ระหว่างแรง มวล และความเร่ง</div>
+          <div class="two-col-grid">
+            <div class="concept-box">
+              <h4>ตอนที่ 1: มวลคงตัว ($m$ คงตัว)</h4>
+              <p>เมื่อเพิ่มแรงดึงโดยการเพิ่มจำนวนนอตที่แขวน (แรงมากขึ้น) รถทดลองจะเคลื่อนที่ด้วย
+                <b>ความเร่งเพิ่มขึ้น</b> สรุปได้ว่า: <b>ความเร่งแปรผันตรงกับแรงลัพธ์</b> ($a \propto \Sigma F$)
+              </p>
+            </div>
+            <div class="concept-box">
+              <h4>ตอนที่ 2: แรงคงตัว ($\Sigma F$ คงตัว)</h4>
+              <p>เมื่อเพิ่มมวลของรถทดลองโดยการวางแท่งเหล็ก (มวลมากขึ้น) รถทดลองจะเคลื่อนที่ด้วย <b>ความเร่งลดลง</b>
+                สรุปได้ว่า: <b>ความเร่งแปรผกผันกับมวล</b> ($a \propto \frac{1}{m}$)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="formula-card">
+          <div class="formula-card-title">⚖️ กฎการเคลื่อนที่ข้อที่ 2 ของนิวตัน (Newton's Second Law)</div>
+          <div class="formula-display">
+            $$ \Sigma\overset{\rightharpoonup}{F} = m\overset{\rightharpoonup}{a} $$
+          </div>
+          <div class="unit-table-wrapper">
+            <table class="unit-table">
+              <thead>
+                <tr>
+                  <th>ตัวแปร</th>
+                  <th>ความหมาย</th>
+                  <th>หน่วย SI</th>
+                  <th>สัญลักษณ์หน่วย</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$\Sigma\overset{\rightharpoonup}{F}$</td>
+                  <td>แรงลัพธ์ที่กระทำต่อวัตถุ (เวกเตอร์)</td>
+                  <td>นิวตัน</td>
+                  <td><span class="unit-badge">N (kg·m/s²)</span></td>
+                </tr>
+                <tr>
+                  <td>$m$</td>
+                  <td>มวลของวัตถุ (สเกลาร์)</td>
+                  <td>กิโลกรัม</td>
+                  <td><span class="unit-badge">kg</span></td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{a}$</td>
+                  <td>ความเร่งของวัตถุ (เวกเตอร์ ทิศเดียวกับ $\Sigma\overset{\rightharpoonup}{F}$)</td>
+                  <td>เมตรต่อวินาทียกกำลังสอง</td>
+                  <td><span class="unit-badge">m/s²</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <div class="note-box-title">👑 ไอแซก นิวตัน และกฎการเคลื่อนที่ 3 ข้อ</div>
+          <p>
+            <b>ข้อ 1 (กฎของความเฉื่อย):</b> วัตถุจะคงสภาพอยู่นิ่งหรือเคลื่อนที่ด้วยความเร็วคงตัวในแนวเส้นตรง
+            ตราบเท่าที่ไม่มีแรงลัพธ์ภายนอกที่ไม่เป็นศูนย์มากระทำ ($\Sigma\overset{\rightharpoonup}{F} = 0 \implies
+            \overset{\rightharpoonup}{a} = 0$)<br>
+            <b>ข้อ 2 (กฎของความเร่ง):</b> เมื่อมีแรงลัพธ์มากระทำต่อวัตถุ
+            จะทำให้วัตถุเกิดความเร่งในทิศทางเดียวกับแรงลัพธ์ โดยขนาดความเร่งแปรผันตรงกับแรงลัพธ์และแปรผกผันกับมวล
+            ($\Sigma\overset{\rightharpoonup}{F} = m\overset{\rightharpoonup}{a}$)<br>
+            <b>ข้อ 3 (กฎของแรงกิริยาและปฏิกิริยา):</b>
+            ทุกแรงกิริยาจะต้องมีแรงปฏิกิริยาที่มีขนาดเท่ากันแต่ทิศทางตรงข้ามเสมอ
+            ($\overset{\rightharpoonup}{F}_{\text{action}} =
+            -\overset{\rightharpoonup}{F}_{\text{reaction}}$)
+          </p>
+        </div>
+      </div>
+
+      <!-- 1.2.2 การหาแรงลัพธ์ -->
+      <div class="card">
+        <h3 class="card-title">1.2.2 การหาแรงลัพธ์ (Resultant Force)</h3>
+        <p>
+          เมื่อมีแรงหลายแรงกระทำต่อวัตถุในระนาบเดียวกัน การหาแรงลัพธ์สามารถทำได้โดยการรวมเวกเตอร์:
+        </p>
+
+        <div class="two-col-grid">
+          <div class="concept-box">
+            <h4>1. แรงในแนวเส้นตรงเดียวกัน</h4>
+            <p>• <b>ทิศเดียวกัน:</b> นำขนาดมารวมกันได้โดยตรง $\Sigma F = F_1 + F_2$ ทิศตามเดิม</p>
+            <p>• <b>ทิศตรงข้าม:</b> นำขนาดมาหักลบกัน $\Sigma F = |F_1 - F_2|$ ทิศไปตามแรงที่มีขนาดมากกว่า</p>
+          </div>
+          <div class="concept-box">
+            <h4>2. แรงที่ทำมุมต่อกัน</h4>
+            <p>ใช้วิธีการเขียนแผนภาพเวกเตอร์ หรือคำนวณทางตรีโกณมิติ:</p>
+            <p style="text-align: center; margin-top: 0.5rem;">
+              $$ R = \sqrt{F_1^2 + F_2^2 + 2F_1F_2\cos\theta} $$
+            </p>
+          </div>
+        </div>
+
+        <div class="diagram-container">
+          <img src="./assets/images/vectors-methods.svg"
+            alt="การหาแรงลัพธ์ด้วยวิธีสร้างรูปสามเหลี่ยมและสี่เหลี่ยมด้านขนาน">
+          <div class="diagram-caption">รูปภาพแสดงการหาแรงลัพธ์: วิธีสร้างรูปสามเหลี่ยม (หางต่อหัว)
+            และวิธีสร้างรูปสี่เหลี่ยมด้านขนาน (หางต่อหาง)</div>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="concept-box" style="background-color: #ffffff; border-left: 3px solid var(--primary);">
+            <h4>🔺 วิธีสร้างรูปสามเหลี่ยม (หางต่อหัว: Tip-to-Tail)</h4>
+            <p>นำหางของเวกเตอร์ $\overset{\rightharpoonup}{F}_2$ ไปต่อกับหัวของเวกเตอร์ $\overset{\rightharpoonup}{F}_1$
+              เวกเตอร์แรงลัพธ์ $(\overset{\rightharpoonup}{R})$
+              คือลูกศรที่ลากจาก <b>หางของเวกเตอร์แรก ($\overset{\rightharpoonup}{F}_1$) ไปยังหัวของเวกเตอร์สุดท้าย
+                ($\overset{\rightharpoonup}{F}_2$)</b></p>
+          </div>
+          <div class="concept-box" style="background-color: #ffffff; border-left: 3px solid var(--accent-emerald);">
+            <h4>▱ วิธีสร้างรูปสี่เหลี่ยมด้านขนาน (หางต่อหาง: Tail-to-Tail)</h4>
+            <p>นำหางของเวกเตอร์ $\overset{\rightharpoonup}{F}_1$ และ $\overset{\rightharpoonup}{F}_2$ มาเริ่มจาก
+              <b>จุดกระทำเดียวกัน</b>
+              แล้วลากเส้นประประกอบเป็นรูปสี่เหลี่ยมด้านขนาน แรงลัพธ์ $(\overset{\rightharpoonup}{R})$ คือ
+              <b>เส้นทแยงมุม</b>
+              ที่ลากจากจุดเริ่มต้นไปยังมุมตรงข้าม
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1.2.3 แรงกิริยาและแรงปฏิกิริยา -->
+      <div class="card">
+        <h3 class="card-title">1.2.3 แรงกิริยาและแรงปฏิกิริยา (Action-Reaction Pairs)</h3>
+        <p>
+          ตามกฎข้อที่ 3 ของนิวตัน ในธรรมชาติแรงจะเกิดขึ้นเป็นคู่เสมอ เมื่อวัตถุหนึ่งออกแรงกระทำต่อวัตถุอีกก้อนหนึ่ง
+          วัตถุที่ถูกกระทำก็จะออกแรงตอบโต้กลับมายังวัตถุแรกพร้อม ๆ กัน
+        </p>
+
+        <div class="diagram-container">
+          <img src="./assets/images/action-reaction.svg" alt="แรงกิริยาและแรงปฏิกิริยา">
+          <div class="diagram-caption">รูปภาพแสดงตัวอย่างแรงกิริยาและแรงปฏิกิริยา: เครื่องชั่งสปริงเกี่ยวกัน
+            และการพายเรือ</div>
+        </div>
+
+        <div class="concept-box" style="background-color: #fff1f2; border-color: #fecdd3; margin-top: 1rem;">
+          <h4 style="color: var(--accent-rose);">⚠️ 4 กฎเหล็กของแรงกิริยา-แรงปฏิกิริยา (Action-Reaction Pairs)</h4>
+          <ol style="padding-left: 1.5rem; color: #334155;">
+            <li><b>มีขนาดเท่ากัน:</b> $|\overset{\rightharpoonup}{F}_{\text{action}}| =
+              |\overset{\rightharpoonup}{F}_{\text{reaction}}|$ เสมอ</li>
+            <li><b>มีทิศทางตรงกันข้าม:</b> ลูกศรของแรงชี้สวนทางกัน $180^\circ$</li>
+            <li><b>เกิดขึ้นพร้อมกัน:</b> เกิดขึ้นและดับลงในจังหวะเดียวกัน ไม่มีแรงใดเกิดก่อนหรือหลัง</li>
+            <li><b>กระทำต่อวัตถุคนละก้อน (สำคัญมาก):</b> เช่น ไม้พายดันน้ำ (แรงบนน้ำ) แต่น้ำดันไม้พาย (แรงบนไม้พาย) จึง
+              <b>ไม่สามารถนำมาหักล้างกันจนเป็นศูนย์บนวัตถุเดียวได้</b>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 1.3: การเคลื่อนที่แบบต่าง ๆ
+       ========================================== -->
+  <section class="content-section" id="section-motion-types">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">เนื้อหาบทเรียน หัวข้อ 1.3</span>
+        <h2 class="section-title">1.3 การเคลื่อนที่แบบต่าง ๆ (Motion in 2D & Oscillations)</h2>
+        <p class="section-desc">การเคลื่อนที่วิถีโค้งในระนาบและการเคลื่อนที่กลับไปกลับมาซ้ำรอยเดิม</p>
+      </div>
+
+      <!-- 1.3.1 การเคลื่อนที่แบบโพรเจกไทล์ -->
+      <div class="card">
+        <h3 class="card-title">1.3.1 การเคลื่อนที่แบบโพรเจกไทล์ (Projectile Motion)</h3>
+        <p>
+          เป็นการเคลื่อนที่แนวโค้งพาราโบลาใน 2 มิติพร้อมกัน โดยประกอบด้วย 2 แนวการเคลื่อนที่เป็นอิสระต่อกัน:
+        </p>
+
+        <div class="diagram-container">
+          <img src="./assets/images/projectile-motion.svg" alt="การเคลื่อนที่แบบโพรเจกไทล์">
+          <div class="diagram-caption">รูปภาพแสดงลักษณะการเคลื่อนที่แบบโพรเจกไทล์:
+            องค์ประกอบความเร็วในแนวระดับและแนวดิ่ง</div>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="concept-box">
+            <h4>➡️ การเคลื่อนที่ในแนวระดับ (แกน X)</h4>
+            <p>• ไม่มีแรงใด ๆ ในแนวราบมากระทำ ($\Sigma F_x = 0$)</p>
+            <p>• ความเร่งในแนวราบเป็นศูนย์ ($a_x = 0$)</p>
+            <p>• วัตถุจึงเคลื่อนที่ด้วย <b>ความเร็วคงตัว ($v_x = \text{คงที่}$)</b> ตลอดเส้นทาง</p>
+          </div>
+          <div class="concept-box">
+            <h4>⬇️ การเคลื่อนที่ในแนวดิ่ง (แกน Y)</h4>
+            <p>• มีแรงโน้มถ่วงของโลกดึงดูดตลอดเวลา</p>
+            <p>• วัตถุตกแบบเสรีด้วย <b>ความเร่งคงตัว $g \approx 9.8\text{ m/s}^2$ ดิ่งลง</b></p>
+            <p>• ความเร็ว $v_y$ จะลดลงจนเป็นศูนย์ที่จุดสูงสุด แล้วกลับทิศพุ่งลงและเร็วขึ้นเรื่อย ๆ</p>
+          </div>
+        </div>
+
+        <div class="activity-box">
+          <div class="activity-title">🔬 ผลการทดลองกิจกรรม 1.5 (เคาะเหรียญ 2 เหรียญ)</div>
+          <p>
+            เมื่อใช้ไม้บรรทัดเคาะเหรียญที่ 1 ให้พุ่งออกไปในแนวระดับ และปล่อยให้เหรียญที่ 2
+            ตกในแนวดิ่งพร้อมกันจากความสูงเดียวกัน พบว่า
+            <b>เหรียญทั้งสองตกถึงพื้นพร้อมกันเสมอ!</b> ไม่ว่าจะออกแรงเคาะเหรียญที่ 1 แรงเพียงใดก็ตาม
+            เพราะการเคลื่อนที่ในแนวดิ่งของทั้งสองเหรียญมีความเร่งโน้มถ่วง $g$ เท่ากันและไม่มีความเร็วต้นในแนวดิ่งทั้งคู่
+          </p>
+        </div>
+
+        <div class="note-box">
+          <div class="note-box-title">🎯 รู้หรือไม่: มุมยิงที่ทำให้ตกไกลที่สุด</div>
+          <p>
+            เมื่อยิงวัตถุจากพื้นราบด้วยอัตราเร็วเท่าเดิม การยิงทำมุมเงย <b>$45^\circ$ กับแนวระดับ</b>
+            จะทำให้วัตถุเคลื่อนที่ไปตกได้ <b>ระยะทางในแนวราบไกลที่สุด ($R_{\max}$)</b>
+            หลักการนี้นำไปใช้ในกีฬาพุ่งแหลน ทุ่มน้ำหนัก เตะลูกฟุตบอล และการฉีดน้ำดับเพลิง
+          </p>
+        </div>
+      </div>
+
+      <!-- 1.3.2 การเคลื่อนที่แบบวงกลม -->
+      <div class="card">
+        <h3 class="card-title">1.3.2 การเคลื่อนที่แบบวงกลม (Circular Motion)</h3>
+        <p>
+          เป็นการเคลื่อนที่ที่มีแนววิถีเป็นวงกลมหรือส่วนหนึ่งของวงกลม เช่น จุกยางผูกเชือกเหวี่ยงรอบศีรษะ
+          การเลี้ยวโค้งของรถยนต์ หรือดาวเทียมโคจรรอบโลก
+        </p>
+
+        <div class="diagram-container">
+          <img src="./assets/images/circular-motion.svg" alt="การเคลื่อนที่แบบวงกลม">
+          <div class="diagram-caption">รูปภาพแสดงทิศทางของความเร็วแนวสัมผัส แรงสู่ศูนย์กลาง และความเร่งสู่ศูนย์กลาง
+          </div>
+        </div>
+
+        <div class="three-col-grid">
+          <div class="concept-box">
+            <h4>🔴 แรงสู่ศูนย์กลาง ($\overset{\rightharpoonup}{F}_c$)</h4>
+            <p>มีทิศทาง <b>พุ่งเข้าหาจุดศูนย์กลาง</b> ของวงกลมเสมอ หากไม่มีแรงนี้ วัตถุจะไม่สามารถเคลื่อนที่เป็นวงกลมได้
+            </p>
+          </div>
+          <div class="concept-box">
+            <h4>🎯 ความเร่งสู่ศูนย์กลาง ($\overset{\rightharpoonup}{a}_c$)</h4>
+            <p>มีทิศทางเดียวกับแรงสู่ศูนย์กลาง คือ <b>พุ่งเข้าหาจุดศูนย์กลาง</b> ตลอดเวลา</p>
+          </div>
+          <div class="concept-box">
+            <h4>🔵 ความเร็วขณะหนึ่ง ($\overset{\rightharpoonup}{v}$)</h4>
+            <p>มีทิศทางอยู่ใน <b>แนวเส้นสัมผัสส่วนโค้ง</b> ของวงกลม ซึ่ง <b>ตั้งฉาก ($90^\circ$)
+                กับแรงสู่ศูนย์กลางเสมอ</b></p>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <div class="note-box-title">🚗 การประยุกต์ใช้: การขับรถเลี้ยวโค้งอย่างปลอดภัย</div>
+          <p>
+            • บนถนนราบ แรงสู่ศูนย์กลางที่ช่วยให้รถเลี้ยวได้คือ <b>แรงเสียดทานระหว่างยางรถยนต์กับพื้นถนน</b><br>
+            • หากฝนตก ถนนเปียกลื่น แรงเสียดทานจะลดลง ทำให้แรงสู่ศูนย์กลางไม่เพียงพอ รถจึงมีโอกาสหลุดโค้งได้ง่าย<br>
+            • วิศวกรจึงออกแบบ <b>ยกขอบทางโค้งด้านนอกให้เอียงสูงขึ้น</b>
+            เพื่อให้แรงปฏิกิริยาของพื้นช่วยสร้างแรงสู่ศูนย์กลาง และติดตั้งป้ายจำกัดความเร็วบนทางโค้ง
+          </p>
+        </div>
+      </div>
+
+      <!-- 1.3.3 การเคลื่อนที่แบบสั่น -->
+      <div class="card">
+        <h3 class="card-title">1.3.3 การเคลื่อนที่แบบสั่น (Oscillatory & Simple Harmonic Motion)</h3>
+        <p>
+          เป็นการเคลื่อนที่กลับไปกลับมาซ้ำแนวเดิม เช่น การแกว่งของลูกตุ้มนาฬิกา การแกว่งของชิงช้า การสั่นของสายกีตาร์
+          หรือมวลติดสปริง
+        </p>
+
+        <div class="diagram-container">
+          <img src="./assets/images/pendulum-oscillation.svg" alt="การเคลื่อนที่แบบสั่นของลูกตุ้มอย่างง่าย">
+          <div class="diagram-caption">รูปภาพแสดงการวิเคราะห์ตำแหน่งสมดุล (O) และตำแหน่งแอมพลิจูด (A, B) ของลูกตุ้ม
+          </div>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="concept-box" style="border-top: 3px solid var(--primary);">
+            <h4>⚖️ ตำแหน่งสมดุล (Equilibrium Position: จุด O)</h4>
+            <ul style="padding-left: 1.25rem; font-size: 0.95rem; color: #334155;">
+              <li>การกระจัดมีค่าเป็นศูนย์ ($\Delta s = 0$)</li>
+              <li>แรงลัพธ์กระทำต่อวัตถุเป็นศูนย์ ($\Sigma F = 0$)</li>
+              <li>ความเร่งเป็นศูนย์ ($a = 0$)</li>
+              <li><b>ความเร็วมีค่าสูงสุด ($v = v_{\max}$)</b></li>
+            </ul>
+          </div>
+
+          <div class="concept-box" style="border-top: 3px solid var(--accent-amber);">
+            <h4>↔️ ตำแหน่งปลายสุด (แอมพลิจูด: จุด A และ B)</h4>
+            <ul style="padding-left: 1.25rem; font-size: 0.95rem; color: #334155;">
+              <li>การกระจัดมีค่าสูงสุด เรียกว่า <b>แอมพลิจูด (Amplitude)</b></li>
+              <li>วัตถุหยุดชั่วขณะเพื่อกลับทิศทาง <b>ความเร็วเป็นศูนย์ ($v = 0$)</b></li>
+              <li>แรงดึงกลับมีค่าสูงสุด</li>
+              <li><b>ความเร่งมีค่าสูงสุด โดยมีทิศพุ่งเข้าหาตำแหน่งสมดุล O เสมอ</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 1.4: ห้องทดลองเสมือนจริง (SIMULATIONS)
+       ========================================== -->
+  <section class="content-section" id="section-simulations" style="background-color: #f1f5f9;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Physics Lab</span>
+        <h2 class="section-title">ห้องทดลองเสมือนจริง (Physics Visualizers)</h2>
+        <p class="section-desc">ปรับเปลี่ยนตัวแปร ทดลองแบบเรียลไทม์ และดูกราฟฟิสิกส์ประกอบความเข้าใจ</p>
+      </div>
+
+      <!-- Simulation 1: Kinematics -->
+      <div class="sim-container">
+        <div class="sim-header">
+          <h3 class="sim-title">🏎️ แบบจำลองที่ 1: การเคลื่อนที่แนวตรงและกราฟ ($s-t, v-t$)</h3>
+          <div style="font-size: 0.875rem; color: var(--text-muted);">
+            ปรับตำแหน่งต้น ($s_0$), ความเร็วต้น ($u$), และความเร่ง ($a$)
+          </div>
+        </div>
+
+        <div class="sim-layout">
+          <div class="sim-canvas-wrapper">
+            <!-- Road canvas -->
+            <canvas id="canvas-kin-track" class="sim-canvas" height="130"></canvas>
+            <!-- Graphs canvas row -->
+            <div class="sim-graphs-row">
+              <canvas id="canvas-kin-s" class="graph-canvas" height="150"></canvas>
+              <canvas id="canvas-kin-v" class="graph-canvas" height="150"></canvas>
+            </div>
+          </div>
+
+          <div class="sim-controls-panel">
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>ตำแหน่งเริ่มต้น ($s_0$):</span>
+                <span class="control-val-badge" id="kin-s0-val">0 m</span>
+              </div>
+              <input type="range" id="kin-s0" min="-20" max="20" step="1" value="0">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>ความเร็วเริ่มต้น ($u$):</span>
+                <span class="control-val-badge" id="kin-u-val">2 m/s</span>
+              </div>
+              <input type="range" id="kin-u" min="-10" max="10" step="0.5" value="2">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>ความเร่ง ($a$):</span>
+                <span class="control-val-badge" id="kin-a-val">1 m/s²</span>
+              </div>
+              <input type="range" id="kin-a" min="-4" max="4" step="0.2" value="1">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>ไทม์ไลน์เวลา ($t$):</span>
+              </div>
+              <input type="range" id="kin-time-scrubber" min="0" max="10" step="0.05" value="0">
+            </div>
+
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">สถานการณ์จำลองสำเร็จรูป:
+              </div>
+              <div class="preset-badge-group">
+                <button type="button" class="btn-preset" id="kin-preset-acc">⚡ เร่งความเร็ว ($a > 0$)</button>
+                <button type="button" class="btn-preset" id="kin-preset-dec">🛑 เหยียบเบรก ($a < 0$)</button>
+                    <button type="button" class="btn-preset" id="kin-preset-const">🚗 ความเร็วคงตัว ($a = 0$)</button>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 0.5rem; margin-top: 0.25rem;">
+              <button class="btn btn-primary" id="kin-play" style="flex: 1;">▶ เริ่มการเคลื่อนที่</button>
+              <button class="btn btn-secondary" id="kin-reset">🔄 รีเซ็ต</button>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">เวลา (t)</div>
+                <div class="telemetry-card-val" id="kin-readout-t">0.00 s</div>
+              </div>
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">ตำแหน่ง (s)</div>
+                <div class="telemetry-card-val" id="kin-readout-s">0.00 m</div>
+              </div>
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">ความเร็ว (v)</div>
+                <div class="telemetry-card-val" id="kin-readout-v">2.00 m/s</div>
+              </div>
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">ความเร่ง (a)</div>
+                <div class="telemetry-card-val" id="kin-readout-a">1.00 m/s²</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simulation 2: Vector Addition -->
+      <div class="sim-container">
+        <div class="sim-header">
+          <h3 class="sim-title">📐 แบบจำลองที่ 2: การรวมเวกเตอร์แรงลัพธ์ (Vector Addition)</h3>
+          <div class="btn-group-toggle">
+            <button class="toggle-btn active" id="vec-btn-triangle">วิธีสามเหลี่ยม (Tip-to-Tail)</button>
+            <button class="toggle-btn" id="vec-btn-parallelogram">วิธีสี่เหลี่ยมด้านขนาน (Parallelogram)</button>
+          </div>
+        </div>
+
+        <div class="sim-layout">
+          <div class="sim-canvas-wrapper" style="padding: 0.5rem;">
+            <canvas id="canvas-vector" class="sim-canvas" height="320"></canvas>
+            <div id="vec-readout-formula"
+              style="padding: 0.75rem 1rem; background-color: #ffffff; border-top: 1px solid var(--border-color);">
+            </div>
+          </div>
+
+          <div class="sim-controls-panel">
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>ขนาดแรง $F_1$:</span>
+                <span class="control-val-badge" id="vec-f1-val">8 N</span>
+              </div>
+              <input type="range" id="vec-f1" min="1" max="20" step="0.5" value="8">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>ขนาดแรง $F_2$:</span>
+                <span class="control-val-badge" id="vec-f2-val">6 N</span>
+              </div>
+              <input type="range" id="vec-f2" min="1" max="20" step="0.5" value="6">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>มุมระหว่างแรง ($\theta$):</span>
+                <span class="control-val-badge" id="vec-theta-val">60°</span>
+              </div>
+              <input type="range" id="vec-theta" min="0" max="180" step="5" value="60">
+              <div class="preset-badge-group" style="margin-top: 0.4rem;">
+                <button type="button" class="btn-preset vec-preset-btn" data-theta="0">0° (ทิศเดียวกัน)</button>
+                <button type="button" class="btn-preset vec-preset-btn" data-theta="30">30°</button>
+                <button type="button" class="btn-preset vec-preset-btn" data-theta="45">45°</button>
+                <button type="button" class="btn-preset vec-preset-btn" data-theta="60">60°</button>
+                <button type="button" class="btn-preset vec-preset-btn" data-theta="90">90° (ตั้งฉาก)</button>
+                <button type="button" class="btn-preset vec-preset-btn" data-theta="120">120°</button>
+                <button type="button" class="btn-preset vec-preset-btn" data-theta="180">180° (ทิศตรงข้าม)</button>
+              </div>
+            </div>
+
+            <div
+              style="background-color: #ffffff; padding: 0.85rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); margin-top: 0.5rem;">
+              <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.25rem;">ผลลัพธ์แรงรวม:</div>
+              <div id="vec-readout-result" style="font-size: 1.05rem; font-weight: 700; color: var(--accent-rose);">
+                |F_ลัพธ์| = 12.17 N
+              </div>
+            </div>
+
+            <div style="font-size: 0.85rem; color: var(--text-light); line-height: 1.5;">
+              💡 <b>คำแนะนำ:</b> ลองปรับมุมเป็น $0^\circ$ (ทิศเดียวกัน ผลบวกสูงสุด), $90^\circ$ (พีทาโกรัส $R =
+              \sqrt{F_1^2 + F_2^2}$), และ $180^\circ$ (ทิศตรงข้าม หักล้างกัน)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simulation 3: Projectile Motion -->
+      <div class="sim-container">
+        <div class="sim-header">
+          <h3 class="sim-title">🏹 แบบจำลองที่ 3: วิถีการเคลื่อนที่แบบโพรเจกไทล์ (Projectile Simulator)</h3>
+          <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem;">
+            <label style="cursor: pointer; display: flex; align-items: center; gap: 0.35rem;">
+              <input type="checkbox" id="proj-toggle-vectors" checked> แสดงเวกเตอร์ความเร็ว ($v_x, v_y, v$)
+            </label>
+            <label style="cursor: pointer; display: flex; align-items: center; gap: 0.35rem;">
+              <input type="checkbox" id="proj-toggle-compare"> เปรียบเทียบมุม ($30^\circ, 45^\circ, 60^\circ$)
+            </label>
+          </div>
+        </div>
+
+        <div class="sim-layout">
+          <div class="sim-canvas-wrapper">
+            <canvas id="canvas-projectile" class="sim-canvas" height="340"></canvas>
+          </div>
+
+          <div class="sim-controls-panel">
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>อัตราเร็วต้น ($v_0$):</span>
+                <span class="control-val-badge" id="proj-v0-val">20 m/s</span>
+              </div>
+              <input type="range" id="proj-v0" min="5" max="35" step="1" value="20">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>มุมยิงกับแนวระดับ ($\theta$):</span>
+                <span class="control-val-badge" id="proj-angle-val">45°</span>
+              </div>
+              <input type="range" id="proj-angle" min="0" max="90" step="1" value="45">
+              <div class="preset-badge-group" style="margin-top: 0.4rem;">
+                <button type="button" class="btn-preset proj-angle-preset" data-angle="15">15°</button>
+                <button type="button" class="btn-preset proj-angle-preset" data-angle="30">30°</button>
+                <button type="button" class="btn-preset proj-angle-preset" data-angle="45">45° (ไกลสุด)</button>
+                <button type="button" class="btn-preset proj-angle-preset" data-angle="60">60°</button>
+                <button type="button" class="btn-preset proj-angle-preset" data-angle="75">75°</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>ความสูงเริ่มต้น ($h_0$):</span>
+                <span class="control-val-badge" id="proj-h0-val">0 m</span>
+              </div>
+              <input type="range" id="proj-h0" min="0" max="25" step="1" value="0">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>ความเร่งโน้มถ่วง ($g$):</span>
+              </div>
+              <select id="proj-g"
+                style="padding: 0.45rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); font-family: var(--font-heading); background-color: #ffffff;">
+                <option value="9.8">โลก (g = 9.8 m/s²)</option>
+                <option value="10">โลกแบบปัดเศษ (g = 10 m/s²)</option>
+                <option value="1.62">ดวงจันทร์ (g = 1.62 m/s²)</option>
+                <option value="3.72">ดาวอังคาร (g = 3.72 m/s²)</option>
+              </select>
+            </div>
+
+            <div style="display: flex; gap: 0.5rem; margin-top: 0.25rem;">
+              <button class="btn btn-primary" id="proj-launch" style="flex: 1;">🚀 ปล่อย / ยิงวัตถุ</button>
+              <button class="btn btn-secondary" id="proj-reset">🔄 รีเซ็ต</button>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">เวลาบิน (t)</div>
+                <div class="telemetry-card-val" id="proj-stat-t">0.00 s</div>
+              </div>
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">ความสูงสูงสุด (H)</div>
+                <div class="telemetry-card-val" id="proj-stat-hmax">0.00 m</div>
+              </div>
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">ระยะตกไกลสุด (R)</div>
+                <div class="telemetry-card-val" id="proj-stat-range">0.00 m</div>
+              </div>
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">ความเร็วแนวระดับ (vx)</div>
+                <div class="telemetry-card-val" id="proj-stat-vx">0.00 m/s</div>
+              </div>
+              <div class="telemetry-card">
+                <div class="telemetry-card-label">ความเร็วดิ่ง (vy)</div>
+                <div class="telemetry-card-val" id="proj-stat-vy">0.00 m/s</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulation 4: Circular Motion -->
+        <div class="sim-container">
+          <div class="sim-header">
+            <h3 class="sim-title">🔄 แบบจำลองที่ 4: การเคลื่อนที่แบบวงกลมและแรงสู่ศูนย์กลาง (Circular Motion)</h3>
+            <div style="font-size: 0.875rem; color: var(--text-muted);">
+              วิเคราะห์เวกเตอร์ $\overset{\rightharpoonup}{v}, \overset{\rightharpoonup}{a}_c,
+              \overset{\rightharpoonup}{F}_c$ และกฎข้อที่ 1 ของนิวตันเมื่อตัดเชือก
+            </div>
+          </div>
+
+          <div class="sim-layout">
+            <div class="sim-canvas-wrapper" style="position: relative;">
+              <canvas id="canvas-circular" class="sim-canvas" height="360"></canvas>
+              <div id="circ-cut-notice"
+                style="display: none; position: absolute; top: 12px; left: 50%; transform: translateX(-50%); background-color: rgba(239, 68, 68, 0.95); color: #ffffff; padding: 0.5rem 1rem; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.15); pointer-events: none; text-align: center; max-width: 90%; z-index: 10;">
+                ✂️ ตัดเชือกแล้ว! วัตถุหลุดลอยเป็นเส้นตรงตามแนวสัมผัสด้วยความเร็วคงที่ตามกฎข้อที่ 1 ของนิวตัน
+                ($\Sigma\overset{\rightharpoonup}{F} = 0$)
+              </div>
+            </div>
+
+            <div class="sim-controls-panel">
+              <div class="control-group">
+                <div class="control-label-row">
+                  <span>รัศมีวงกลม ($r$):</span>
+                  <span class="control-val-badge" id="circ-radius-val">1.5 m</span>
+                </div>
+                <input type="range" id="circ-radius" min="0.5" max="3.0" step="0.1" value="1.5">
+                <div class="preset-badge-group" style="margin-top: 0.35rem;">
+                  <button type="button" class="btn-preset circ-preset-btn" data-r="0.8">วงเล็ก (0.8 m)</button>
+                  <button type="button" class="btn-preset circ-preset-btn" data-r="1.5">ปานกลาง (1.5 m)</button>
+                  <button type="button" class="btn-preset circ-preset-btn" data-r="2.5">วงใหญ่ (2.5 m)</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <span>อัตราเร็วเชิงเส้น ($v$):</span>
+                  <span class="control-val-badge" id="circ-speed-val">3.0 m/s</span>
+                </div>
+                <input type="range" id="circ-speed" min="1.0" max="8.0" step="0.5" value="3.0">
+                <div class="preset-badge-group" style="margin-top: 0.35rem;">
+                  <button type="button" class="btn-preset circ-preset-v-btn" data-v="2.0">ช้า (2 m/s)</button>
+                  <button type="button" class="btn-preset circ-preset-v-btn" data-v="4.0">ปานกลาง (4 m/s)</button>
+                  <button type="button" class="btn-preset circ-preset-v-btn" data-v="6.0">เร็ว (6 m/s)</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <span>มวลของวัตถุ ($m$):</span>
+                  <span class="control-val-badge" id="circ-mass-val">0.5 kg</span>
+                </div>
+                <input type="range" id="circ-mass" min="0.1" max="3.0" step="0.1" value="0.5">
+              </div>
+
+              <div style="display: flex; gap: 0.5rem; margin-top: 0.25rem;">
+                <button class="btn btn-primary" id="circ-btn-play" style="flex: 1;">⏸️ หยุดชั่วคราว</button>
+                <button class="btn btn-secondary" id="circ-btn-reset">🔄 รีเซ็ต</button>
+              </div>
+
+              <div style="margin-top: 0.5rem;">
+                <button class="btn btn-danger" id="circ-btn-cut" style="width: 100%; font-weight: 700;">
+                  ✂️ ตัดเชือกทันที! (สาธิตกฎข้อที่ 1)
+                </button>
+              </div>
+
+              <div class="telemetry-grid">
+                <div class="telemetry-card">
+                  <div class="telemetry-card-label">คาบ (T)</div>
+                  <div class="telemetry-card-val" id="circ-stat-period">0.00 s</div>
+                </div>
+                <div class="telemetry-card">
+                  <div class="telemetry-card-label">ความถี่ (f)</div>
+                  <div class="telemetry-card-val" id="circ-stat-freq">0.00 Hz</div>
+                </div>
+                <div class="telemetry-card">
+                  <div class="telemetry-card-label">ความเร่งสู่ศูนย์กลาง ($a_c$)</div>
+                  <div class="telemetry-card-val" id="circ-stat-ac">0.00 m/s²</div>
+                </div>
+                <div class="telemetry-card">
+                  <div class="telemetry-card-label">แรงสู่ศูนย์กลาง ($F_c$)</div>
+                  <div class="telemetry-card-val" id="circ-stat-fc">0.00 N</div>
+                </div>
+              </div>
+
+              <div style="font-size: 0.825rem; color: #64748b; line-height: 1.45; margin-top: 0.5rem;">
+                💡 <b>ความรู้สำคัญ:</b> เวกเตอร์ความเร็ว $\overset{\rightharpoonup}{v}$ มีทิศสัมผัสกับวงกลมตลอดเวลา
+                และตั้งฉากกับแรงสู่ศูนย์กลาง $\overset{\rightharpoonup}{F}_c$ ($90^\circ$) เสมอ
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulation 5: Simple Harmonic Motion -->
+        <div class="sim-container">
+          <div class="sim-header">
+            <h3 class="sim-title">⏳ แบบจำลองที่ 5: การเคลื่อนที่แบบสั่น (Simple Harmonic Motion Simulator)</h3>
+            <div style="font-size: 0.875rem; color: var(--text-muted);">
+              การสั่นของลูกตุ้มอย่างง่าย กราฟไซน์ ($x-t$) และการถ่ายโอนพลังงานจลน์-ศักย์
+            </div>
+          </div>
+
+          <div class="sim-layout">
+            <div class="sim-canvas-wrapper" style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <!-- Pendulum Canvas -->
+              <div
+                style="background: #ffffff; border-radius: var(--radius-sm); border: 1px solid var(--border-color); overflow: hidden;">
+                <canvas id="canvas-shm-pend" class="sim-canvas" height="230"
+                  style="width: 100%; display: block;"></canvas>
+              </div>
+              <!-- Waveform Sinusoid Canvas -->
+              <div
+                style="background: #ffffff; border-radius: var(--radius-sm); border: 1px solid var(--border-color); overflow: hidden;">
+                <canvas id="canvas-shm-wave" class="sim-canvas" height="130"
+                  style="width: 100%; display: block;"></canvas>
+              </div>
+            </div>
+
+            <div class="sim-controls-panel">
+              <div class="control-group">
+                <div class="control-label-row">
+                  <span>ความยาวเชือก ($L$):</span>
+                  <span class="control-val-badge" id="shm-length-val">1.5 m</span>
+                </div>
+                <input type="range" id="shm-length" min="0.5" max="2.5" step="0.1" value="1.5">
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <span>มุมเริ่มต้น / แอมพลิจูด ($\theta_0$):</span>
+                  <span class="control-val-badge" id="shm-theta-val">25°</span>
+                </div>
+                <input type="range" id="shm-theta" min="5" max="45" step="1" value="25">
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <span>มวลลูกตุ้ม ($m$):</span>
+                  <span class="control-val-badge" id="shm-mass-val">1.0 kg</span>
+                </div>
+                <input type="range" id="shm-mass" min="0.1" max="3" step="0.1" value="1.0">
+              </div>
+
+              <div style="display: flex; gap: 0.5rem; margin-top: 0.25rem;">
+                <button class="btn btn-primary" id="shm-btn-play" style="flex: 1;">⏸️ หยุดชั่วคราว</button>
+                <button class="btn btn-secondary" id="shm-btn-reset">🔄 เริ่มใหม่</button>
+                <button class="btn btn-secondary" id="shm-btn-slow">⏱️ สโลว์ 0.3x</button>
+              </div>
+
+              <!-- Energy Meter Bars -->
+              <div
+                style="background: #ffffff; border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 0.75rem; margin-top: 0.5rem;">
+                <div style="font-size: 0.825rem; font-weight: 600; color: #475569; margin-bottom: 0.5rem;">
+                  ⚡ แผนภูมิแท่งพลังงานกล ($E_{\text{รวม}} = E_k + E_p$):
+                </div>
+
+                <div style="margin-bottom: 0.5rem;">
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.775rem; margin-bottom: 0.2rem;">
+                    <span style="color: #2563eb; font-weight: 600;">พลังงานจลน์ ($E_k = \frac{1}{2}mv^2$):</span>
+                    <span id="shm-val-ek" style="font-weight: 700; color: #2563eb;">0.00 J</span>
+                  </div>
+                  <div class="energy-bar-track">
+                    <div class="energy-bar-fill-ek" id="shm-bar-ek" style="width: 0%;"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div
+                    style="display: flex; justify-content: space-between; font-size: 0.775rem; margin-bottom: 0.2rem;">
+                    <span style="color: #f59e0b; font-weight: 600;">พลังงานศักย์โน้มถ่วง ($E_p = mgh$):</span>
+                    <span id="shm-val-ep" style="font-weight: 700; color: #f59e0b;">0.00 J</span>
+                  </div>
+                  <div class="energy-bar-track">
+                    <div class="energy-bar-fill-ep" id="shm-bar-ep" style="width: 100%;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="telemetry-grid">
+                <div class="telemetry-card">
+                  <div class="telemetry-card-label">คาบ (T)</div>
+                  <div class="telemetry-card-val" id="shm-stat-period">0.00 s</div>
+                </div>
+                <div class="telemetry-card">
+                  <div class="telemetry-card-label">ความถี่ (f)</div>
+                  <div class="telemetry-card-val" id="shm-stat-freq">0.00 Hz</div>
+                </div>
+                <div class="telemetry-card">
+                  <div class="telemetry-card-label">ความเร็วสูงสุด ($v_{\max}$)</div>
+                  <div class="telemetry-card-val" id="shm-stat-vmax">0.00 m/s</div>
+                </div>
+                <div class="telemetry-card">
+                  <div class="telemetry-card-label">ความเร่งสูงสุด ($a_{\max}$)</div>
+                  <div class="telemetry-card-val" id="shm-stat-amax">0.00 m/s²</div>
+                </div>
+              </div>
+
+              <div style="font-size: 0.8rem; color: #64748b; line-height: 1.4; margin-top: 0.5rem;">
+                💡 <b>กฎอนุรักษ์พลังงาน:</b> ที่จุดสูงสุด $v=0, E_k=0$ พลังงานทั้งหมดกลายเป็น $E_p$ สูงสุด
+                เมื่อเคลื่อนที่ผ่านจุดต่ำสุด (สมดุล) $E_p=0$ พลังงานเปลี่ยนเป็น $E_k$ สูงสุด ($v=v_{\max}$)
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 1.5: สรุปบทเรียน (SUMMARY)
+       ========================================== -->
+  <section class="content-section" id="section-summary">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">สรุปสาระสำคัญ</span>
+        <h2 class="section-title">สรุปเนื้อหาบทเรียน (Chapter Summary)</h2>
+        <p class="section-desc">รวบรวมหลักการสำคัญและตารางสูตรฟิสิกส์พร้อมหน่วยเอสไอครบถ้วน</p>
+      </div>
+
+      <!-- 3 Columns Summary Cards -->
+      <div class="three-col-grid">
+        <div class="card" style="margin-bottom: 0;">
+          <h3 class="card-title" style="font-size: 1.2rem; color: var(--primary);">1.1 การเคลื่อนที่แนวตรง</h3>
+          <ul
+            style="padding-left: 1.25rem; font-size: 0.95rem; color: #334155; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li><b>ระยะทาง:</b> ความยาวตามเส้นทางจริง (สเกลาร์, หน่วย $\text{m}$)</li>
+            <li><b>การกระจัด:</b> ลากตรงจากจุดเริ่มต้นไปจุดสุดท้าย (เวกเตอร์, หน่วย $\text{m}$)</li>
+            <li><b>อัตราเร็ว:</b> ระยะทางต่อเวลา ($v = \frac{s}{t}$)</li>
+            <li><b>ความเร็ว:</b> การกระจัดต่อเวลา ($\overset{\rightharpoonup}{v} =
+              \frac{\Delta\overset{\rightharpoonup}{s}}{t}$)</li>
+            <li><b>ความเร่ง:</b> ความเร็วที่เปลี่ยนไปต่อเวลา ($\overset{\rightharpoonup}{a} =
+              \frac{\Delta\overset{\rightharpoonup}{v}}{t}$)</li>
+            <li><b>การตกแบบเสรี:</b> วัตถุตกลงด้วยความเร่งคงตัว $g \approx 9.8\text{ m/s}^2$ ดิ่งลง ไม่ขึ้นกับมวล</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-bottom: 0;">
+          <h3 class="card-title" style="font-size: 1.2rem; color: var(--accent-emerald);">1.2 แรงและการเคลื่อนที่</h3>
+          <ul
+            style="padding-left: 1.25rem; font-size: 0.95rem; color: #334155; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li><b>กฎข้อ 1:</b> สภาพอยู่นิ่งหรือ $\overset{\rightharpoonup}{v}$ คงตัวเมื่อ
+              $\Sigma\overset{\rightharpoonup}{F} = 0$</li>
+            <li><b>กฎข้อ 2:</b> $\Sigma\overset{\rightharpoonup}{F} = m\overset{\rightharpoonup}{a}$
+              ความเร่งแปรผันตรงกับแรง และแปรผกผันกับมวล</li>
+            <li><b>กฎข้อ 3:</b> แรงกิริยาและแรงปฏิกิริยามีขนาดเท่ากัน ทิศตรงข้าม เกิดพร้อมกัน กระทำคนละวัตถุ</li>
+            <li><b>การหาแรงลัพธ์:</b> รวมแบบเวกเตอร์ด้วยวิธีสร้างรูปสามเหลี่ยม (หางต่อหัว) หรือรูปสี่เหลี่ยมด้านขนาน
+              (หางต่อหาง)</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-bottom: 0;">
+          <h3 class="card-title" style="font-size: 1.2rem; color: var(--accent-purple);">1.3 การเคลื่อนที่แบบต่าง ๆ</h3>
+          <ul
+            style="padding-left: 1.25rem; font-size: 0.95rem; color: #334155; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li><b>โพรเจกไทล์:</b> วิถีโค้ง 2 มิติ แนวราบ $v_x$ คงตัว แนวดิ่ง $a_y = g$ ตกอิสระ มุม $45^\circ$ ตกไกลสุด
+            </li>
+            <li><b>วงกลม:</b> แรงและความเร่งสู่ศูนย์กลางพุ่งเข้าหาจุดศูนย์กลางตลอดเวลา ความเร็วอยู่ในแนวสัมผัสตั้งฉาก
+              ($90^\circ$) กับแรง</li>
+            <li><b>การสั่น:</b> เคลื่อนที่กลับไปกลับมาซ้ำแนวเดิม ที่จุดสมดุลความเร็วสูงสุด ความเร่งเป็นศูนย์
+              ที่จุดปลายความเร็วเป็นศูนย์ ความเร่งสูงสุดพุ่งเข้าหาจุดสมดุล</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Master Formulas Table -->
+      <div class="card" style="margin-top: 2rem;">
+        <h3 class="card-title">📊 ตารางสรุปสูตรคำนวณและหน่วยวัดในระบบเอสไอ (SI Units Breakdown)</h3>
+        <div class="unit-table-wrapper">
+          <table class="unit-table">
+            <thead>
+              <tr>
+                <th>หัวข้อ</th>
+                <th>สูตรความสัมพันธ์ (LaTeX)</th>
+                <th>คำอธิบายตัวแปร</th>
+                <th>หน่วย SI ของผลลัพธ์</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>อัตราเร็วเฉลี่ย</b></td>
+                <td>$$ v_{av} = \frac{s}{\Delta t} $$</td>
+                <td>$s =$ ระยะทาง ($\text{m}$), $\Delta t =$ ช่วงเวลา ($\text{s}$)</td>
+                <td><span class="unit-badge">m/s</span> (เมตร/วินาที)</td>
+              </tr>
+              <tr>
+                <td><b>ความเร็วเฉลี่ย</b></td>
+                <td>$$ \overset{\rightharpoonup}{v}_{av} = \frac{\Delta\overset{\rightharpoonup}{s}}{\Delta t} $$</td>
+                <td>$\Delta\overset{\rightharpoonup}{s} =$ การกระจัด ($\text{m}$), $\Delta t =$ ช่วงเวลา ($\text{s}$)
+                </td>
+                <td><span class="unit-badge">m/s</span> (เมตร/วินาที)</td>
+              </tr>
+              <tr>
+                <td><b>ความเร่งเฉลี่ย</b></td>
+                <td>$$ \overset{\rightharpoonup}{a}_{av} = \frac{\Delta\overset{\rightharpoonup}{v}}{\Delta t} =
+                  \frac{\overset{\rightharpoonup}{v} - \overset{\rightharpoonup}{u}}{\Delta t} $$</td>
+                <td>$\overset{\rightharpoonup}{u} =$ ความเร็วต้น, $\overset{\rightharpoonup}{v} =$ ความเร็วปลาย
+                  ($\text{m/s}$)</td>
+                <td><span class="unit-badge">m/s²</span> (เมตร/วินาที²)</td>
+              </tr>
+              <tr>
+                <td><b>กฎข้อ 2 นิวตัน</b></td>
+                <td>$$ \Sigma\overset{\rightharpoonup}{F} = m\overset{\rightharpoonup}{a} $$</td>
+                <td>$m =$ มวลของวัตถุ ($\text{kg}$), $\overset{\rightharpoonup}{a} =$ ความเร่ง ($\text{m/s}^2$)</td>
+                <td><span class="unit-badge">N (kg·m/s²)</span> (นิวตัน)</td>
+              </tr>
+              <tr>
+                <td><b>แรงลัพธ์ทำมุม</b></td>
+                <td>$$ R = \sqrt{F_1^2 + F_2^2 + 2F_1F_2\cos\theta} $$</td>
+                <td>$F_1, F_2 =$ ขนาดของแรง ($\text{N}$), $\theta =$ มุมระหว่างแรง</td>
+                <td><span class="unit-badge">N</span> (นิวตัน)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 1.6: แบบทดสอบท้ายบทเรียน (QUIZ ENGINE)
+       ========================================== -->
+  <section class="content-section quiz-section" id="section-quiz">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">แบบทดสอบท้ายบทเรียน</span>
+        <h2 class="section-title">แบบทดสอบวัดผลการเรียนรู้ (Interactive Quiz)</h2>
+        <p class="section-desc">ทดสอบความเข้าใจ 2 ชุด รวม 20 ข้อ พร้อมเฉลยและวิธีคิดอธิบายอย่างเป็นขั้นตอน</p>
+      </div>
+
+      <!-- Quiz Set Switcher -->
+      <div class="quiz-set-selector">
+        <button class="quiz-set-btn active" data-set="set1">
+          <div class="quiz-set-btn-title">📝 แบบทดสอบ ชุดที่ 1 (10 ข้อ)</div>
+          <div class="quiz-set-btn-desc">การเคลื่อนที่แนวตรง, ระยะทาง-การกระจัด, ความเร็ว, ความเร่ง และกฎของนิวตัน</div>
+        </button>
+        <button class="quiz-set-btn" data-set="set2">
+          <div class="quiz-set-btn-title">🎯 แบบทดสอบ ชุดที่ 2 (10 ข้อ)</div>
+          <div class="quiz-set-btn-desc">การหาแรงลัพธ์, แรงกิริยา-ปฏิกิริยา, โพรเจกไทล์, วงกลม และการสั่น (SHM)</div>
+        </button>
+      </div>
+
+      <!-- Active Quiz Info & Progress -->
+      <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem;">
+        <div>
+          <h3 id="quiz-active-title" style="font-size: 1.25rem; color: var(--text-main);">ชุดที่ 1</h3>
+          <p id="quiz-active-desc" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;">
+            คำอธิบายชุดแบบทดสอบ</p>
+        </div>
+        <div id="quiz-progress-text" style="font-family: 'Inter', sans-serif; font-weight: 600; color: var(--primary);">
+          คำถามข้อที่ 1 จาก 10
+        </div>
+      </div>
+
+      <div class="quiz-progress-bar-container">
+        <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+      </div>
+
+      <!-- Question Container (Dynamically rendered via app.js) -->
+      <div id="quiz-question-container"></div>
+
+      <!-- Result Container (Shown when finished) -->
+      <div id="quiz-result-container" style="display: none;"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-teacher-name">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
+      <div class="footer-curriculum">
+        กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี | รายวิชาวิทยาศาสตร์กายภาพ 2 (ว30102) ระดับชั้นมัธยมศึกษาปีที่ 5
+      </div>
+      <div class="footer-subtext">
+        เนื้อหาอ้างอิงตามหลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน พ.ศ. 2551 (ฉบับปรับปรุง พ.ศ. 2560) สสวท.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="quiz-data.js"></script>
+  <script src="simulations.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
