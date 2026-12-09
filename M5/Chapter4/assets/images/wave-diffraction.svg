@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 480" width="100%" height="100%">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b" />
+    </marker>
+    <filter id="shadowDif" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <rect width="850" height="480" fill="#f8fafc" rx="16" />
+
+  <!-- LEFT: ช่องแคบ d <= lambda (เลี้ยวเบนเด่นชัด เป็นคลื่นวงกลม) -->
+  <g transform="translate(25, 20)">
+    <rect width="385" height="440" fill="#ffffff" rx="12" stroke="#e2e8f0" stroke-width="1.5" filter="url(#shadowDif)" />
+    
+    <rect x="15" y="15" width="220" height="30" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1" />
+    <text x="25" y="35" font-family="'Sarabun', sans-serif" font-size="13.5" font-weight="700" fill="#1e40af">ก. ช่องแคบขนาด d ≤ λ</text>
+    <text x="20" y="65" font-family="'Sarabun', sans-serif" font-size="12" font-weight="600" fill="#2563eb">✨ เลี้ยวเบนได้ชัดเจน เกิดหน้าคลื่นวงกลมสมบูรณ์</text>
+
+    <!-- Incident plane waves from left -->
+    <g stroke="#3b82f6" stroke-width="2.5">
+      <line x1="40" y1="90" x2="40" y2="350" />
+      <line x1="75" y1="90" x2="75" y2="350" />
+      <line x1="110" y1="90" x2="110" y2="350" />
+      <line x1="145" y1="90" x2="145" y2="350" />
+    </g>
+
+    <!-- Direction arrow -->
+    <line x1="60" y1="120" x2="110" y2="120" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="70" y="112" font-family="'Sarabun', sans-serif" font-size="11" font-weight="600" fill="#1e293b">v (ทิศคลื่น ➔)</text>
+
+    <!-- Slit Barriers at x = 175 -->
+    <!-- Top barrier -->
+    <rect x="175" y="80" width="16" height="125" fill="#475569" rx="2" />
+    <!-- Bottom barrier -->
+    <rect x="175" y="235" width="16" height="125" fill="#475569" rx="2" />
+
+    <!-- Slit gap (d = 30px, while lambda = 35px => d <= lambda) -->
+    <line x1="165" y1="205" x2="165" y2="235" stroke="#dc2626" stroke-width="1.5" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="145" y="224" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#dc2626">d</text>
+
+    <!-- Diffracted circular waves spreading out from slit (185, 220) -->
+    <g stroke="#0284c7" stroke-width="2.5" fill="none">
+      <path d="M 185 185 A 35 35 0 0 1 185 255" />
+      <path d="M 185 150 A 70 70 0 0 1 185 290" />
+      <path d="M 185 115 A 105 105 0 0 1 185 325" />
+      <path d="M 185 80 A 140 140 0 0 1 185 360" />
+      <path d="M 195 50 A 175 175 0 0 1 195 390" />
+    </g>
+
+    <!-- Huygens' secondary source point -->
+    <circle cx="185" cy="220" r="4" fill="#dc2626" />
+
+    <!-- Explanation Box -->
+    <rect x="15" y="380" width="355" height="48" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+    <text x="25" y="400" font-family="'Sarabun', sans-serif" font-size="11" fill="#334155">
+      เมื่อความกว้างช่องแคบ d น้อยกว่าหรือเท่ากับ λ
+    </text>
+    <text x="25" y="418" font-family="'Sarabun', sans-serif" font-size="11" font-weight="600" fill="#0369a1">
+      ช่องแคบทำหน้าที่เสมือนแหล่งกำเนิดคลื่นจุด (หลักของฮอยเกนส์)
+    </text>
+  </g>
+
+  <!-- RIGHT: ช่องกว้าง d > lambda (ตรงกลางเป็นหน้าตรง โค้งเฉพาะขอบ) -->
+  <g transform="translate(440, 20)">
+    <rect width="385" height="440" fill="#ffffff" rx="12" stroke="#e2e8f0" stroke-width="1.5" filter="url(#shadowDif)" />
+
+    <rect x="15" y="15" width="220" height="30" rx="6" fill="#fef3c7" stroke="#fde68a" stroke-width="1" />
+    <text x="25" y="35" font-family="'Sarabun', sans-serif" font-size="13.5" font-weight="700" fill="#92400e">ข. ช่องกว้างขนาด d &gt; λ</text>
+    <text x="20" y="65" font-family="'Sarabun', sans-serif" font-size="12" font-weight="600" fill="#d97706">⚠️ เลี้ยวเบนน้อย กลางยังตรง โค้งเฉพาะที่ขอบ</text>
+
+    <!-- Incident plane waves from left -->
+    <g stroke="#3b82f6" stroke-width="2.5">
+      <line x1="40" y1="90" x2="40" y2="350" />
+      <line x1="75" y1="90" x2="75" y2="350" />
+      <line x1="110" y1="90" x2="110" y2="350" />
+      <line x1="145" y1="90" x2="145" y2="350" />
+    </g>
+
+    <!-- Direction arrow -->
+    <line x1="60" y1="120" x2="110" y2="120" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="70" y="112" font-family="'Sarabun', sans-serif" font-size="11" font-weight="600" fill="#1e293b">v (ทิศคลื่น ➔)</text>
+
+    <!-- Slit Barriers with wide opening (d = 100px) -->
+    <!-- Top barrier -->
+    <rect x="175" y="80" width="16" height="85" fill="#475569" rx="2" />
+    <!-- Bottom barrier -->
+    <rect x="175" y="275" width="16" height="85" fill="#475569" rx="2" />
+
+    <!-- Slit gap measurement d -->
+    <line x1="165" y1="165" x2="165" y2="275" stroke="#dc2626" stroke-width="1.5" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="140" y="225" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#dc2626">d &gt; λ</text>
+
+    <!-- Wavefronts passing through wide slit: straight center, curved edges -->
+    <g stroke="#0d9488" stroke-width="2.5" fill="none">
+      <!-- Wave 1 (x offset 35) -->
+      <path d="M 210 145 C 210 165, 210 170, 210 180 L 210 260 C 210 270, 210 275, 210 295" />
+      <!-- Wave 2 (x offset 70) -->
+      <path d="M 225 125 C 240 145, 245 160, 245 180 L 245 260 C 245 280, 240 295, 225 315" />
+      <!-- Wave 3 (x offset 105) -->
+      <path d="M 250 105 C 275 130, 280 155, 280 180 L 280 260 C 280 285, 275 310, 250 335" />
+      <!-- Wave 4 (x offset 140) -->
+      <path d="M 275 85 C 310 115, 315 145, 315 180 L 315 260 C 315 295, 310 325, 275 355" />
+      <!-- Wave 5 (x offset 175) -->
+      <path d="M 300 65 C 345 100, 350 140, 350 180 L 350 260 C 350 300, 345 340, 300 375" />
+    </g>
+
+    <!-- Center straight region note -->
+    <line x1="280" y1="220" x2="350" y2="220" stroke="#047857" stroke-width="1.5" stroke-dasharray="3,3" />
+    <text x="355" y="224" font-family="'Sarabun', sans-serif" font-size="11" font-weight="600" fill="#047857">หน้าตรงคงเดิม</text>
+
+    <!-- Edge curved region note -->
+    <text x="270" y="130" font-family="'Sarabun', sans-serif" font-size="10.5" fill="#d97706">โค้งเฉพาะขอบ</text>
+
+    <!-- Explanation Box -->
+    <rect x="15" y="380" width="355" height="48" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+    <text x="25" y="400" font-family="'Sarabun', sans-serif" font-size="11" fill="#334155">
+      เมื่อช่องกว้าง d มากกว่า λ มาก คลื่นส่วนใหญ่เคลื่อนที่ผ่านเป็นเส้นตรง
+    </text>
+    <text x="25" y="418" font-family="'Sarabun', sans-serif" font-size="11" font-weight="600" fill="#b45309">
+      การเลี้ยวเบนจะสังเกตเห็นได้เฉพาะบริเวณริมขอบของสิ่งกีดขวางเท่านั้น
+    </text>
+  </g>
+</svg>

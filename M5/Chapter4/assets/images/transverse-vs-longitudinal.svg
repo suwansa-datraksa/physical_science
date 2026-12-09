@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 500" width="100%" height="100%">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+    <filter id="shadow2" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <rect width="850" height="500" fill="#f8fafc" rx="16" />
+
+  <!-- SECTION 1: Transverse Wave (คลื่นตามขวาง) -->
+  <g transform="translate(25, 20)">
+    <rect width="800" height="215" fill="#ffffff" rx="12" stroke="#e2e8f0" stroke-width="1.5" filter="url(#shadow2)" />
+    <rect x="20" y="15" width="220" height="32" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1" />
+    <text x="30" y="36" font-family="'Sarabun', sans-serif" font-size="15" font-weight="700" fill="#1e40af">1. คลื่นตามขวาง (Transverse Wave)</text>
+    
+    <!-- Equilibrium line -->
+    <line x1="50" y1="120" x2="750" y2="120" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+
+    <!-- Transverse wave path -->
+    <path d="M 70 120 
+             C 120 40, 180 40, 230 120 
+             C 280 200, 340 200, 390 120 
+             C 440 40, 500 40, 550 120 
+             C 600 200, 660 200, 710 120" 
+          fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Wave propagation vector -->
+    <line x1="580" y1="35" x2="680" y2="35" stroke="#059669" stroke-width="2.5" marker-end="url(#arrow)" />
+    <text x="690" y="39" font-family="'Sarabun', sans-serif" font-size="13" font-weight="600" fill="#065f46">ทิศคลื่น (v ➔)</text>
+
+    <!-- Particle oscillation (vertical) -->
+    <g transform="translate(230, 120)">
+      <circle cx="0" cy="0" r="6" fill="#dc2626" />
+      <line x1="0" y1="-45" x2="0" y2="45" stroke="#dc2626" stroke-width="2.5" marker-start="url(#arrowRed)" marker-end="url(#arrowRed)" />
+      <text x="12" y="5" font-family="'Sarabun', sans-serif" font-size="12" font-weight="600" fill="#dc2626">อนุภาคสั่นขึ้น-ลง (ตั้งฉากกับทิศคลื่น)</text>
+    </g>
+
+    <!-- Examples / description -->
+    <rect x="50" y="175" width="700" height="28" rx="6" fill="#f8fafc" />
+    <text x="400" y="194" font-family="'Sarabun', sans-serif" font-size="13" fill="#475569" text-anchor="middle">
+      <tspan font-weight="600" fill="#1e293b">ตัวอย่าง:</tspan> คลื่นในเส้นเชือก, คลื่นผิวน้ำ, คลื่นสปริงสะบัดขึ้นลง/ซ้ายขวา
+    </text>
+  </g>
+
+  <!-- SECTION 2: Longitudinal Wave (คลื่นตามยาว) -->
+  <g transform="translate(25, 255)">
+    <rect width="800" height="225" fill="#ffffff" rx="12" stroke="#e2e8f0" stroke-width="1.5" filter="url(#shadow2)" />
+    <rect x="20" y="15" width="220" height="32" rx="6" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1" />
+    <text x="30" y="36" font-family="'Sarabun', sans-serif" font-size="15" font-weight="700" fill="#166534">2. คลื่นตามยาว (Longitudinal Wave)</text>
+
+    <!-- Wave propagation vector -->
+    <line x1="580" y1="35" x2="680" y2="35" stroke="#059669" stroke-width="2.5" marker-end="url(#arrow)" />
+    <text x="690" y="39" font-family="'Sarabun', sans-serif" font-size="13" font-weight="600" fill="#065f46">ทิศคลื่น (v ➔)</text>
+
+    <!-- Spring representation with compression and rarefaction -->
+    <!-- Compression 1 (x: 90 to 170), Rarefaction 1 (x: 170 to 300), Compression 2 (x: 300 to 380), Rarefaction 2 (x: 380 to 510), Compression 3 (x: 510 to 590) -->
+    
+    <!-- Shaded zone for compression -->
+    <rect x="90" y="65" width="80" height="75" fill="#fee2e2" opacity="0.5" rx="4" />
+    <rect x="300" y="65" width="80" height="75" fill="#fee2e2" opacity="0.5" rx="4" />
+    <rect x="510" y="65" width="80" height="75" fill="#fee2e2" opacity="0.5" rx="4" />
+
+    <!-- Shaded zone for rarefaction -->
+    <rect x="170" y="65" width="130" height="75" fill="#e0f2fe" opacity="0.5" rx="4" />
+    <rect x="380" y="65" width="130" height="75" fill="#e0f2fe" opacity="0.5" rx="4" />
+
+    <!-- Vertical coils of spring -->
+    <!-- Comp 1 -->
+    <g stroke="#0369a1" stroke-width="2.5" stroke-linecap="round">
+      <line x1="95" y1="75" x2="95" y2="130" />
+      <line x1="105" y1="75" x2="105" y2="130" />
+      <line x1="115" y1="75" x2="115" y2="130" />
+      <line x1="125" y1="75" x2="125" y2="130" />
+      <line x1="135" y1="75" x2="135" y2="130" />
+      <line x1="145" y1="75" x2="145" y2="130" />
+      <line x1="155" y1="75" x2="155" y2="130" />
+      <line x1="165" y1="75" x2="165" y2="130" />
+      
+      <!-- Rare 1 -->
+      <line x1="190" y1="75" x2="190" y2="130" />
+      <line x1="225" y1="75" x2="225" y2="130" />
+      <line x1="260" y1="75" x2="260" y2="130" />
+      
+      <!-- Comp 2 -->
+      <line x1="305" y1="75" x2="305" y2="130" />
+      <line x1="315" y1="75" x2="315" y2="130" />
+      <line x1="325" y1="75" x2="325" y2="130" />
+      <line x1="335" y1="75" x2="335" y2="130" />
+      <line x1="345" y1="75" x2="345" y2="130" />
+      <line x1="355" y1="75" x2="355" y2="130" />
+      <line x1="365" y1="75" x2="365" y2="130" />
+      <line x1="375" y1="75" x2="375" y2="130" />
+
+      <!-- Rare 2 -->
+      <line x1="405" y1="75" x2="405" y2="130" />
+      <line x1="440" y1="75" x2="440" y2="130" />
+      <line x1="475" y1="75" x2="475" y2="130" />
+
+      <!-- Comp 3 -->
+      <line x1="515" y1="75" x2="515" y2="130" />
+      <line x1="525" y1="75" x2="525" y2="130" />
+      <line x1="535" y1="75" x2="535" y2="130" />
+      <line x1="545" y1="75" x2="545" y2="130" />
+      <line x1="555" y1="75" x2="555" y2="130" />
+      <line x1="565" y1="75" x2="565" y2="130" />
+      <line x1="575" y1="75" x2="575" y2="130" />
+      <line x1="585" y1="75" x2="585" y2="130" />
+
+      <!-- Tail -->
+      <line x1="620" y1="75" x2="620" y2="130" />
+      <line x1="660" y1="75" x2="660" y2="130" />
+      <line x1="700" y1="75" x2="700" y2="130" />
+    </g>
+
+    <!-- Labels for Compression and Rarefaction -->
+    <text x="130" y="155" font-family="'Sarabun', sans-serif" font-size="12" font-weight="700" fill="#dc2626" text-anchor="middle">ส่วนอัด (Compression)</text>
+    <text x="235" y="155" font-family="'Sarabun', sans-serif" font-size="12" font-weight="700" fill="#0284c7" text-anchor="middle">ส่วนขยาย (Rarefaction)</text>
+    <text x="340" y="155" font-family="'Sarabun', sans-serif" font-size="12" font-weight="700" fill="#dc2626" text-anchor="middle">ส่วนอัด (Compression)</text>
+
+    <!-- Wavelength measurement for longitudinal wave -->
+    <line x1="130" y1="58" x2="340" y2="58" stroke="#7c3aed" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <text x="235" y="52" font-family="'Sarabun', sans-serif" font-size="12" font-weight="600" fill="#7c3aed" text-anchor="middle">ความยาวคลื่น (λ)</text>
+
+    <!-- Particle vibration marker (horizontal) -->
+    <g transform="translate(680, 100)">
+      <line x1="-30" y1="0" x2="30" y2="0" stroke="#dc2626" stroke-width="2.5" marker-start="url(#arrowRed)" marker-end="url(#arrowRed)" />
+      <circle cx="0" cy="0" r="5" fill="#dc2626" />
+      <text x="0" y="24" font-family="'Sarabun', sans-serif" font-size="11" font-weight="600" fill="#dc2626" text-anchor="middle">อนุภาคสั่นขนานแนวคลื่น</text>
+    </g>
+
+    <!-- Examples / description -->
+    <rect x="50" y="180" width="700" height="28" rx="6" fill="#f8fafc" />
+    <text x="400" y="199" font-family="'Sarabun', sans-serif" font-size="13" fill="#475569" text-anchor="middle">
+      <tspan font-weight="600" fill="#1e293b">ตัวอย่าง:</tspan> คลื่นเสียง (Sound wave), คลื่นจากการอัดขยายสปริง, คลื่นปฐมภูมิ (P-wave) ของแผ่นดินไหว
+    </text>
+  </g>
+</svg>

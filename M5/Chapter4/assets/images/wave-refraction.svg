@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 500" width="100%" height="100%">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b" />
+    </marker>
+    <marker id="arrowDeep" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arrowShallow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488" />
+    </marker>
+    <filter id="shadowRef" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <rect width="850" height="500" fill="#f8fafc" rx="16" />
+  <rect x="25" y="20" width="800" height="460" fill="#ffffff" rx="12" stroke="#e2e8f0" stroke-width="1.5" filter="url(#shadowRef)" />
+
+  <text x="50" y="52" font-family="'Sarabun', sans-serif" font-size="18" font-weight="700" fill="#0f172a">การหักเหของคลื่นน้ำ: บริเวณน้ำลึกสู่น้ำตื้น (Refraction)</text>
+
+  <!-- Split Region: Boundary at y = 250 -->
+  <!-- Top: Deep Water (น้ำลึก) -->
+  <rect x="40" y="70" width="770" height="180" fill="#eff6ff" />
+  <text x="60" y="100" font-family="'Sarabun', sans-serif" font-size="15" font-weight="700" fill="#1e40af">บริเวณน้ำลึก (Medium 1: Deep Water)</text>
+  <text x="60" y="125" font-family="'Sarabun', sans-serif" font-size="13" fill="#3b82f6">• อัตราเร็วคลื่นสูง (v₁ มาก)</text>
+  <text x="60" y="145" font-family="'Sarabun', sans-serif" font-size="13" fill="#3b82f6">• ความยาวคลื่นยาว (λ₁ มาก)</text>
+  <text x="60" y="165" font-family="'Sarabun', sans-serif" font-size="13" fill="#3b82f6">• มุมเทียบเส้นแนวฉากกว้าง (θ₁ โต)</text>
+
+  <!-- Bottom: Shallow Water (น้ำตื้น) -->
+  <rect x="40" y="250" width="770" height="210" fill="#f0fdfa" />
+  <text x="60" y="285" font-family="'Sarabun', sans-serif" font-size="15" font-weight="700" fill="#0f766e">บริเวณน้ำตื้น (Medium 2: Shallow Water)</text>
+  <text x="60" y="310" font-family="'Sarabun', sans-serif" font-size="13" fill="#0d9488">• อัตราเร็วคลื่นลดลง (v₂ น้อย)</text>
+  <text x="60" y="330" font-family="'Sarabun', sans-serif" font-size="13" fill="#0d9488">• ความยาวคลื่นสั้นลง (λ₂ น้อย)</text>
+  <text x="60" y="350" font-family="'Sarabun', sans-serif" font-size="13" fill="#0d9488">• มุมเบนเข้าหาเส้นแนวฉาก (θ₂ เล็ก)</text>
+  <text x="60" y="380" font-family="'Sarabun', sans-serif" font-size="13" font-weight="700" fill="#dc2626">★ ความถี่คงที่เสมอ: f₁ = f₂</text>
+
+  <!-- Boundary Line -->
+  <line x1="40" y1="250" x2="810" y2="250" stroke="#0284c7" stroke-width="2.5" />
+  <text x="790" y="242" font-family="'Sarabun', sans-serif" font-size="12" font-weight="600" fill="#0284c7" text-anchor="end">รอยต่อตัวกลาง (Boundary)</text>
+
+  <!-- Normal Line at x = 520 -->
+  <line x1="520" y1="80" x2="520" y2="440" stroke="#64748b" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="525" y="95" font-family="'Sarabun', sans-serif" font-size="12" font-weight="600" fill="#475569">เส้นแนวฉาก (Normal Line)</text>
+
+  <!-- Incident Ray (Medium 1: theta_1 = 45 deg) -->
+  <!-- Starts at (380, 110) ends at (520, 250) -->
+  <line x1="380" y1="110" x2="520" y2="250" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#arrowDeep)" />
+  <text x="350" y="105" font-family="'Sarabun', sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">ทิศคลื่นตกกระทบ (v₁ ➔)</text>
+
+  <!-- Incident wavefronts (spaced wide, lambda_1 = 40px) -->
+  <g stroke="#60a5fa" stroke-width="2.5">
+    <line x1="320" y1="170" x2="420" y2="70" />
+    <line x1="360" y1="210" x2="460" y2="110" />
+    <line x1="400" y1="250" x2="500" y2="150" />
+    <line x1="440" y1="290" x2="540" y2="190" stroke-dasharray="2,2" opacity="0.4" />
+  </g>
+  <!-- lambda 1 marker -->
+  <line x1="330" y1="115" x2="370" y2="155" stroke="#1e40af" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+  <text x="330" y="145" font-family="'Sarabun', sans-serif" font-size="12" font-weight="700" fill="#1e40af">λ₁ (ยาว)</text>
+
+  <!-- Refracted Ray (Medium 2: theta_2 = 25 deg, bends toward normal) -->
+  <!-- dx = 80, dy = 170 => from (520, 250) to (600, 420) -->
+  <line x1="520" y1="250" x2="600" y2="420" stroke="#0d9488" stroke-width="3.5" marker-end="url(#arrowShallow)" />
+  <text x="615" y="425" font-family="'Sarabun', sans-serif" font-size="13" font-weight="700" fill="#0d9488">ทิศคลื่นหักเห (➔ v₂)</text>
+
+  <!-- Refracted wavefronts (spaced narrow, lambda_2 = 24px) -->
+  <!-- Ray direction is (80, 170), normal to ray is (170, -80) -->
+  <g stroke="#2dd4bf" stroke-width="2.5">
+    <line x1="450" y1="270" x2="590" y2="204" />
+    <line x1="470" y1="310" x2="610" y2="244" />
+    <line x1="490" y1="350" x2="630" y2="284" />
+    <line x1="510" y1="390" x2="650" y2="324" />
+    <line x1="530" y1="430" x2="670" y2="364" />
+  </g>
+  <!-- lambda 2 marker -->
+  <line x1="645" y1="330" x2="665" y2="370" stroke="#0f766e" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+  <text x="670" y="355" font-family="'Sarabun', sans-serif" font-size="12" font-weight="700" fill="#0f766e">λ₂ (สั้น)</text>
+
+  <!-- Arc theta 1 -->
+  <path d="M 470 200 A 70 70 0 0 1 520 180" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  <text x="480" y="180" font-family="'Sarabun', sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">θ₁</text>
+
+  <!-- Arc theta 2 -->
+  <path d="M 520 310 A 60 60 0 0 1 545 303" fill="none" stroke="#0d9488" stroke-width="2" />
+  <text x="532" y="330" font-family="'Sarabun', sans-serif" font-size="14" font-weight="700" fill="#0d9488">θ₂</text>
+
+  <!-- Snell's Law Card -->
+  <g transform="translate(40, 400)">
+    <rect width="360" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+    <text x="180" y="32" font-family="'Sarabun', sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">
+      sin θ₁ / sin θ₂ = v₁ / v₂ = λ₁ / λ₂
+    </text>
+  </g>
+</svg>
