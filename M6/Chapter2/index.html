@@ -1,0 +1,1657 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ดาวฤกษ์ | วิทยาศาสตร์โลกและอวกาศ ม.4-6</title>
+  <meta name="description"
+    content="สื่อการเรียนรู้เรื่องดาวฤกษ์ วิชาวิทยาศาสตร์โลกและอวกาศ ระดับชั้นมัธยมศึกษาปีที่ 4-6 จัดทำโดย ครูสุวรรณษา เดชรักษา" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=Kanit:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="nav-icon">⭐</span>
+        <span class="nav-title">ดาวฤกษ์</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="เมนู">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link active" data-section="hero">หน้าหลัก</a></li>
+        <li><a href="#properties" class="nav-link" data-section="properties">สมบัติดาวฤกษ์</a></li>
+        <li><a href="#evolution" class="nav-link" data-section="evolution">วิวัฒนาการ</a></li>
+        <li><a href="#quiz" class="nav-link" data-section="quiz">แบบทดสอบ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="star-field" id="star-field"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">วิทยาศาสตร์โลกและอวกาศ ม.4 - ม.6</div>
+      <h1 class="hero-title">ดาวฤกษ์<br /><span class="hero-subtitle-text">Stars</span></h1>
+      <p class="hero-desc">สำรวจโลกของดาวฤกษ์ ตั้งแต่สมบัติ การเกิด ไปจนถึงวิวัฒนาการอันน่าอัศจรรย์</p>
+      <div class="hero-topics">
+        <div class="topic-pill" onclick="scrollToSection('properties')">
+          <span>🌟</span> สมบัติของดาวฤกษ์
+        </div>
+        <div class="topic-pill" onclick="scrollToSection('evolution')">
+          <span>💫</span> กำเนิดและวิวัฒนาการ
+        </div>
+        <div class="topic-pill" onclick="scrollToSection('quiz')">
+          <span>📝</span> แบบทดสอบ
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="images/star_hero_banner.png" alt="ดาวฤกษ์" class="hero-img" onerror="this.style.display='none'" />
+    </div>
+    <div class="hero-scroll-hint" onclick="scrollToSection('properties')">
+      <span>เลื่อนเพื่อเรียนรู้</span>
+      <div class="scroll-arrow">▼</div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 1: สมบัติของดาวฤกษ์ -->
+  <!-- ============================================================ -->
+  <section class="section" id="properties">
+    <div class="section-header">
+      <div class="section-number">หน่วยที่ 1</div>
+      <h2 class="section-title">สมบัติของดาวฤกษ์</h2>
+      <p class="section-desc">อ้างอิงเนื้อหาจากหนังสือเรียนวิทยาศาสตร์โลกและอวกาศ ม.6 บทที่ 2 เรื่องดาวฤกษ์:
+        ความส่องสว่าง โชติมาตร สี อุณหภูมิผิว และชนิดสเปกตรัม</p>
+    </div>
+
+    <!-- Sub-topic Tabs -->
+    <div class="tab-container">
+      <div class="tab-nav" role="tablist">
+        <button class="tab-btn active" role="tab" data-tab="luminosity" id="tab-luminosity">
+          <span class="tab-icon">☀️</span>
+          ความส่องสว่างและโชติมาตร
+        </button>
+        <button class="tab-btn" role="tab" data-tab="spectrum" id="tab-spectrum">
+          <span class="tab-icon">🌈</span>
+          สี อุณหภูมิ และสเปกตรัม
+        </button>
+      </div>
+
+      <!-- Tab 1: Luminosity & Magnitude -->
+      <div class="tab-panel active" id="panel-luminosity" role="tabpanel">
+        <div class="content-grid">
+          <div class="content-main">
+
+            <div class="concept-card">
+              <div class="concept-icon">🔆</div>
+              <h3>กำลังส่องสว่างและความส่องสว่าง</h3>
+              <p><strong>กำลังส่องสว่าง (luminosity: L)</strong> คือพลังงานที่ดาวฤกษ์ปลดปล่อยออกมาในเวลา 1 วินาที
+                มีหน่วยเป็นวัตต์ (W) ขึ้นอยู่กับขนาดและอุณหภูมิผิวของดาว ส่วน <strong>ความส่องสว่าง (brightness:
+                  B)</strong> คือพลังงานที่ผู้สังเกตได้รับต่อพื้นที่ ณ ระยะห่างจากดาว มีหน่วยเป็นวัตต์ต่อตารางเมตร (W
+                m⁻²)</p>
+              <div class="formula-box">
+                <div class="formula-label">แนวคิดจากกิจกรรม 2.1 ในหนังสือเรียน</div>
+                <div class="formula">ความสว่างที่สังเกตได้ขึ้นอยู่กับกำลังส่องสว่างและระยะทาง</div>
+                <div class="formula-vars">
+                  <span
+                    class="var-item">ดาวที่อยู่ใกล้ผู้สังเกตอาจดูสว่างกว่าดาวที่มีกำลังส่องสว่างมากกว่าแต่ไกลกว่า</span>
+                  <span class="var-item">ตัวอย่าง: จากโลกเห็นดวงอาทิตย์สว่างกว่าดาวไรเจล
+                    เพราะดวงอาทิตย์อยู่ใกล้โลกมากกว่า</span>
+                </div>
+              </div>
+              <div class="info-box info-blue">
+                <strong>💡 ข้อสรุป:</strong> ความส่องสว่างที่มองเห็นจากโลกไม่ได้บอกกำลังส่องสว่างจริงเสมอไป
+                ต้องพิจารณาระยะทางร่วมด้วย
+              </div>
+            </div>
+
+            <div class="concept-card">
+              <div class="concept-icon">⭐</div>
+              <h3>โชติมาตร (Magnitude)</h3>
+              <p>โชติมาตรเป็นตัวเลขที่ใช้แสดงระดับความส่องสว่างของดาว โดย <strong>ค่าน้อยกว่าจะสว่างกว่า</strong>
+                และในปัจจุบันมีได้ทั้งค่าบวกและค่าลบ แบ่งใช้สำคัญเป็น 2 แบบ:</p>
+              <div class="two-col">
+                <div class="info-box info-amber">
+                  <h4>📍 โชติมาตรปรากฏ (m)</h4>
+                  <p>ความสว่างที่มองเห็นได้จากโลก <strong>ค่าน้อย = สว่างมาก</strong> ขึ้นอยู่กับระยะทางด้วย</p>
+                  <ul>
+                    <li>ดาวซิริอัส: m = −1.46</li>
+                    <li>ดวงอาทิตย์: m = −26.7</li>
+                    <li>ดาวไรเจล: m = 0.12</li>
+                  </ul>
+                </div>
+                <div class="info-box info-purple">
+                  <h4>🎯 โชติมาตรสัมบูรณ์ (M)</h4>
+                  <p>ความสว่างที่วัดที่ระยะ <strong>10 พาร์เซก (32.6 ปีแสง)</strong> จากดาว บอกความส่องสว่างที่แท้จริง
+                  </p>
+                  <ul>
+                    <li>ดวงอาทิตย์: M = 4.8</li>
+                    <li>ดาวซิริอัส: M = 1.5</li>
+                    <li>ดาวไรเจล: M = −7.8 (มีกำลังส่องสว่างมากกว่าดวงอาทิตย์)</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="formula-box">
+                <div class="formula-label">สมการระยะทางโมดูลัส (Distance Modulus)</div>
+                <div class="formula">m − M = 5 log(d/10)</div>
+                <div class="formula-vars">
+                  <span class="var-item"><var>m</var> = โชติมาตรปรากฏ</span>
+                  <span class="var-item"><var>M</var> = โชติมาตรสัมบูรณ์</span>
+                  <span class="var-item"><var>d</var> = ระยะทางจากโลก (หน่วยพาร์เซก)</span>
+                </div>
+              </div>
+
+              <div class="formula-box formula-secondary">
+                <div class="formula-label">สมการความสัมพันธ์ความสว่าง</div>
+                <div class="formula">m₁ − m₂ = −2.5 log(F₁/F₂)</div>
+                <div class="formula-vars">
+                  <span class="var-item"><var>F</var> = ฟลักซ์ความสว่างที่ตรวจวัดได้</span>
+                  <span class="var-item">ต่างกัน 1 โชติมาตร = สว่างต่างกัน ~2.512 เท่า</span>
+                  <span class="var-item">ต่างกัน 5 โชติมาตร = สว่างต่างกัน 100 เท่า</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Magnitude Calculator -->
+            <div class="interactive-card">
+              <h3>🧮 เครื่องคำนวณระยะทางดาวฤกษ์</h3>
+              <p class="interactive-desc">ป้อนค่าโชติมาตรปรากฏและโชติมาตรสัมบูรณ์
+                เพื่อคำนวณระยะทางพร้อมแสดงวิธีทำทีละขั้นตอน</p>
+
+              <div class="formula-box calc-formula">
+                <div class="formula-label">สูตรและหลักการคำนวณ (Distance Modulus)</div>
+                <div class="calc-formula-row">
+                  <div class="formula">m − M = 5 log(<span class="math-frac"><span class="math-num">d</span><span
+                        class="math-den">10</span></span>) = 5 log d − 5</div>
+                  <span class="formula-arrow-inline">⇒</span>
+                  <div class="formula">log d = <span class="math-frac"><span class="math-num">m − M + 5</span><span
+                        class="math-den">5</span></span> &nbsp;⇒&nbsp; d = 10<sup><span
+                        class="math-frac math-frac-sm"><span class="math-num">m − M + 5</span><span
+                          class="math-den">5</span></span></sup></div>
+                </div>
+                <div class="formula-vars">
+                  <span class="var-item"><var>m</var> = โชติมาตรปรากฏ</span>
+                  <span class="var-item"><var>M</var> = โชติมาตรสัมบูรณ์</span>
+                  <span class="var-item"><var>d</var> = ระยะทาง (หน่วยพาร์เซก, pc)</span>
+                  <span class="var-item">1 พาร์เซก (pc) ≈ 3.2616 ปีแสง (ly)</span>
+                </div>
+              </div>
+
+              <div class="preset-row">
+                <span class="preset-label">ตัวอย่างดาวฤกษ์:</span>
+                <button type="button" class="preset-btn" onclick="fillDistPreset(-1.46, 1.43)">⭐ ดาวซิริอัส (m=−1.46,
+                  M=+1.43)</button>
+                <button type="button" class="preset-btn" onclick="fillDistPreset(-26.74, 4.83)">☀️ ดวงอาทิตย์ (m=−26.74,
+                  M=+4.83)</button>
+                <button type="button" class="preset-btn" onclick="fillDistPreset(0.12, -7.84)">🔵 ดาวไรเจล (m=+0.12,
+                  M=−7.84)</button>
+                <button type="button" class="preset-btn" onclick="fillDistPreset(0.42, -5.85)">🔴 ดาวบีเทลจุส (m=+0.42,
+                  M=−5.85)</button>
+              </div>
+
+              <div class="calc-grid">
+                <div class="calc-group">
+                  <label for="app-mag">โชติมาตรปรากฏ (m)</label>
+                  <input type="number" id="app-mag" placeholder="เช่น -1.46" step="0.01" />
+                </div>
+                <div class="calc-group">
+                  <label for="abs-mag">โชติมาตรสัมบูรณ์ (M)</label>
+                  <input type="number" id="abs-mag" placeholder="เช่น +1.43" step="0.01" />
+                </div>
+              </div>
+              <button class="calc-btn" onclick="calcDistance()">คำนวณระยะทาง</button>
+              <div class="calc-result" id="dist-result"></div>
+
+              <div class="worked-example">
+                <div class="worked-title">📝 ตัวอย่างวิธีทำ: หาระยะทางของ<strong>ดาวซิริอัส</strong> (m = −1.46, M =
+                  +1.43)</div>
+                <ol class="worked-steps">
+                  <li><span class="worked-step-num">1</span> หาระยะทางโมดูลัส:
+                    <code>m − M = (−1.46) − (1.43) = −2.89</code></li>
+                  <li><span class="worked-step-num">2</span> แทนค่าหา log d:
+                    <code>log d = (−2.89 + 5) / 5 = 2.11 / 5 = 0.422</code></li>
+                  <li><span class="worked-step-num">3</span> ถอดลอการิทึมหา d:
+                    <code>d = 10<sup>0.422</sup> ≈ 2.64 พาร์เซก (pc)</code></li>
+                  <li><span class="worked-step-num">4</span> แปลงเป็นปีแสง: <code>2.64 × 3.2616 ≈ 8.62 ปีแสง</code></li>
+                </ol>
+              </div>
+            </div>
+
+          </div><!-- /content-main -->
+        </div><!-- /content-grid -->
+      </div><!-- /panel-luminosity -->
+
+      <!-- Tab 2: Color, Temperature & Spectrum -->
+      <div class="tab-panel" id="panel-spectrum" role="tabpanel">
+        <div class="content-main">
+
+          <div class="concept-card">
+            <div class="concept-icon">🌡️</div>
+            <h3>สี และอุณหภูมิผิวของดาวฤกษ์</h3>
+            <p>สีของดาวฤกษ์สัมพันธ์กับอุณหภูมิผิวและชนิดสเปกตรัม ดาวที่มีอุณหภูมิผิวสูงจะมีสีค่อนไปทางน้ำเงิน
+              ส่วนดาวที่มีอุณหภูมิผิวต่ำจะมีสีค่อนไปทางแดง ดวงอาทิตย์เป็นดาวสีเหลือง มีอุณหภูมิผิวประมาณ 5,800 เคลวิน
+            </p>
+
+            <!-- Color-Temperature Visual -->
+            <div class="star-color-bar">
+              <div class="color-bar-label">เย็น → ร้อน</div>
+              <div class="color-bar-track">
+                <div class="color-segment" style="background:#FF4800;" title="M - แดง ~3,000 K">M</div>
+                <div class="color-segment" style="background:#FF7300;" title="K - ส้ม ~4,500 K">K</div>
+                <div class="color-segment" style="background:#FFD000;" title="G - เหลือง ~5,800 K">G</div>
+                <div class="color-segment" style="background:#FFF5C8;" title="F - เหลืองขาว ~7,000 K">F</div>
+                <div class="color-segment" style="background:#F8F8FF;" title="A - ขาว ~9,500 K">A</div>
+                <div class="color-segment" style="background:#BBCCFF;" title="B - น้ำเงินขาว ~20,000 K">B</div>
+                <div class="color-segment" style="background:#9BB2FF;" title="O - น้ำเงิน ~40,000 K">O</div>
+              </div>
+              <div class="color-bar-label">← ลดลง อุณหภูมิผิว เพิ่มขึ้น →</div>
+            </div>
+
+            <div class="formula-box">
+              <div class="formula-label">แนวคิดจากกิจกรรม 2.2 ในหนังสือเรียน</div>
+              <div class="formula">สีของดาวฤกษ์ → อุณหภูมิผิว → ชนิดสเปกตรัม</div>
+              <div class="formula-vars">
+                <span class="var-item">O และ B: อุณหภูมิสูง สีค่อนไปทางน้ำเงิน</span>
+                <span class="var-item">G: สีเหลือง เช่น ดวงอาทิตย์</span>
+                <span class="var-item">K และ M: อุณหภูมิต่ำ สีส้มถึงแดง</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="concept-card">
+            <div class="concept-icon">🌈</div>
+            <h3>ชนิดสเปกตรัมของดาวฤกษ์</h3>
+            <p>นักดาราศาสตร์จัดประเภทดาวฤกษ์ตามสเปกตรัมของแสง โดยแบ่งออกเป็น 7 ประเภทหลัก เรียงจากร้อนมากไปเย็น คือ
+              <strong>O B A F G K M</strong></p>
+            <div class="mnemonic-box">
+              <strong>วิธีจำ:</strong> <em>"Oh, Be A Fine Girl/Guy, Kiss Me!"</em>
+            </div>
+
+            <div class="spectral-table-wrap">
+              <table class="spectral-table">
+                <thead>
+                  <tr>
+                    <th>ประเภท</th>
+                    <th>สี</th>
+                    <th>อุณหภูมิผิว (K)</th>
+                    <th>ตัวอย่าง</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="spectral-badge" style="background:#aabfff;color:#000">O</span></td>
+                    <td><span class="color-dot" style="background:#9BB2FF"></span> น้ำเงิน</td>
+                    <td>&gt; 30,000</td>
+                    <td>ดาวอัลนีแทค ในกลุ่มดาวนายพราน</td>
+                  </tr>
+                  <tr>
+                    <td><span class="spectral-badge" style="background:#aabfff;color:#000">B</span></td>
+                    <td><span class="color-dot" style="background:#BBCCFF"></span> น้ำเงินแกมขาว</td>
+                    <td>10,000 – 30,000</td>
+                    <td>ดาวรวงข้าว ในกลุ่มดาวหญิงสาว</td>
+                  </tr>
+                  <tr>
+                    <td><span class="spectral-badge" style="background:#cad7ff;color:#000">A</span></td>
+                    <td><span class="color-dot" style="background:#F8F8FF"></span> ขาว</td>
+                    <td>7,500 – 10,000</td>
+                    <td>ดาวหางหงส์ (Deneb) ในกลุ่มดาวหงส์</td>
+                  </tr>
+                  <tr>
+                    <td><span class="spectral-badge" style="background:#f8f7ff;color:#333">F</span></td>
+                    <td><span class="color-dot" style="background:#FFF5C8"></span> เหลืองขาว</td>
+                    <td>6,000 – 7,500</td>
+                    <td>ดาวโพรซิออน ในกลุ่มดาวสุนัขเล็ก</td>
+                  </tr>
+                  <tr>
+                    <td><span class="spectral-badge" style="background:#fff1a8;color:#333">G</span></td>
+                    <td><span class="color-dot" style="background:#FFD000"></span> เหลือง</td>
+                    <td>4,900 – 6,000</td>
+                    <td>ดวงอาทิตย์, ดาวคาเพลลา</td>
+                  </tr>
+                  <tr>
+                    <td><span class="spectral-badge" style="background:#ffd2a1;color:#333">K</span></td>
+                    <td><span class="color-dot" style="background:#FF7300"></span> ส้ม</td>
+                    <td>3,500 – 4,900</td>
+                    <td>ดาวดวงแก้ว ในกลุ่มดาวคนเลี้ยงสัตว์</td>
+                  </tr>
+                  <tr>
+                    <td><span class="spectral-badge" style="background:#ffb56c;color:#333">M</span></td>
+                    <td><span class="color-dot" style="background:#FF4800"></span> แดง</td>
+                    <td>2,500 – 3,500</td>
+                    <td>ดาวปาริชาต ในกลุ่มดาวแมงป่อง</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Spectral image -->
+            <div class="image-showcase">
+              <img src="images/spectral_types.png" alt="ชนิดสเปกตรัมของดาวฤกษ์" class="showcase-img"
+                onerror="this.style.display='none'" />
+              <p class="img-caption">ดาวฤกษ์แต่ละประเภทสเปกตรัมมีสีและอุณหภูมิที่แตกต่างกัน</p>
+            </div>
+          </div>
+
+          <!-- Atomic Absorption Spectrum Card -->
+          <div class="concept-card">
+            <div class="concept-icon">🔬</div>
+            <h3>สเปกตรัมการดูดกลืนของธาตุ (Atomic Absorption Spectrum)</h3>
+            <p>เมื่อแสงสเปกตรัมต่อเนื่องจากชั้นผิวของดาวฤกษ์ (โฟโตสเฟียร์)
+              เดินทางผ่านชั้นบรรยากาศของดาวฤกษ์หรือกลุ่มแก๊สระหว่างดาวที่มีอุณหภูมิต่ำกว่า อะตอมของธาตุแต่ละชนิดจะ
+              <strong>ดูดกลืนโฟตอน</strong>
+              เฉพาะช่วงความยาวคลื่นที่มีพลังงานตรงกับผลต่างระดับพลังงานของอิเล็กตรอนในอะตอมนั้น ทำให้เกิด
+              <strong>เส้นมืด (Dark Absorption Lines)</strong> หรือ <em>เส้นฟรอนโฮเฟอร์ (Fraunhofer Lines)</em>
+              ปรากฏแทรกอยู่บนแถบสเปกตรัมต่อเนื่อง ซึ่งทำหน้าที่เสมือน "ลายนิ้วมือ"
+              สำหรับระบุชนิดธาตุองค์ประกอบของดาวฤกษ์จากระยะไกล</p>
+
+            <!-- Kirchhoff's 3 Laws Visual Cards -->
+            <div class="kirchhoff-grid">
+              <div class="kirchhoff-card">
+                <span class="kirchhoff-badge badge-cont">กฎข้อที่ 1</span>
+                <h4>สเปกตรัมต่อเนื่อง (Continuous)</h4>
+                <div class="mini-spec-bar mini-spec-continuous"></div>
+                <p>แสงจากวัตถุร้อนความหนาแน่นสูง (เช่น แกนผิว/โฟโตสเฟียร์ของดาว)
+                  แผ่แถบสีรุ้งต่อเนื่องทุกความยาวคลื่นโดยไม่มีเส้นมืด</p>
+              </div>
+              <div class="kirchhoff-card">
+                <span class="kirchhoff-badge badge-emit">กฎข้อที่ 2</span>
+                <h4>สเปกตรัมการเปล่งแสง (Emission)</h4>
+                <div class="mini-spec-bar mini-spec-emission"></div>
+                <p>แก๊สร้อนความดันต่ำที่ถูกกระตุ้นด้วยความร้อนหรือไฟฟ้า อิเล็กตรอนคายโฟตอนออกมาเป็น
+                  <strong>เส้นสว่างเฉพาะสี</strong> บนพื้นหลังมืด</p>
+              </div>
+              <div class="kirchhoff-card">
+                <span class="kirchhoff-badge badge-abs">กฎข้อที่ 3</span>
+                <h4>สเปกตรัมการดูดกลืน (Absorption)</h4>
+                <div class="mini-spec-bar mini-spec-absorption"></div>
+                <p>แสงต่อเนื่องส่องผ่านแก๊สเย็นกว่า อะตอมดูดกลืนโฟตอนเกิดเป็น <strong>เส้นมืด</strong> ณ
+                  ตำแหน่งความยาวคลื่นเดียวกับสเปกตรัมการเปล่งแสงทุกประการ</p>
+              </div>
+            </div>
+
+            <div class="formula-box">
+              <div class="formula-label">สมการพลังงานโฟตอนที่อะตอมดูดกลืนหรือคายออก (แบบจำลองอะตอมของโบร์)</div>
+              <div class="calc-formula-row">
+                <div class="formula">ΔE = E<sub>2</sub> − E<sub>1</sub> = h f = <span class="math-frac"><span
+                      class="math-num">h c</span><span class="math-den">λ</span></span></div>
+                <span class="formula-arrow-inline">⇒</span>
+                <div class="formula">ΔE (eV) ≈ <span class="math-frac"><span class="math-num">1240</span><span
+                      class="math-den">λ (nm)</span></span></div>
+              </div>
+              <div class="formula-vars">
+                <span class="var-item"><var>ΔE</var> = ผลต่างระดับพลังงานของอิเล็กตรอน</span>
+                <span class="var-item"><var>h</var> = ค่าคงที่ของพลังค์ (6.626 × 10⁻³⁴ J·s)</span>
+                <span class="var-item"><var>c</var> = อัตราเร็วแสง (3.00 × 10⁸ m/s)</span>
+                <span class="var-item"><var>λ</var> = ความยาวคลื่นเส้นสเปกตรัม (1 eV = 1.602 × 10⁻¹⁹ J)</span>
+              </div>
+            </div>
+
+            <div class="image-showcase large showcase-dark">
+              <img src="images/Emission%20Spectra%20of%20the%20Elements.jpg"
+                alt="ตารางธาตุแสดงสเปกตรัมของธาตุต่างๆ (Emission Spectra of the Elements)"
+                class="showcase-img showcase-img-contain" onerror="this.style.display='none'" />
+              <p class="img-caption">ตารางธาตุแสดงสเปกตรัมเฉพาะตัวของแต่ละธาตุ — ตำแหน่งเส้นสเปกตรัมการเปล่งแสง
+                (เส้นสว่าง) ของธาตุใดๆ จะตรงกับตำแหน่งเส้นมืดใน <strong>สเปกตรัมการดูดกลืนของธาตุ</strong>
+                ชนิดเดียวกันทุกประการ</p>
+            </div>
+
+            <div class="info-box info-blue">
+              <h4>🔭 เส้นดูดกลืนสำคัญที่ใช้ระบุองค์ประกอบและชนิดสเปกตรัมของดาวฤกษ์</h4>
+              <ul>
+                <li><strong>ไฮโดรเจน (H — อนุกรมบัลเมอร์):</strong> Hα (656.3 nm สีแดง), Hβ (486.1 nm ฟ้าอมเขียว), Hγ
+                  (434.0 nm) และ Hδ (410.2 nm) เด่นชัดมากในดาวชนิด A</li>
+                <li><strong>ฮีเลียม (He):</strong> เส้นเด่นที่ 587.6 nm (He D₃) และ 447.1 nm —
+                  ธาตุฮีเลียมถูกค้นพบครั้งแรกจากเส้นสเปกตรัมของดวงอาทิตย์ก่อนจะพบบนโลก</li>
+                <li><strong>โซเดียม (Na D-doublet):</strong> เส้นคู่ 589.0 / 589.6 nm ในย่านสีเหลือง (เส้นฟรอนโฮเฟอร์ D)
+                  เด่นชัดในดาวชนิด G และ K</li>
+                <li><strong>แคลเซียมแตกตัว (Ca II H &amp; K):</strong> 393.4 และ 396.8 nm
+                  เด่นมากในดาวคล้ายดวงอาทิตย์และดาวส้ม-แดง ส่วนดาวเย็นชนิด M จะเห็นแถบดูดกลืนของโมเลกุล
+                  <strong>ไทเทเนียมออกไซด์ (TiO)</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Interactive Atomic Spectroscopy Lab -->
+          <div class="interactive-card" id="specLabContainer">
+            <h3>🧪 ห้องทดลองจำลองสเปกตรัมการดูดกลืนและเปล่งแสง (Atomic Spectroscopy Lab)</h3>
+            <p class="interactive-desc">ทดลองปรับแหล่งกำเนิดแสงและหลอดแก๊สธาตุ เพื่อสังเกตการดูดกลืนโฟตอนในระดับอะตอม
+              เทียบตำแหน่งเส้นมืด-เส้นสว่าง และวิเคราะห์ธาตุในดาวปริศนา</p>
+
+            <div class="spec-mode-tabs">
+              <button type="button" class="spec-tab-btn active" data-spec-view="bench" onclick="setSpecView('bench')">🔬
+                โหมดจำลองการทดลอง (Optical Bench)</button>
+              <button type="button" class="spec-tab-btn" data-spec-view="mystery" onclick="setSpecView('mystery')">🔭
+                ภารกิจวิเคราะห์ธาตุในดาวปริศนา</button>
+            </div>
+
+            <!-- Panel A: Optical Bench & Spectrometer -->
+            <div id="specBenchView">
+              <div class="spec-toolbar">
+                <div class="spec-tool-group">
+                  <span class="spec-tool-label">ชนิดการทดลอง (กฎของเคียร์ชฮอฟฟ์):</span>
+                  <div class="spec-btn-row">
+                    <button type="button" class="spec-pill-btn active" data-spec-mode="absorption"
+                      onclick="setSpecExpMode('absorption')">⬛ สเปกตรัมการดูดกลืน (Absorption)</button>
+                    <button type="button" class="spec-pill-btn" data-spec-mode="emission"
+                      onclick="setSpecExpMode('emission')">✨ สเปกตรัมการเปล่งแสง (Emission)</button>
+                    <button type="button" class="spec-pill-btn" data-spec-mode="continuous"
+                      onclick="setSpecExpMode('continuous')">🌈 สเปกตรัมต่อเนื่อง (Continuous)</button>
+                  </div>
+                </div>
+                <div class="spec-tool-group">
+                  <span class="spec-tool-label">เลือกหลอดแก๊สธาตุ:</span>
+                  <div class="spec-btn-row">
+                    <button type="button" class="spec-pill-btn active" data-spec-el="H" onclick="setSpecElement('H')">H
+                      ไฮโดรเจน</button>
+                    <button type="button" class="spec-pill-btn" data-spec-el="He" onclick="setSpecElement('He')">He
+                      ฮีเลียม</button>
+                    <button type="button" class="spec-pill-btn" data-spec-el="Na" onclick="setSpecElement('Na')">Na
+                      โซเดียม</button>
+                    <button type="button" class="spec-pill-btn" data-spec-el="Ca" onclick="setSpecElement('Ca')">Ca
+                      แคลเซียม</button>
+                    <button type="button" class="spec-pill-btn" data-spec-el="Fe" onclick="setSpecElement('Fe')">Fe
+                      เหล็ก</button>
+                    <button type="button" class="spec-pill-btn" data-spec-el="Hg" onclick="setSpecElement('Hg')">Hg
+                      ปรอท</button>
+                    <button type="button" class="spec-pill-btn" data-spec-el="Ne" onclick="setSpecElement('Ne')">Ne
+                      นีออน</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="spec-canvas-box">
+                <canvas id="specBenchCanvas" width="760" height="250"></canvas>
+                <div class="spec-bench-status" id="specBenchStatus">⬛ <strong>โหมดดูดกลืน:</strong>
+                  แสงขาวต่อเนื่องส่องผ่านแก๊ส <strong>ไฮโดรเจน (H)</strong> ที่เย็นกว่า →
+                  อะตอมดูดกลืนโฟตอนเฉพาะพลังงานที่ตรงกับระดับชั้นอิเล็กตรอน ทำให้เกิดเส้นมืดบนแถบสีรุ้ง</div>
+              </div>
+
+              <div class="spec-readout-header">
+                <span class="spec-readout-title">📏 เครื่องวัดสเปกตรัมความละเอียดสูง (380 – 720 nm) —
+                  เลื่อนเมาส์หรือคลิกที่เส้นสเปกตรัม</span>
+                <label class="hr-toggle-pill">
+                  <input type="checkbox" id="specCompareToggle" checked />
+                  เปรียบเทียบแถบดูดกลืน (บน) กับเปล่งแสง (ล่าง)
+                </label>
+              </div>
+
+              <div class="spec-canvas-box">
+                <canvas id="specReadoutCanvas" width="760" height="215"></canvas>
+                <div class="spec-line-inspector" id="specLineInspector">
+                  <span>🎯 เลื่อนเมาส์หรือคลิกบริเวณเส้นสเปกตรัมบนแถบวัดเพื่ออ่านค่า <strong>λ (nm)</strong>,
+                    <strong>ความถี่ (f)</strong> และ <strong>พลังงานโฟตอน (ΔE)</strong></span>
+                </div>
+              </div>
+
+              <div class="spec-el-info" id="specElementInfo"></div>
+            </div>
+
+            <!-- Panel B: Mystery Star Analyzer -->
+            <div id="specMysteryView" style="display:none;">
+              <div class="mystery-controls">
+                <div class="spec-tool-group">
+                  <span class="spec-tool-label">1. เลือกสเปกตรัมของดาวปริศนา:</span>
+                  <div class="spec-btn-row">
+                    <button type="button" class="spec-pill-btn active" data-mystery-star="0"
+                      onclick="setMysteryStar(0)">⭐ ดาวปริศนา A (ดาวร้อนชนิด B)</button>
+                    <button type="button" class="spec-pill-btn" data-mystery-star="1" onclick="setMysteryStar(1)">☀️
+                      ดาวปริศนา B (คล้ายดวงอาทิตย์)</button>
+                    <button type="button" class="spec-pill-btn" data-mystery-star="2" onclick="setMysteryStar(2)">🟠
+                      ดาวปริศนา C (ดาวยักษ์ส้ม)</button>
+                    <button type="button" class="spec-pill-btn" data-mystery-star="3" onclick="setMysteryStar(3)">🎲
+                      สุ่มดาวปริศนาใหม่</button>
+                  </div>
+                </div>
+                <div class="spec-tool-group">
+                  <span class="spec-tool-label">2. เลือกแถบเส้นสเปกตรัมธาตุอ้างอิงเพื่อเทียบแนวเส้นตรงกัน:</span>
+                  <div class="spec-btn-row">
+                    <button type="button" class="spec-pill-btn active" data-mystery-ref="H"
+                      onclick="setMysteryRef('H')">เทียบ H</button>
+                    <button type="button" class="spec-pill-btn" data-mystery-ref="He"
+                      onclick="setMysteryRef('He')">เทียบ He</button>
+                    <button type="button" class="spec-pill-btn" data-mystery-ref="Na"
+                      onclick="setMysteryRef('Na')">เทียบ Na</button>
+                    <button type="button" class="spec-pill-btn" data-mystery-ref="Ca"
+                      onclick="setMysteryRef('Ca')">เทียบ Ca</button>
+                    <button type="button" class="spec-pill-btn" data-mystery-ref="Fe"
+                      onclick="setMysteryRef('Fe')">เทียบ Fe</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="spec-canvas-box">
+                <canvas id="specMysteryCanvas" width="760" height="220"></canvas>
+              </div>
+
+              <div class="mystery-answer-box">
+                <div class="spec-tool-label">3. ติ๊กเลือกธาตุทั้งหมดที่ตรวจพบเส้นดูดกลืนในดาวปริศนานี้:</div>
+                <div class="mystery-check-row">
+                  <label class="mystery-check-pill"><input type="checkbox" id="mysteryCheckH" /> H (ไฮโดรเจน)</label>
+                  <label class="mystery-check-pill"><input type="checkbox" id="mysteryCheckHe" /> He (ฮีเลียม)</label>
+                  <label class="mystery-check-pill"><input type="checkbox" id="mysteryCheckNa" /> Na (โซเดียม)</label>
+                  <label class="mystery-check-pill"><input type="checkbox" id="mysteryCheckCa" /> Ca (แคลเซียม)</label>
+                  <label class="mystery-check-pill"><input type="checkbox" id="mysteryCheckFe" /> Fe (เหล็ก)</label>
+                </div>
+                <div class="mystery-action-row">
+                  <button type="button" class="calc-btn" onclick="checkMysteryAnswer()">✅ ตรวจคำตอบ</button>
+                  <button type="button" class="preset-btn" onclick="revealMysteryAnswer()">💡 เฉลย</button>
+                </div>
+                <div class="mystery-feedback" id="specMysteryFeedback"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Redshift & Blueshift Concept Card -->
+          <div class="concept-card">
+            <div class="concept-icon">🔴🔵</div>
+            <h3>การเลื่อนไปทางแดงและการเลื่อนไปทางน้ำเงิน (Redshift &amp; Blueshift)</h3>
+            <p>เมื่อดาวฤกษ์หรือกาแล็กซีเคลื่อนที่สัมพัทธ์กับผู้สังเกตบนโลก คลื่นแสงที่ปล่อยออกมาจะเกิด
+              <strong>ปรากฏการณ์ดอปเพลอร์ (Doppler Effect)</strong> ทำให้ความยาวคลื่นที่ตรวจวัดได้ (λ<sub>obs</sub>)
+              เปลี่ยนไปจากความยาวคลื่นอ้างอิงขณะหยุดนิ่ง (λ<sub>0</sub>) ส่งผลให้
+              <strong>เส้นดูดกลืนทั้งหมดในสเปกตรัมเลื่อนตำแหน่งพร้อมกันไปทั้งแถบ</strong>
+              ซึ่งเป็นเครื่องมือสำคัญในการวัดความเร็วตามแนวสายตาและการขยายตัวของเอกภพ</p>
+
+            <div class="two-col">
+              <div class="info-box info-blue">
+                <h4>🔵 การเลื่อนไปทางน้ำเงิน (Blueshift: v &lt; 0, z &lt; 0)</h4>
+                <p>เกิดขึ้นเมื่อแหล่งกำเนิดแสงเคลื่อนที่ <strong>เข้าหาผู้สังเกต</strong>
+                  หน้าคลื่นแสงถูกบีบอัดให้ถี่ขึ้น ทำให้ความยาวคลื่นสั้นลง (λ<sub>obs</sub> &lt; λ<sub>0</sub>)
+                  และความถี่สูงขึ้น เส้นดูดกลืนจึงเลื่อนเข้าหาฝั่งสีน้ำเงิน-ม่วง</p>
+                <ul>
+                  <li><strong>ตัวอย่าง:</strong> กาแล็กซีแอนดรอเมดา (M31) กำลังเคลื่อนที่เข้าหาทางช้างเผือกด้วยความเร็ว
+                    ~300 km/s (z ≈ −0.001)</li>
+                </ul>
+              </div>
+              <div class="info-box info-amber">
+                <h4>🔴 การเลื่อนไปทางแดง (Redshift: v &gt; 0, z &gt; 0)</h4>
+                <p>เกิดขึ้นเมื่อแหล่งกำเนิดแสงเคลื่อนที่ <strong>ออกจากผู้สังเกต</strong> หน้าคลื่นแสงถูกยืดออก
+                  ทำให้ความยาวคลื่นยาวขึ้น (λ<sub>obs</sub> &gt; λ<sub>0</sub>) และความถี่ลดลง
+                  เส้นดูดกลืนจึงเลื่อนเข้าหาฝั่งสีแดง</p>
+                <ul>
+                  <li><strong>ตัวอย่าง:</strong> กาแล็กซีอันไกลโพ้นจากการขยายตัวของเอกภพ (กฎของฮับเบิล) และเควซาร์ 3C
+                    273 (z = +0.158)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="info-box info-amber" style="margin-top:16px;">
+              <strong>⚠️ ข้อควรระวัง:</strong> คำว่า Redshift หรือ Blueshift หมายถึง
+              <strong>ทิศทางการเลื่อนของเส้นสเปกตรัมเทียบกับตำแหน่งหยุดนิ่ง</strong> เท่านั้น
+              ไม่ได้หมายความว่าดาวหรือกาแล็กซีนั้นต้องมองเห็นด้วยตาเปล่าเป็นสีแดงหรือสีน้ำเงินเสมอไป
+            </div>
+
+            <div class="formula-box">
+              <div class="formula-label">สมการปรากฏการณ์ดอปเพลอร์ของแสงและค่าเรดชิฟต์ (Redshift z)</div>
+              <div class="calc-formula-row">
+                <div class="formula">z = <span class="math-frac"><span class="math-num">λ<sub>obs</sub> −
+                      λ<sub>0</sub></span><span class="math-den">λ<sub>0</sub></span></span> = <span
+                    class="math-frac"><span class="math-num">Δλ</span><span class="math-den">λ<sub>0</sub></span></span>
+                </div>
+                <span class="formula-arrow-inline">⇒</span>
+                <div class="formula">v ≈ z · c &nbsp;<span
+                    style="font-size:0.86rem;font-weight:500;color:var(--text-muted);">(เมื่อ |v| ≪ c)</span></div>
+              </div>
+              <div class="calc-formula-row" style="margin-bottom:10px;">
+                <div class="formula" style="font-size:1.02rem;">สูตรสัมพัทธภาพแม่นยำ: &nbsp;1 + z = √(<span
+                    class="math-frac"><span class="math-num">1 + v/c</span><span class="math-den">1 − v/c</span></span>)
+                </div>
+              </div>
+              <div class="formula-vars">
+                <span class="var-item"><var>z</var> = ค่าเรดชิฟต์ (+ เลื่อนแดง / − เลื่อนน้ำเงิน)</span>
+                <span class="var-item"><var>λ₀</var> = ความยาวคลื่นอ้างอิงขณะหยุดนิ่ง</span>
+                <span class="var-item"><var>λobs</var> = ความยาวคลื่นที่ตรวจวัดได้จริง</span>
+                <span class="var-item"><var>v</var> = ความเร็วตามแนวสายตา (+ ออกห่าง / − เข้าหา)</span>
+                <span class="var-item"><var>c</var> = 3.00 × 10⁸ m/s (≈ 300,000 km/s)</span>
+              </div>
+            </div>
+
+            <div class="info-box info-purple">
+              <h4>🌌 การประยุกต์ใช้ Redshift &amp; Blueshift ในดาราศาสตร์ยุคใหม่</h4>
+              <ul>
+                <li><strong>การขยายตัวของเอกภพ (Cosmological Redshift):</strong> กาแล็กซียิ่งอยู่ไกลยิ่งมีค่า Redshift
+                  สูง ยืนยันว่าเอกภพกำลังขยายตัว (หลักฐานสำคัญของทฤษฎีบิกแบง)</li>
+                <li><strong>การค้นหาดาวเคราะห์นอกระบบสุริยะ (Radial Velocity Method):</strong>
+                  แรงโน้มถ่วงของดาวเคราะห์ทำให้ดาวฤกษ์แม่ส่ายเข้าหาและออกจากโลกเป็นคาบ สเปกตรัมจึงสลับ Blueshift ↔
+                  Redshift</li>
+                <li><strong>การศึกษาระบบดาวคู่และการหมุนรอบตัวเอง:</strong> ขอบด้านที่หมุนเข้าหาโลกจะเกิด Blueshift
+                  ส่วนขอบด้านที่หมุนออกจากโลกจะเกิด Redshift</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Interactive Doppler Shift Simulator -->
+          <div class="interactive-card" id="dopplerSimContainer">
+            <h3>🛰️ จำลองปรากฏการณ์ Redshift &amp; Blueshift (Doppler Shift Simulator)</h3>
+            <p class="interactive-desc">ปรับความเร็วสัมพัทธ์ของดาวฤกษ์เทียบกับโลก (หรือเปิดโหมดดาวโคจร)
+              เพื่อสังเกตการบีบอัด/ยืดออกของหน้าคลื่นแสงและการเลื่อนตำแหน่งของเส้นดูดกลืนแบบเรียลไทม์</p>
+
+            <div class="preset-row doppler-presets">
+              <span class="preset-label">สถานการณ์ตัวอย่าง:</span>
+              <button type="button" class="preset-btn doppler-preset-btn" data-beta="-0.15"
+                onclick="setDopplerPreset(-0.15)">🔵 เข้าหาเร็วมาก (−0.15c)</button>
+              <button type="button" class="preset-btn doppler-preset-btn" data-beta="-0.001"
+                onclick="setDopplerPreset(-0.001)">🌌 แอนดรอเมดา M31 (−300 km/s)</button>
+              <button type="button" class="preset-btn doppler-preset-btn" data-beta="0" onclick="setDopplerPreset(0)">⚪
+                หยุดนิ่ง (0 km/s)</button>
+              <button type="button" class="preset-btn doppler-preset-btn active" data-beta="0.1"
+                onclick="setDopplerPreset(0.10)">🔴 เคลื่อนออกเร็ว (+0.10c)</button>
+              <button type="button" class="preset-btn doppler-preset-btn" data-beta="0.14565"
+                onclick="setDopplerPreset(0.14565)">💫 เควซาร์ 3C 273 (z = +0.158)</button>
+            </div>
+
+            <div class="doppler-controls">
+              <div class="doppler-slider-row">
+                <label for="dopplerVelSlider">ความเร็วตามแนวสายตา (v/c):</label>
+                <input type="range" id="dopplerVelSlider" class="evo-slider" min="-0.20" max="0.20" step="0.001"
+                  value="0.10" />
+                <span class="doppler-badge is-red" id="dopplerModeBadge">🔴 Redshift (+0.100c)</span>
+              </div>
+              <div class="doppler-subcontrols">
+                <div class="spec-btn-row">
+                  <span class="preset-label" style="align-self:center;">ธาตุอ้างอิง:</span>
+                  <button type="button" class="spec-pill-btn active" data-doppler-el="H"
+                    onclick="setDopplerElement('H')">H (ไฮโดรเจน)</button>
+                  <button type="button" class="spec-pill-btn" data-doppler-el="Na" onclick="setDopplerElement('Na')">Na
+                    (โซเดียม)</button>
+                  <button type="button" class="spec-pill-btn" data-doppler-el="Ca" onclick="setDopplerElement('Ca')">Ca
+                    (แคลเซียม)</button>
+                </div>
+                <label class="hr-toggle-pill">
+                  <input type="checkbox" id="dopplerOrbitToggle" />
+                  🪐 โหมดดาวโคจร (ส่ายสลับ Blueshift ↔ Redshift)
+                </label>
+              </div>
+            </div>
+
+            <div class="spec-canvas-box">
+              <canvas id="dopplerWaveCanvas" width="760" height="220"></canvas>
+              <div class="doppler-playback-bar">
+                <button type="button" class="evo-ctrl-btn primary" id="dopplerPlayPauseBtn"
+                  onclick="toggleDopplerPause()">⏸ หยุดภาพ (วิเคราะห์)</button>
+                <button type="button" class="evo-ctrl-btn" onclick="stepDopplerFrame()">⏭ ขยับทีละจังหวะ</button>
+                <button type="button" class="evo-ctrl-btn" onclick="resetDopplerWaves()">↺ รีเซ็ตคลื่น</button>
+                <div class="doppler-speed-wrap">
+                  <label for="dopplerAnimSpeedSlider">ความเร็วหน้าคลื่น:</label>
+                  <input type="range" id="dopplerAnimSpeedSlider" class="doppler-speed-slider" min="0.15" max="1.50"
+                    step="0.05" value="0.45" />
+                  <span id="dopplerAnimSpeedVal" class="doppler-speed-val">0.45x</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="spec-canvas-box">
+              <canvas id="dopplerSpecCanvas" width="760" height="190"></canvas>
+            </div>
+
+            <div class="doppler-stats-grid">
+              <div class="doppler-stat-card"><span>ความเร็วตามแนวสายตา (v)</span><strong id="dopplerStatV">+29,979
+                  km/s</strong></div>
+              <div class="doppler-stat-card"><span>ค่าเรดชิฟต์ (z = Δλ / λ₀)</span><strong
+                  id="dopplerStatZ">+0.1055</strong></div>
+              <div class="doppler-stat-card"><span>เส้นอ้างอิงหลัก (λ₀ → λobs)</span><strong id="dopplerStatLine">486.1
+                  → 537.4 nm</strong></div>
+              <div class="doppler-stat-card"><span>ทิศทางการเคลื่อนที่</span><strong
+                  id="dopplerStatDir">เคลื่อนที่ออกจากโลก (Redshift)</strong></div>
+            </div>
+
+            <div class="worked-example doppler-worked-box" id="dopplerWorkedCalc"></div>
+          </div>
+
+          <!-- Interactive Wien Calculator -->
+          <div class="interactive-card">
+            <h3>🧮 คำนวณอุณหภูมิดาวจากสี</h3>
+            <p class="interactive-desc">ป้อนความยาวคลื่นที่ดาวแผ่รังสีเข้มสูงสุด (λmax)
+              เพื่อคำนวณอุณหภูมิผิวและชนิดสเปกตรัมพร้อมวิธีทำ</p>
+
+            <div class="formula-box calc-formula">
+              <div class="formula-label">กฎการกระจัดของวีน (Wien's Displacement Law)</div>
+              <div class="calc-formula-row">
+                <div class="formula">λ<sub>max</sub> · T = b = 2.898 × 10<sup>−3</sup> m·K</div>
+                <span class="formula-arrow-inline">⇒</span>
+                <div class="formula">T = <span class="math-frac"><span class="math-num">2.898 ×
+                      10<sup>−3</sup></span><span class="math-den">λ<sub>max</sub> (m)</span></span> = <span
+                    class="math-frac"><span class="math-num">2.898 × 10<sup>6</sup></span><span
+                      class="math-den">λ<sub>max</sub> (nm)</span></span></div>
+              </div>
+              <div class="formula-vars">
+                <span class="var-item"><var>T</var> = อุณหภูมิผิว (เคลวิน, K)</span>
+                <span class="var-item"><var>λmax</var> = ความยาวคลื่นที่ความเข้มสูงสุด (1 nm = 10⁻⁹ m)</span>
+                <span class="var-item"><var>b</var> = ค่าคงที่ของวีน (2.898 × 10⁻³ m·K)</span>
+              </div>
+            </div>
+
+            <div class="preset-row">
+              <span class="preset-label">ตัวอย่างความยาวคลื่นดาว:</span>
+              <button type="button" class="preset-btn" onclick="fillTempPreset(502)">☀️ ดวงอาทิตย์ (502 nm)</button>
+              <button type="button" class="preset-btn" onclick="fillTempPreset(292)">⚪ ซิริอัส A (292 nm)</button>
+              <button type="button" class="preset-btn" onclick="fillTempPreset(240)">🔵 ดาวไรเจล (240 nm)</button>
+              <button type="button" class="preset-btn" onclick="fillTempPreset(828)">🔴 บีเทลจุส (828 nm)</button>
+            </div>
+
+            <div class="calc-grid">
+              <div class="calc-group">
+                <label for="wavelength">ความยาวคลื่น λmax (nm)</label>
+                <input type="number" id="wavelength" placeholder="เช่น 502 (สำหรับดวงอาทิตย์)" min="1" step="1" />
+              </div>
+            </div>
+            <button class="calc-btn" onclick="calcTemp()">คำนวณอุณหภูมิ</button>
+            <div class="calc-result" id="temp-result"></div>
+
+            <div class="worked-example">
+              <div class="worked-title">📝 ตัวอย่างวิธีทำ: หาอุณหภูมิผิวของ<strong>ดวงอาทิตย์</strong> (λ<sub>max</sub>
+                = 502 nm)</div>
+              <ol class="worked-steps">
+                <li><span class="worked-step-num">1</span> แปลงหน่วย nm เป็น m:
+                  <code>λ<sub>max</sub> = 502 nm = 502 × 10<sup>−9</sup> m = 5.02 × 10<sup>−7</sup> m</code></li>
+                <li><span class="worked-step-num">2</span> แทนค่าในสูตรของวีน:
+                  <code>T = (2.898 × 10<sup>−3</sup> m·K) / (5.02 × 10<sup>−7</sup> m)</code></li>
+                <li><span class="worked-step-num">3</span> คำนวณผลลัพธ์และเทียบชนิดสเปกตรัม: <code>T ≈ 5,773 K</code> →
+                  ชนิด <strong>G</strong> (สีเหลือง)</li>
+              </ol>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- /panel-spectrum -->
+    </div><!-- /tab-container -->
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 2: กำเนิดและวิวัฒนาการ -->
+  <!-- ============================================================ -->
+  <section class="section section-alt" id="evolution">
+    <div class="section-header">
+      <div class="section-number">หน่วยที่ 2</div>
+      <h2 class="section-title">กำเนิดและวิวัฒนาการของดาวฤกษ์</h2>
+      <p class="section-desc">อ้างอิงหนังสือเรียนบทที่ 2: ดาวฤกษ์เกิดจากเนบิวลา
+        และมีวิวัฒนาการแตกต่างกันตามมวลตั้งต้นของดาวฤกษ์ก่อนเกิด</p>
+    </div>
+
+    <div class="tab-container">
+      <div class="tab-nav" role="tablist">
+        <button class="tab-btn active" role="tab" data-tab="birth" id="tab-birth">
+          <span class="tab-icon">🌌</span>
+          กำเนิดดาวฤกษ์
+        </button>
+        <button class="tab-btn" role="tab" data-tab="lifecycle" id="tab-lifecycle">
+          <span class="tab-icon">🔄</span>
+          วิวัฒนาการของดาวฤกษ์
+        </button>
+        <button class="tab-btn" role="tab" data-tab="hr" id="tab-hr">
+          <span class="tab-icon">📊</span>
+          เนื้อหาเสริม H-R
+        </button>
+      </div>
+
+      <!-- Tab: Birth -->
+      <div class="tab-panel active" id="panel-birth" role="tabpanel">
+        <div class="content-main">
+          <div class="concept-card">
+            <div class="concept-icon">🌌</div>
+            <h3>กำเนิดดาวฤกษ์ (Star Formation)</h3>
+            <p>ดาวฤกษ์เกิดจาก <strong>เนบิวลา</strong> ซึ่งเป็นกลุ่มสสารในอวกาศ
+              อาจเป็นสสารที่เหลือหลังบิกแบงหรือสสารจากการจบชีวิตของดาวฤกษ์รุ่นก่อน
+              ภายในเนบิวลามีแก๊สกระจายตัวไม่สม่ำเสมอและสามารถยุบตัวภายใต้แรงโน้มถ่วงจนเกิดดาวฤกษ์ก่อนเกิดได้</p>
+
+            <div class="image-showcase">
+              <img src="images/star_birth.png" alt="กำเนิดดาวฤกษ์" class="showcase-img"
+                onerror="this.style.display='none'" />
+              <p class="img-caption">ขั้นตอนการเกิดดาวฤกษ์จากเนบิวลาโมเลกุล</p>
+            </div>
+
+            <!-- Timeline Steps -->
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot" style="background:#6366f1">1</div>
+                <div class="timeline-content">
+                  <h4>เนบิวลา</h4>
+                  <p>กลุ่มสสารที่มีแก๊สกระจายตัวไม่สม่ำเสมอ บริเวณที่หนาแน่นกว่าจะดึงดูดสสารรอบข้างเข้ามารวมกัน</p>
+                  <div class="timeline-tag">แหล่งกำเนิดดาวฤกษ์</div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot" style="background:#8b5cf6">2</div>
+                <div class="timeline-content">
+                  <h4>การยุบตัวด้วยแรงโน้มถ่วง</h4>
+                  <p>สสารที่รวมตัวกันจะหมุนรอบตัวเองและยุบตัวเป็นแผ่นจาน ทำให้บริเวณใจกลางมีความหนาแน่น ความดัน
+                    และอุณหภูมิสูงขึ้น</p>
+                  <div class="timeline-tag">ความหนาแน่น ความดัน และอุณหภูมิเพิ่มขึ้น</div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot" style="background:#a855f7">3</div>
+                <div class="timeline-content">
+                  <h4>ดาวฤกษ์ก่อนเกิด (Protostar)</h4>
+                  <p>เมื่ออุณหภูมิสูงถึงประมาณหนึ่งแสนเคลวิน กลุ่มสสารจะอยู่ในช่วงดาวฤกษ์ก่อนเกิด
+                    มวลของดาวช่วงนี้ขึ้นอยู่กับมวลของสสารที่มารวมตัวกัน</p>
+                  <div class="timeline-tag">อุณหภูมิประมาณ 100,000 K</div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot" style="background:#ec4899">4</div>
+                <div class="timeline-content">
+                  <h4>เกิดปฏิกิริยาเทอร์มอนิวเคลียร์</h4>
+                  <p>เมื่อแก่นดาวมีอุณหภูมิสูงถึงประมาณ 15 ล้านเคลวิน นิวเคลียสของไฮโดรเจนจะหลอมรวมเป็นฮีเลียม
+                    มวลสารบางส่วนเปลี่ยนเป็นพลังงานตามสมการ E = mc²</p>
+                  <div class="timeline-tag">อุณหภูมิแก่นประมาณ 15 ล้าน K</div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot" style="background:#f59e0b">5</div>
+                <div class="timeline-content">
+                  <h4>ดาวฤกษ์และสมดุลอุทกสถิต</h4>
+                  <p>ดาวฤกษ์ที่เกิดขึ้นจะมีรูปทรงกลม
+                    เพราะอยู่ในสภาพสมดุลระหว่างแรงดันจากปฏิกิริยาเทอร์มอนิวเคลียร์กับแรงดึงดูดจากแรงโน้มถ่วง เรียกว่า
+                    <strong>สมดุลอุทกสถิต</strong></p>
+                  <div class="formula-box" style="margin-top:12px;">
+                    <div class="formula-label">สมการสุทธิพลังงานของดาวฤกษ์</div>
+                    <div class="formula" style="font-size:1rem;">4 <span
+                        class="nuclide"><sup>1</sup><sub>1</sub></span>H → <span
+                        class="nuclide"><sup>4</sup><sub>2</sub></span>He + 2 <span
+                        class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺ + 2 ν<sub>e</sub> + 2 γ &nbsp;(+ 24.68 MeV)
+                    </div>
+                    <div class="formula-vars">
+                      <span class="var-item">รวมการประลัยคู่กับ 2 e⁻ ได้พลังงานสุทธิ <strong>26.73 MeV</strong></span>
+                    </div>
+                  </div>
+                  <div class="timeline-tag">ปลดปล่อยพลังงานต่อเนื่องตลอดชั่วอายุขัย</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card A: Hydrostatic Equilibrium -->
+          <div class="concept-card">
+            <div class="concept-icon">⚖️</div>
+            <h3>สมดุลอุทกสถิต (Hydrostatic Equilibrium)</h3>
+            <p>ดาวฤกษ์สามารถคงรูปทรงกลมและขนาดให้เสถียรอยู่ได้ตลอดช่วงแถบลำดับหลัก
+              เพราะในทุกระดับความลึกของดาวมีแรงต้านกันสองทิศทางที่เท่ากันพอดี ได้แก่ <strong>แรงโน้มถ่วง
+                (F<sub>g</sub>)</strong> ที่ดึงมวลแก๊สเข้าสู่ศูนย์กลาง และ <strong>แรงดันจากภายใน (P)</strong>
+              ทั้งความดันแก๊สและแรงดันรังสีจากปฏิกิริยาฟิวชันที่ดันออกด้านนอก</p>
+
+            <div class="two-col">
+              <div class="info-box info-blue">
+                <h4>🔵 แรงโน้มถ่วงดึงเข้า (F<sub>g</sub>)</h4>
+                <p>มวลของชั้นแก๊สด้านนอกกดทับลงสู่ใจกลางตลอดเวลา ยิ่งใกล้แก่นดาว
+                  ความดันที่ต้องรองรับน้ำหนักชั้นบนยิ่งสูงมาก</p>
+              </div>
+              <div class="info-box info-amber">
+                <h4>🟠 แรงดันความร้อนและรังสีดันออก (P)</h4>
+                <p>พลังงานจากฟิวชันทำให้อะตอมเคลื่อนที่เร็วและเกิดโฟตอนจำนวนมหาศาลดันมวลแก๊สออกด้านนอกต้านการยุบตัว</p>
+              </div>
+            </div>
+
+            <!-- Interactive Hydrostatic Balance Visualizer -->
+            <div class="hydro-widget" id="hydroInteractive">
+              <div class="hydro-widget-head">
+                <h4>🧪 จำลองสภาวะสมดุลอุทกสถิต</h4>
+                <div class="hydro-controls">
+                  <button type="button" class="hydro-btn active" data-hydro="balanced"
+                    onclick="setHydroState('balanced')">⚖️ สมดุล (P = F<sub>g</sub>)</button>
+                  <button type="button" class="hydro-btn" data-hydro="expand" onclick="setHydroState('expand')">🔥
+                    แรงดัน &gt; แรงโน้มถ่วง (P &gt; F<sub>g</sub>)</button>
+                  <button type="button" class="hydro-btn" data-hydro="collapse" onclick="setHydroState('collapse')">🌀
+                    แรงโน้มถ่วง &gt; แรงดัน (F<sub>g</sub> &gt; P)</button>
+                </div>
+              </div>
+
+              <div class="hydro-stage">
+                <div class="hydro-svg-wrap">
+                  <svg id="hydroSvg" class="hydro-svg state-balanced" viewBox="0 0 360 280" role="img"
+                    aria-label="แผนภาพจำลองสมดุลอุทกสถิตของดาวฤกษ์">
+                    <defs>
+                      <radialGradient id="hydroStarGrad" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#fef08a" />
+                        <stop offset="55%" stop-color="#f97316" />
+                        <stop offset="100%" stop-color="#dc2626" stop-opacity="0.88" />
+                      </radialGradient>
+                      <radialGradient id="hydroCoreGrad" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#ffffff" />
+                        <stop offset="65%" stop-color="#fde047" />
+                        <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.9" />
+                      </radialGradient>
+                      <marker id="arrowIn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6"
+                        orient="auto-start-reverse">
+                        <path d="M 0 1 L 9 5 L 0 9 z" fill="#38bdf8" />
+                      </marker>
+                      <marker id="arrowOut" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6"
+                        orient="auto-start-reverse">
+                        <path d="M 0 1 L 9 5 L 0 9 z" fill="#fb923c" />
+                      </marker>
+                    </defs>
+
+                    <!-- Reference equilibrium dashed ring -->
+                    <circle cx="180" cy="140" r="78" fill="none" stroke="rgba(148,163,184,0.35)" stroke-width="1.2"
+                      stroke-dasharray="5 5" />
+
+                    <!-- Outer Star Envelope -->
+                    <circle class="hydro-star-outer" cx="180" cy="140" r="78" fill="url(#hydroStarGrad)"
+                      stroke="rgba(254,240,138,0.6)" stroke-width="2" />
+
+                    <!-- Fusion Core -->
+                    <circle class="hydro-star-core" cx="180" cy="140" r="28" fill="url(#hydroCoreGrad)" />
+                    <text x="180" y="144" text-anchor="middle" fill="#1e1b4b" font-size="11" font-weight="700"
+                      font-family="Sarabun, sans-serif">แก่นฟิวชัน</text>
+
+                    <!-- Outward Pressure Arrows (Orange) -->
+                    <g class="hydro-arrow-out" stroke="#fb923c" stroke-width="3.5" stroke-linecap="round">
+                      <line x1="180" y1="106" x2="180" y2="56" marker-end="url(#arrowOut)" />
+                      <line x1="180" y1="174" x2="180" y2="224" marker-end="url(#arrowOut)" />
+                      <line x1="146" y1="140" x2="96" y2="140" marker-end="url(#arrowOut)" />
+                      <line x1="214" y1="140" x2="264" y2="140" marker-end="url(#arrowOut)" />
+                    </g>
+
+                    <!-- Inward Gravity Arrows (Sky Blue) -->
+                    <g class="hydro-arrow-in" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round">
+                      <line x1="114" y1="74" x2="144" y2="104" marker-end="url(#arrowIn)" />
+                      <line x1="246" y1="74" x2="216" y2="104" marker-end="url(#arrowIn)" />
+                      <line x1="114" y1="206" x2="144" y2="176" marker-end="url(#arrowIn)" />
+                      <line x1="246" y1="206" x2="216" y2="176" marker-end="url(#arrowIn)" />
+                    </g>
+                  </svg>
+                </div>
+
+                <div class="hydro-desc" id="hydroDesc">
+                  <span class="hydro-status-badge balanced">⚖️ สภาวะสมดุล: P = Fg</span>
+                  <h5>ดาวฤกษ์อยู่ในสมดุลอุทกสถิต (เช่น ดาวแถบลำดับหลัก)</h5>
+                  <p>แรงดันความร้อนและโฟตอนจากปฏิกิริยาฟิวชันที่ผลักออกด้านนอก (P)
+                    มีขนาดเท่ากับแรงโน้มถ่วงที่ดึงมวลแก๊สเข้าสู่ศูนย์กลาง (Fg)
+                    ดาวจึงรักษาทรงกลมและขนาดคงที่ได้ตลอดช่วงแถบลำดับหลัก</p>
+                  <p
+                    style="font-size:0.86rem;color:var(--text-2);background:var(--surface-2);padding:8px 12px;border-radius:8px;">
+                    💡 กลไกควบคุมอัตโนมัติ: หากแก่นร้อนขึ้นเล็กน้อย ดาวจะขยายตัวเพื่อลดอุณหภูมิและความดัน
+                    ทำให้กลับคืนสู่สมดุลเดิมได้เอง</p>
+                  <div class="hydro-legend">
+                    <span><span class="hydro-dot-in"></span>แรงโน้มถ่วงดึงเข้า (Fg)</span>
+                    <span><span class="hydro-dot-out"></span>แรงดันฟิวชันดันออก (P)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="two-col">
+              <div class="info-box info-purple">
+                <h4>🌡️ กลไกควบคุมอุณหภูมิอัตโนมัติ (เมื่อแก่นร้อนเกินไป)</h4>
+                <p>อุณหภูมิแก่นสูงขึ้น → ฟิวชันเร่งตัว → แรงดัน P เพิ่ม → ดาวขยายตัวออกเล็กน้อย →
+                  ความหนาแน่นและอุณหภูมิลดลง → กลับสู่สมดุล</p>
+              </div>
+              <div class="info-box info-blue">
+                <h4>❄️ กลไกควบคุมอุณหภูมิอัตโนมัติ (เมื่อแก่นเย็นลงเล็กน้อย)</h4>
+                <p>อุณหภูมิแก่นลดลง → แรงดัน P ลด → แรงโน้มถ่วง F<sub>g</sub> ดึงให้แก่นหดตัวเล็กน้อย →
+                  แก่นอัดตัวร้อนขึ้น → ฟิวชันเพิ่มกลับสู่สมดุล</p>
+              </div>
+            </div>
+
+            <div class="formula-box">
+              <div class="formula-label">สมการสมดุลอุทกสถิตเชิงฟิสิกส์ดาราศาสตร์</div>
+              <div class="formula">
+                <span class="math-frac"><span class="math-num">dP</span><span class="math-den">dr</span></span>
+                = −
+                <span class="math-frac"><span class="math-num">G · M(r) · ρ(r)</span><span
+                    class="math-den">r<sup>2</sup></span></span>
+              </div>
+              <div class="formula-vars">
+                <span class="var-item"><var>dP/dr</var> = อัตราการเปลี่ยนแปลงความดันตามรัศมี
+                  (เครื่องหมายลบหมายถึงยิ่งห่างจากแก่น ความดันยิ่งลดลง)</span>
+                <span class="var-item"><var>G</var> = ค่าคงที่ความโน้มถ่วงสากล</span>
+                <span class="var-item"><var>M(r)</var> = มวลภายในรัศมี r</span>
+                <span class="var-item"><var>ρ(r)</var> = ความหนาแน่นของแก๊สที่รัศมี r</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card B: Complete Nuclear Fusion Equations -->
+          <div class="concept-card">
+            <div class="concept-icon">⚛️</div>
+            <h3>สมการปฏิกิริยาเทอร์มอนิวเคลียร์ฟิวชัน (เคมีและฟิสิกส์นิวเคลียร์)</h3>
+            <p>ในแก่นของดาวฤกษ์ที่อุณหภูมิสูงกว่า <strong>15 ล้านเคลวิน</strong> อะตอมไฮโดรเจนจะแตกตัวเป็นพลาสมา
+              (นิวเคลียสเปลือยและอิเล็กตรอนอิสระ) และเกิดการหลอมรวมนิวเคลียสของไฮโดรเจน 4 ตัวเป็นฮีเลียม-4 ผ่าน
+              <strong>ปฏิกิริยาลูกโซ่โปรตอน-โปรตอน (Proton-Proton Chain: p-p I Branch)</strong> ซึ่งอนุรักษ์ทั้ง
+              <strong>เลขมวล (A)</strong>, <strong>ประจุไฟฟ้า (Z)</strong> และ <strong>เลขเลปตอน</strong> ทุกขั้นตอน</p>
+
+            <h4 class="fusion-subsection-title">1. ขั้นตอนย่อยของปฏิกิริยาลูกโซ่โปรตอน-โปรตอน (p-p I)</h4>
+            <div class="fusion-eq-list">
+              <div class="fusion-step-card">
+                <div class="fusion-step-top">
+                  <span class="fusion-step-badge">ขั้นที่ 1 (เกิดซ้ำ 2 ครั้ง)</span>
+                  <span class="fusion-energy-pill">Q = +0.42 MeV ต่อครั้ง</span>
+                </div>
+                <div class="fusion-eq-line"><span class="nuclide"><sup>1</sup><sub>1</sub></span>H + <span
+                    class="nuclide"><sup>1</sup><sub>1</sub></span>H → <span
+                    class="nuclide"><sup>2</sup><sub>1</sub></span>H + <span
+                    class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺ + ν<sub>e</sub> + 0.42 MeV</div>
+                <p class="fusion-step-note">โปรตอน 2
+                  ตัวหลอมรวมกันโดยโปรตอนหนึ่งตัวเปลี่ยนเป็นนิวตรอนผ่านแรงนิวเคลียร์อย่างอ่อน ได้ดิวเทอเรียม (<span
+                    class="nuclide"><sup>2</sup><sub>1</sub></span>H), โพซิตรอน (<span
+                    class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺) และอิเล็กตรอนนิวทริโน (ν<sub>e</sub>)</p>
+              </div>
+
+              <div class="fusion-step-card">
+                <div class="fusion-step-top">
+                  <span class="fusion-step-badge">การประลัยคู่ (Annihilation — เกิด 2 ครั้ง)</span>
+                  <span class="fusion-energy-pill">Q = +1.02 MeV ต่อครั้ง</span>
+                </div>
+                <div class="fusion-eq-line"><span class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺ + <span
+                    class="nuclide"><sup>0</sup><sub>−1</sub></span>e⁻ → 2 γ + 1.02 MeV</div>
+                <p class="fusion-step-note">โพซิตรอนที่เกิดขึ้นชนกับอิเล็กตรอนอิสระในพลาสมาทันที
+                  แล้วประลัยเปลี่ยนมวลทั้งหมดเป็นโฟตอนรังสีแกมมา (γ)</p>
+              </div>
+
+              <div class="fusion-step-card">
+                <div class="fusion-step-top">
+                  <span class="fusion-step-badge">ขั้นที่ 2 (เกิดซ้ำ 2 ครั้ง)</span>
+                  <span class="fusion-energy-pill">Q = +5.49 MeV ต่อครั้ง</span>
+                </div>
+                <div class="fusion-eq-line"><span class="nuclide"><sup>2</sup><sub>1</sub></span>H + <span
+                    class="nuclide"><sup>1</sup><sub>1</sub></span>H → <span
+                    class="nuclide"><sup>3</sup><sub>2</sub></span>He + γ + 5.49 MeV</div>
+                <p class="fusion-step-note">นิวเคลียสดิวเทอเรียมจับกับโปรตอนอีก 1 ตัว เกิดเป็นไอโซโทปฮีเลียม-3 (<span
+                    class="nuclide"><sup>3</sup><sub>2</sub></span>He) พร้อมปล่อยรังสีแกมมา</p>
+              </div>
+
+              <div class="fusion-step-card">
+                <div class="fusion-step-top">
+                  <span class="fusion-step-badge">ขั้นที่ 3 (เกิด 1 ครั้ง)</span>
+                  <span class="fusion-energy-pill">Q = +12.86 MeV</span>
+                </div>
+                <div class="fusion-eq-line"><span class="nuclide"><sup>3</sup><sub>2</sub></span>He + <span
+                    class="nuclide"><sup>3</sup><sub>2</sub></span>He → <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He + 2 <span
+                    class="nuclide"><sup>1</sup><sub>1</sub></span>H + 12.86 MeV</div>
+                <p class="fusion-step-note">ฮีเลียม-3 สองนิวเคลียสหลอมรวมกันเป็นนิวเคลียสฮีเลียม-4 (<span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He) ที่เสถียรมาก และคืนโปรตอนอิสระ 2
+                  ตัวกลับสู่แก่นดาว</p>
+              </div>
+            </div>
+
+            <div class="fusion-net-box">
+              <div class="formula-label">2. สมการสุทธิและกฎการอนุรักษ์ (ตัดโปรตอน 2 ตัวที่เกิดคืนออก)</div>
+              <p style="font-size:0.9rem;margin-bottom:4px;"><strong>สมการนิวเคลียร์สุทธิ:</strong></p>
+              <div class="fusion-eq-line">4 <span class="nuclide"><sup>1</sup><sub>1</sub></span>H → <span
+                  class="nuclide"><sup>4</sup><sub>2</sub></span>He + 2 <span
+                  class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺ + 2 ν<sub>e</sub> + 2 γ + 24.68 MeV</div>
+              <p style="font-size:0.9rem;margin:10px 0 4px;"><strong>สมการสุทธิรวมการประลัยคู่กับอิเล็กตรอน
+                  (พลังงานรวมทั้งหมด):</strong></p>
+              <div class="fusion-eq-line">4 <span class="nuclide"><sup>1</sup><sub>1</sub></span>H + 2 <span
+                  class="nuclide"><sup>0</sup><sub>−1</sub></span>e⁻ → <span
+                  class="nuclide"><sup>4</sup><sub>2</sub></span>He + 2 ν<sub>e</sub> + 6 γ + 26.73 MeV</div>
+
+              <div class="conservation-grid">
+                <div class="conservation-item">
+                  <strong>อนุรักษ์เลขมวล (A)</strong>
+                  <span>ซ้าย: 4(1) + 2(0) = 4<br />ขวา: 4 + 0 + 0 = 4 ✓</span>
+                </div>
+                <div class="conservation-item">
+                  <strong>อนุรักษ์ประจุไฟฟ้า (Z)</strong>
+                  <span>ซ้าย: 4(+1) + 2(−1) = +2<br />ขวา: +2 + 0 + 0 = +2 ✓</span>
+                </div>
+                <div class="conservation-item">
+                  <strong>อนุรักษ์เลขเลปตอน (L<sub>e</sub>)</strong>
+                  <span>ซ้าย: 2(+1) = +2<br />ขวา: 2(+1) = +2 ✓</span>
+                </div>
+                <div class="conservation-item">
+                  <strong>การแบ่งพลังงาน</strong>
+                  <span>ความร้อนและแสง ≈ 26.20 MeV<br />นิวทริโนพาออก ≈ 0.53 MeV</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mass-defect-box">
+              <h4>3. การคำนวณมวลพร่องตามสมการไอน์สไตน์ (ΔE = Δmc²)</h4>
+              <div class="mass-defect-calc">
+                มวลอะตอมตั้งต้น (4 × <span class="nuclide"><sup>1</sup><sub>1</sub></span>H) = 4 × 1.007825 u =
+                <strong>4.03130 u</strong><br />
+                มวลอะตอมผลิตภัณฑ์ (1 × <span class="nuclide"><sup>4</sup><sub>2</sub></span>He) = <strong>4.00260
+                  u</strong><br />
+                มวลพร่อง (Δm) = 4.03130 − 4.00260 = <strong>0.02870 u</strong> (≈ 0.71% ของมวลตั้งต้น)<br />
+                พลังงานที่ปลดปล่อย (ΔE) = 0.02870 u × 931.5 MeV/u ≈ <strong>26.73 MeV</strong> ≈ <strong>4.28 × 10⁻¹²
+                  J</strong> ต่อ 1 นิวเคลียสฮีเลียม
+              </div>
+            </div>
+
+            <h4 class="fusion-subsection-title">4. คำอธิบายสัญลักษณ์อนุภาคในสมการ</h4>
+            <div class="particle-legend">
+              <div class="particle-chip"><span class="particle-sym"><span
+                    class="nuclide"><sup>A</sup><sub>Z</sub></span>X</span><span>A = เลขมวล (โปรตอน+นิวตรอน), Z =
+                  เลขอะตอม/ประจุ</span></div>
+              <div class="particle-chip"><span class="particle-sym"><span
+                    class="nuclide"><sup>1</sup><sub>1</sub></span>H</span><span>โปรตอน (นิวเคลียสไฮโดรเจน-1)</span>
+              </div>
+              <div class="particle-chip"><span class="particle-sym"><span
+                    class="nuclide"><sup>2</sup><sub>1</sub></span>H</span><span>ดิวเทอเรียม (1 โปรตอน + 1
+                  นิวตรอน)</span></div>
+              <div class="particle-chip"><span class="particle-sym"><span
+                    class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺</span><span>โพซิตรอน
+                  (ปฏิอนุภาคของอิเล็กตรอน)</span></div>
+              <div class="particle-chip"><span class="particle-sym"><span
+                    class="nuclide"><sup>0</sup><sub>−1</sub></span>e⁻</span><span>อิเล็กตรอน</span></div>
+              <div class="particle-chip"><span class="particle-sym">ν<sub>e</sub></span><span>อิเล็กตรอนนิวทริโน
+                  (ไม่มีประจุไฟฟ้า)</span></div>
+              <div class="particle-chip"><span class="particle-sym">γ</span><span>โฟตอนรังสีแกมมา
+                  (พลังงานแม่เหล็กไฟฟ้า)</span></div>
+            </div>
+
+            <div class="info-box info-purple" style="margin-top:16px;">
+              <h4>🌟 วัฏจักร CNO (CNO Cycle) ในดาวมวลมากกว่า ~1.3 เท่าของดวงอาทิตย์</h4>
+              <p>ในดาวที่มีแก่นร้อนกว่า ~17 ล้าน K การหลอมไฮโดรเจนเป็นฮีเลียมจะเกิดผ่าน <strong>วัฏจักร CNO</strong>
+                โดยมี <span class="nuclide"><sup>12</sup><sub>6</sub></span>C, <span
+                  class="nuclide"><sup>14</sup><sub>7</sub></span>N และ <span
+                  class="nuclide"><sup>16</sup><sub>8</sub></span>O ทำหน้าที่เป็นตัวเร่งปฏิกิริยา
+                (ถูกใช้และสร้างกลับคืนครบในรอบ) ให้สมการสุทธิและพลังงานรวม <strong>26.73 MeV</strong> เท่ากับลูกโซ่ p-p
+                ทุกประการ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Lifecycle -->
+      <div class="tab-panel" id="panel-lifecycle" role="tabpanel">
+        <div class="content-main">
+          <div class="concept-card">
+            <div class="concept-icon">🔄</div>
+            <h3>วิวัฒนาการของดาวฤกษ์</h3>
+            <p>วิวัฒนาการและจุดจบของดาวฤกษ์ขึ้นอยู่กับ <strong>มวลตั้งต้นของดาวฤกษ์ก่อนเกิด</strong>
+              โดยหนังสือเรียนแบ่งเส้นทางหลักตามเกณฑ์มวลเมื่อเทียบกับดวงอาทิตย์ ทดลองปรับมวลและจำลองวิวัฒนาการได้ด้านล่าง
+            </p>
+
+            <!-- Interactive Stellar Evolution Simulator -->
+            <div class="evo-sim" id="evoSimContainer">
+              <div class="evo-presets">
+                <button type="button" class="evo-preset-btn" data-mass="0.05" onclick="setEvoPreset(0.05)">🟤
+                  ดาวแคระน้ำตาล (0.05 M☉)</button>
+                <button type="button" class="evo-preset-btn active" data-mass="1.0" onclick="setEvoPreset(1.0)">☀️
+                  มวลน้อย-ปานกลาง / ดวงอาทิตย์ (1.0 M☉)</button>
+                <button type="button" class="evo-preset-btn" data-mass="15" onclick="setEvoPreset(15)">💫 ดาวมวลมาก (15
+                  M☉)</button>
+                <button type="button" class="evo-preset-btn" data-mass="35" onclick="setEvoPreset(35)">🕳️
+                  ดาวมวลมากยิ่งยวด (35 M☉)</button>
+              </div>
+
+              <div class="evo-mass-control">
+                <label for="evoMassSlider">ปรับมวลตั้งต้นของดาว (M<sub>☉</sub>):</label>
+                <input type="range" id="evoMassSlider" class="evo-slider" min="0" max="100" value="45" />
+                <div class="evo-mass-badges">
+                  <span class="evo-mass-badge" id="evoMassBadge">มวลตั้งต้น: 1 M☉</span>
+                  <span class="evo-regime-badge" id="evoRegimeBadge">ดาวมวลน้อย-ปานกลาง (0.08 – &lt; 9 M☉)</span>
+                </div>
+              </div>
+
+              <div class="evo-workspace">
+                <div class="evo-canvas-panel">
+                  <div class="evo-canvas-stage-wrap">
+                    <canvas id="evoSimCanvas" width="640" height="420"></canvas>
+                    <div class="evo-canvas-hud">
+                      <span class="evo-hud-pill" id="evoCanvasStage">3/6 แถบลำดับหลัก</span>
+                      <span class="evo-hud-pill" id="evoCanvasAge">90% ของช่วงชีวิต</span>
+                    </div>
+                  </div>
+                  <div class="evo-playback-bar">
+                    <div class="evo-playback-row">
+                      <button type="button" class="evo-ctrl-btn primary" id="evoPlayBtn" onclick="toggleEvoPlay()">▶
+                        เล่นจำลอง</button>
+                      <button type="button" class="evo-ctrl-btn" onclick="resetEvoSim()">⏮ เริ่มใหม่</button>
+                      <button type="button" class="evo-ctrl-btn" id="evoSpeedBtn" onclick="cycleEvoSpeed()">⏩ ความเร็ว
+                        1x</button>
+                      <label class="evo-cutaway-label">
+                        <input type="checkbox" id="evoCutawayToggle" checked />
+                        แสดงแก่นและแรงสมดุล
+                      </label>
+                    </div>
+                    <input type="range" id="evoProgressSlider" class="evo-scrubber" min="0" max="100" step="0.2"
+                      value="35" aria-label="แถบเวลาวิวัฒนาการดาวฤกษ์" />
+                  </div>
+                </div>
+
+                <div class="evo-telemetry">
+                  <div>
+                    <div class="evo-stage-title" id="evoStageTitle">แถบลำดับหลัก</div>
+                    <div class="evo-stage-sub" id="evoStageSub">Main Sequence Star</div>
+                  </div>
+                  <p class="evo-stage-desc" id="evoStageDesc">แก่นกลางร้อนถึง ~15 ล้าน K
+                    จุดติดฟิวชันหลอมไฮโดรเจนเป็นฮีเลียม ดาวมีทรงกลมเสถียรในสมดุลอุทกสถิต (P = Fg)</p>
+
+                  <div class="evo-stats-grid">
+                    <div class="evo-stat-card"><span>มวลตั้งต้น</span><strong id="evoStatMass">1 M☉</strong></div>
+                    <div class="evo-stat-card"><span>อุณหภูมิผิว</span><strong id="evoStatSurfTemp">~5,778 K</strong>
+                    </div>
+                    <div class="evo-stat-card"><span>อุณหภูมิแก่น</span><strong id="evoStatCoreTemp">~1.5 × 10⁷
+                        K</strong></div>
+                    <div class="evo-stat-card"><span>รัศมีโดยประมาณ</span><strong id="evoStatRadius">~1.00 R☉</strong>
+                    </div>
+                    <div class="evo-stat-card"><span>ช่วงอายุขัยแถบหลัก</span><strong id="evoStatLifetime">~10.0
+                        พันล้านปี</strong></div>
+                    <div class="evo-stat-card"><span>สมดุลอุทกสถิต</span><strong id="evoStatHydro">⚖️ สมดุล (P =
+                        Fg)</strong></div>
+                  </div>
+
+                  <div class="evo-fusion-box">
+                    <div class="evo-fusion-label">⚛️ ปฏิกิริยานิวเคลียร์ในระยะนี้</div>
+                    <div class="evo-fusion-eq" id="evoStatFusion">4 ¹₁H + 2 ⁰₋₁e⁻ → ⁴₂He + 2νₑ + 6γ (+26.73 MeV)</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="evo-stage-strip" id="evoStageStrip"></div>
+            </div>
+          </div>
+
+          <!-- Path Comparison -->
+          <div class="path-compare">
+            <div class="path-card path-low">
+              <div class="path-header">
+                <span class="path-icon">🌞</span>
+                <div>
+                  <h3>ดาวมวลน้อย-ปานกลาง</h3>
+                  <p class="path-sub">มวลตั้งแต่ 0.08 ถึงน้อยกว่า 9 เท่าของมวลดวงอาทิตย์</p>
+                </div>
+              </div>
+              <div class="path-steps">
+                <div class="path-step">
+                  <div class="step-num">1</div>
+                  <div class="step-info">
+                    <strong>แถบลำดับหลัก</strong>
+                    <span>หลอมไฮโดรเจนเป็นฮีเลียมที่แก่นอย่างต่อเนื่อง</span>
+                  </div>
+                </div>
+                <div class="step-arrow">▼</div>
+                <div class="path-step">
+                  <div class="step-num">2</div>
+                  <div class="step-info">
+                    <strong>ดาวยักษ์แดง (Red Giant)</strong>
+                    <span>เมื่อไฮโดรเจนที่แก่นใกล้หมด ดาวยุบตัว อุณหภูมิรอบแก่นสูงขึ้น
+                      ดาวขยายตัวและผิวเย็นลงจนมีสีแดง</span>
+                  </div>
+                </div>
+                <div class="step-arrow">▼</div>
+                <div class="path-step">
+                  <div class="step-num">3</div>
+                  <div class="step-info">
+                    <strong>เนบิวลาดาวเคราะห์ (Planetary Nebula)</strong>
+                    <span>ชั้นนอกกระจายออกสู่อวกาศ กลายเป็นสสารระหว่างดาว</span>
+                  </div>
+                </div>
+                <div class="step-arrow">▼</div>
+                <div class="path-step path-final">
+                  <div class="step-num">🏁</div>
+                  <div class="step-info">
+                    <strong>ดาวแคระขาว (White Dwarf)</strong>
+                    <span>แก่นของดาวยักษ์แดงยุบตัว เหลือเป็นดาวแคระขาวขนาดใกล้เคียงโลก</span>
+                  </div>
+                </div>
+              </div>
+              <div class="path-example">
+                <strong>ตัวอย่าง:</strong> ดวงอาทิตย์จะขยายเป็นดาวยักษ์แดงในอนาคตอีกประมาณ 5,000 ล้านปี
+                แล้วเหลือเป็นดาวแคระขาว
+              </div>
+            </div>
+
+            <div class="path-card path-high">
+              <div class="path-header">
+                <span class="path-icon">💥</span>
+                <div>
+                  <h3>ดาวมวลมาก</h3>
+                  <p class="path-sub">มวลตั้งแต่ 9 เท่าของมวลดวงอาทิตย์ขึ้นไป</p>
+                </div>
+              </div>
+              <div class="path-steps">
+                <div class="path-step">
+                  <div class="step-num">1</div>
+                  <div class="step-info">
+                    <strong>แถบลำดับหลัก</strong>
+                    <span>ใช้เชื้อเพลิงในอัตราสูง จึงมีช่วงชีวิตสั้นกว่าดาวมวลน้อย</span>
+                  </div>
+                </div>
+                <div class="step-arrow">▼</div>
+                <div class="path-step">
+                  <div class="step-num">2</div>
+                  <div class="step-info">
+                    <strong>ดาวยักษ์หรือดาวยักษ์ใหญ่</strong>
+                    <span>อาจมีสีค่อนไปทางแดงหรือน้ำเงิน ขึ้นอยู่กับอุณหภูมิผิว และสังเคราะห์ธาตุหนักจนถึงเหล็ก</span>
+                  </div>
+                </div>
+                <div class="step-arrow">▼</div>
+                <div class="path-step">
+                  <div class="step-num">3</div>
+                  <div class="step-info">
+                    <strong>ซูเปอร์โนวา (Supernova)</strong>
+                    <span>จบชีวิตด้วยการระเบิดอย่างรุนแรง และช่วยสร้างธาตุที่หนักกว่าเหล็ก เช่น ดีบุก ตะกั่ว ยูเรเนียม
+                      และทองคำ</span>
+                  </div>
+                </div>
+                <div class="step-arrow">▼</div>
+                <div class="mass-branch">
+                  <div class="branch-item branch-neutron">
+                    <strong>ดาวนิวตรอน (Neutron Star)</strong>
+                    <span>แก่นที่เหลือหลังซูเปอร์โนวา หากมวลไม่มากพอจะยุบเป็นหลุมดำ</span>
+                  </div>
+                  <div class="branch-or">หรือ</div>
+                  <div class="branch-item branch-black">
+                    <strong>หลุมดำ (Black Hole)</strong>
+                    <span>เกิดได้เมื่อแก่นที่เหลือมีมวลมากมากพอ ทั้งนี้ขึ้นอยู่กับมวลตั้งต้น</span>
+                  </div>
+                </div>
+              </div>
+              <div class="path-example">
+                <strong>ข้อสรุป:</strong> ดาวมวลมากจบชีวิตด้วยซูเปอร์โนวา แล้วเหลือเป็นดาวนิวตรอนหรือหลุมดำ
+              </div>
+            </div>
+          </div>
+
+          <!-- Fusion Chains -->
+          <div class="concept-card" style="margin-top:2rem;">
+            <div class="concept-icon">⚡</div>
+            <h3>การสร้างธาตุในดาวมวลมาก</h3>
+            <p>หนังสือเรียนอธิบายว่าดาวมวลมากสังเคราะห์ธาตุที่หนักกว่าคาร์บอนไปจนถึงเหล็ก
+              และซูเปอร์โนวาทำให้เกิดธาตุหนักกว่าเหล็กได้:</p>
+            <div class="fusion-chain">
+              <div class="fusion-step">
+                <div class="fusion-element" style="background:#4f46e5;">H</div>
+                <div class="fusion-arrow">→</div>
+                <div class="fusion-element" style="background:#7c3aed;">He</div>
+                <div class="fusion-temp">~10⁷ K</div>
+              </div>
+              <div class="fusion-step">
+                <div class="fusion-element" style="background:#7c3aed;">He</div>
+                <div class="fusion-arrow">→</div>
+                <div class="fusion-element" style="background:#a21caf;">C,O</div>
+                <div class="fusion-temp">~10⁸ K</div>
+              </div>
+              <div class="fusion-step">
+                <div class="fusion-element" style="background:#a21caf;">C</div>
+                <div class="fusion-arrow">→</div>
+                <div class="fusion-element" style="background:#be185d;">Ne,Mg</div>
+                <div class="fusion-temp">~5×10⁸ K</div>
+              </div>
+              <div class="fusion-step">
+                <div class="fusion-element" style="background:#be185d;">Ne</div>
+                <div class="fusion-arrow">→</div>
+                <div class="fusion-element" style="background:#dc2626;">O,Mg</div>
+                <div class="fusion-temp">~10⁹ K</div>
+              </div>
+              <div class="fusion-step">
+                <div class="fusion-element" style="background:#dc2626;">O</div>
+                <div class="fusion-arrow">→</div>
+                <div class="fusion-element" style="background:#ea580c;">Si,S</div>
+                <div class="fusion-temp">~2×10⁹ K</div>
+              </div>
+              <div class="fusion-step">
+                <div class="fusion-element" style="background:#ea580c;">Si</div>
+                <div class="fusion-arrow">→</div>
+                <div class="fusion-element" style="background:#b45309;">Fe</div>
+                <div class="fusion-temp">~3×10⁹ K</div>
+              </div>
+              <div class="fusion-end">
+                <p>ซูเปอร์โนวาช่วยกระจายธาตุหนักออกสู่อวกาศ กลายเป็นส่วนประกอบของเนบิวลารุ่นใหม่ รวมถึงระบบสุริยะและโลก
+                </p>
+              </div>
+            </div>
+
+            <h4 class="fusion-subsection-title">สมการนิวเคลียร์ฟิวชันธาตุหนัก (Advanced Stellar Nucleosynthesis)</h4>
+            <div class="heavy-fusion-grid">
+              <div class="heavy-fusion-card">
+                <h4>1. กระบวนการทริปเปิลแอลฟา (~10⁸ K)</h4>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>4</sup><sub>2</sub></span>He + <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He ⇌ <span
+                    class="nuclide"><sup>8</sup><sub>4</sub></span>Be &nbsp;(−0.09 MeV)</div>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>8</sup><sub>4</sub></span>Be + <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He → <span
+                    class="nuclide"><sup>12</sup><sub>6</sub></span>C + γ &nbsp;(+7.37 MeV)</div>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>12</sup><sub>6</sub></span>C + <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He → <span
+                    class="nuclide"><sup>16</sup><sub>8</sub></span>O + γ &nbsp;(+7.16 MeV)</div>
+                <p>สุทธิ 3 <span class="nuclide"><sup>4</sup><sub>2</sub></span>He → <span
+                    class="nuclide"><sup>12</sup><sub>6</sub></span>C + γ (+7.27 MeV) แล้วจับแอลฟาต่อเป็นออกซิเจน</p>
+              </div>
+
+              <div class="heavy-fusion-card">
+                <h4>2. การหลอมคาร์บอน (~5–8 × 10⁸ K)</h4>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>12</sup><sub>6</sub></span>C + <span
+                    class="nuclide"><sup>12</sup><sub>6</sub></span>C → <span
+                    class="nuclide"><sup>20</sup><sub>10</sub></span>Ne + <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He &nbsp;(+4.62 MeV)</div>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>12</sup><sub>6</sub></span>C + <span
+                    class="nuclide"><sup>12</sup><sub>6</sub></span>C → <span
+                    class="nuclide"><sup>23</sup><sub>11</sub></span>Na + <span
+                    class="nuclide"><sup>1</sup><sub>1</sub></span>H &nbsp;(+2.24 MeV)</div>
+                <p>สร้างนีออน โซเดียม และอนุภาคโปรตอน/แอลฟาสำหรับขั้นถัดไป</p>
+              </div>
+
+              <div class="heavy-fusion-card">
+                <h4>3. การหลอมนีออน (~1.2 × 10⁹ K)</h4>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>20</sup><sub>10</sub></span>Ne + γ → <span
+                    class="nuclide"><sup>16</sup><sub>8</sub></span>O + <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He</div>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>20</sup><sub>10</sub></span>Ne + <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He → <span
+                    class="nuclide"><sup>24</sup><sub>12</sub></span>Mg + γ</div>
+                <p>โฟตอนพลังงานสูงแตกนีออนให้แอลฟา แล้วรวมกับนีออนเป็นแมกนีเซียม</p>
+              </div>
+
+              <div class="heavy-fusion-card">
+                <h4>4. การหลอมออกซิเจน (~1.5–2 × 10⁹ K)</h4>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>16</sup><sub>8</sub></span>O + <span
+                    class="nuclide"><sup>16</sup><sub>8</sub></span>O → <span
+                    class="nuclide"><sup>28</sup><sub>14</sub></span>Si + <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He &nbsp;(+9.59 MeV)</div>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>16</sup><sub>8</sub></span>O + <span
+                    class="nuclide"><sup>16</sup><sub>8</sub></span>O → <span
+                    class="nuclide"><sup>31</sup><sub>15</sub></span>P + <span
+                    class="nuclide"><sup>1</sup><sub>1</sub></span>H &nbsp;(+7.68 MeV)</div>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>16</sup><sub>8</sub></span>O + <span
+                    class="nuclide"><sup>16</sup><sub>8</sub></span>O → <span
+                    class="nuclide"><sup>31</sup><sub>16</sub></span>S + <span
+                    class="nuclide"><sup>1</sup><sub>0</sub></span>n &nbsp;(+1.50 MeV)</div>
+                <p>ได้ซิลิคอน กำมะถัน และฟอสฟอรัส เป็นแก่นชั้นในก่อนขั้นสุดท้าย</p>
+              </div>
+
+              <div class="heavy-fusion-card" style="grid-column: 1 / -1;">
+                <h4>5. การหลอมซิลิคอน (~3 × 10⁹ K) และเหตุใดฟิวชันจึงหยุดที่เหล็ก (<span
+                    class="nuclide"><sup>56</sup><sub>26</sub></span>Fe)</h4>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>28</sup><sub>14</sub></span>Si + 7 <span
+                    class="nuclide"><sup>4</sup><sub>2</sub></span>He → <span
+                    class="nuclide"><sup>56</sup><sub>28</sub></span>Ni + γ &nbsp;<span
+                    style="font-weight:500;color:var(--text-muted);font-size:0.86rem;">(จับแอลฟาต่อเนื่อง)</span></div>
+                <div class="heavy-fusion-eq"><span class="nuclide"><sup>56</sup><sub>28</sub></span>Ni → <span
+                    class="nuclide"><sup>56</sup><sub>27</sub></span>Co + <span
+                    class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺ + ν<sub>e</sub> &nbsp;และ&nbsp; <span
+                    class="nuclide"><sup>56</sup><sub>27</sub></span>Co → <span
+                    class="nuclide"><sup>56</sup><sub>26</sub></span>Fe + <span
+                    class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺ + ν<sub>e</sub> &nbsp;<span
+                    style="font-weight:500;color:var(--text-muted);font-size:0.86rem;">(สุทธิ <span
+                      class="nuclide"><sup>56</sup><sub>28</sub></span>Ni → <span
+                      class="nuclide"><sup>56</sup><sub>26</sub></span>Fe + 2 <span
+                      class="nuclide"><sup>0</sup><sub>+1</sub></span>e⁺ + 2 ν<sub>e</sub>)</span></div>
+                <p><strong>เหตุผลทางฟิสิกส์นิวเคลียร์:</strong> นิวเคลียสในกลุ่มเหล็ก-56 (<span
+                    class="nuclide"><sup>56</sup><sub>26</sub></span>Fe) และนิกเกิล-62 มี
+                  <strong>พลังงานยึดเหนี่ยวต่อนิวคลีออนสูงที่สุด</strong> การหลอมนิวเคลียสที่หนักกว่าเหล็กจะ
+                  <em>ดูดพลังงาน</em> แทนที่จะคายพลังงาน
+                  ดาวจึงไม่สามารถสร้างแรงดันต้านแรงโน้มถ่วงได้อีกและนำไปสู่การยุบตัวเกิดซูเปอร์โนวา</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- /panel-lifecycle -->
+
+      <!-- Tab: HR Diagram -->
+      <div class="tab-panel" id="panel-hr" role="tabpanel">
+        <div class="content-main">
+          <div class="concept-card">
+            <div class="concept-icon">📊</div>
+            <h3>แผนภาพเฮิร์ตซปรัง-รัสเซล (H-R Diagram)</h3>
+            <p>ส่วนนี้เป็นเนื้อหาเสริมสำหรับเชื่อมโยงสมบัติที่หนังสือเรียนกล่าวถึง ได้แก่ โชติมาตรสัมบูรณ์ อุณหภูมิผิว
+              สี และชนิดสเปกตรัม เข้ากับการอธิบายวิวัฒนาการของดาวฤกษ์ โดยแกน X คืออุณหภูมิผิว (ร้อนซ้าย → เย็นขวา)
+              และแกน Y คือกำลังส่องสว่างและโชติมาตรสัมบูรณ์</p>
+
+            <!-- Interactive HR Canvas -->
+            <div class="hr-interactive">
+              <h4>🖱️ แผนภาพ H-R แบบ Interactive</h4>
+              <p>เลื่อนเมาส์เพื่ออ่านค่าทางฟิสิกส์ดาราศาสตร์แบบเรียลไทม์ คลิกเลือกดาวเด่นหรือตำแหน่งใดๆ
+                บนแผนภาพเพื่อดูรายละเอียด</p>
+
+              <div class="hr-controls">
+                <div class="hr-filter-group">
+                  <button type="button" class="hr-filter-btn active" data-hr-filter="all"
+                    onclick="setHRFilter('all')">ทั้งหมด</button>
+                  <button type="button" class="hr-filter-btn" data-hr-filter="main"
+                    onclick="setHRFilter('main')">แถบลำดับหลัก (V)</button>
+                  <button type="button" class="hr-filter-btn" data-hr-filter="giant"
+                    onclick="setHRFilter('giant')">ดาวยักษ์ (III)</button>
+                  <button type="button" class="hr-filter-btn" data-hr-filter="supergiant"
+                    onclick="setHRFilter('supergiant')">ดาวยักษ์ใหญ่ (Ia/Ib)</button>
+                  <button type="button" class="hr-filter-btn" data-hr-filter="whitedwarf"
+                    onclick="setHRFilter('whitedwarf')">ดาวแคระขาว (D)</button>
+                </div>
+                <div class="hr-toggle-group">
+                  <label class="hr-toggle-pill"><input type="checkbox" id="hrToggleRadius" checked /> เส้นรัศมีคงที่
+                    (R☉)</label>
+                  <label class="hr-toggle-pill"><input type="checkbox" id="hrToggleTrack" /> เส้นทางวิวัฒนาการดวงอาทิตย์
+                    (1 M☉)</label>
+                  <label class="hr-toggle-pill"><input type="checkbox" id="hrToggleLabels" checked />
+                    ชื่อดาวตัวอย่าง</label>
+                </div>
+              </div>
+
+              <div class="hr-canvas-wrap">
+                <div class="hr-canvas-stage">
+                  <canvas id="hrCanvas" width="760" height="540"></canvas>
+                  <div class="hr-live-readout" id="hrLiveReadout">
+                    <span>เลื่อนเมาส์บนแผนภาพเพื่ออ่านค่า T, L, M<sub>bol</sub> และรัศมี R/R☉ แบบเรียลไทม์</span>
+                  </div>
+                </div>
+                <div class="hr-info-panel" id="hrInfo">
+                  <h5>📊 สำรวจแผนภาพ H-R</h5>
+                  <p>👆 คลิกที่ดาวตัวอย่างหรือตำแหน่งใดๆ บนแผนภาพเพื่อคำนวณสมบัติและดูข้อมูลเชิงลึก</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- HR Regions Table -->
+            <div class="hr-regions">
+              <h4>บริเวณสำคัญในแผนภาพ H-R (คลิกเพื่อกรองบนแผนภาพ)</h4>
+              <div class="regions-grid">
+                <div class="region-card clickable" style="border-color:#4f46e5;" onclick="setHRFilter('main')">
+                  <div class="region-icon">↗️</div>
+                  <h5>แถบลำดับหลัก (Main Sequence)</h5>
+                  <p>บริเวณแถบทแยงมุม ดาวที่อยู่ในช่วงเผาไหม้ H → He ประมาณ 90% ของดาวทั้งหมดอยู่ในบริเวณนี้</p>
+                </div>
+                <div class="region-card clickable" style="border-color:#dc2626;" onclick="setHRFilter('giant')">
+                  <div class="region-icon">🔴</div>
+                  <h5>ดาวยักษ์และยักษ์ใหญ่ (Giants/Supergiants)</h5>
+                  <p>อยู่เหนือแถบลำดับหลัก ขนาดใหญ่มาก อุณหภูมิต่ำ แต่ความส่องสว่างสูงมาก</p>
+                </div>
+                <div class="region-card clickable" style="border-color:#7c3aed;" onclick="setHRFilter('whitedwarf')">
+                  <div class="region-icon">⚪</div>
+                  <h5>ดาวแคระขาว (White Dwarfs)</h5>
+                  <p>อยู่ล่างซ้ายของแผนภาพ อุณหภูมิสูงแต่ขนาดเล็กมาก ความส่องสว่างต่ำ นิวเคลียสที่เหลือจากดาวมวลน้อย</p>
+                </div>
+              </div>
+            </div>
+
+            <details class="ref-image-toggle">
+              <summary>🖼️ ดูภาพแผนภาพ H-R ฉบับอ้างอิงประกอบบทเรียน</summary>
+              <div class="image-showcase large" style="margin-bottom:0;">
+                <img src="images/hr_diagram.png" alt="แผนภาพ HR Diagram" class="showcase-img large-img"
+                  onerror="this.style.display='none'" />
+                <p class="img-caption">แผนภาพเฮิร์ตซปรัง-รัสเซล แสดงการกระจายตัวของดาวฤกษ์ประเภทต่างๆ</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div><!-- /panel-hr -->
+    </div><!-- /tab-container -->
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- QUIZ SECTION -->
+  <!-- ============================================================ -->
+  <section class="section" id="quiz">
+    <div class="section-header">
+      <div class="section-number">แบบทดสอบ</div>
+      <h2 class="section-title">ทดสอบความรู้</h2>
+      <p class="section-desc">ทดสอบความเข้าใจเรื่องดาวฤกษ์ จำนวน 10 ข้อ</p>
+    </div>
+
+    <div class="quiz-container" id="quizContainer">
+      <div class="quiz-start" id="quizStart">
+        <div class="quiz-start-icon">🚀</div>
+        <h3>พร้อมแล้วหรือยัง?</h3>
+        <p>แบบทดสอบมีทั้งหมด <strong>10 ข้อ</strong> ครอบคลุมเนื้อหาทั้งหมดเกี่ยวกับดาวฤกษ์</p>
+        <button class="quiz-start-btn" onclick="startQuiz()">เริ่มทำแบบทดสอบ ▶</button>
+      </div>
+
+      <div class="quiz-main" id="quizMain" style="display:none;">
+        <div class="quiz-header">
+          <div class="quiz-progress-wrap">
+            <div class="quiz-progress-bar" id="quizProgressBar"></div>
+          </div>
+          <div class="quiz-counter" id="quizCounter">ข้อที่ 1 / 10</div>
+        </div>
+        <div class="quiz-question-wrap" id="quizQuestionWrap">
+          <!-- Questions injected by JS -->
+        </div>
+      </div>
+
+      <div class="quiz-result" id="quizResult" style="display:none;">
+        <div class="result-icon" id="resultIcon">🎉</div>
+        <h3 id="resultTitle">ผลการทดสอบ</h3>
+        <div class="result-score" id="resultScore"></div>
+        <div class="result-bar-wrap">
+          <div class="result-bar" id="resultBar"></div>
+        </div>
+        <p id="resultMessage"></p>
+        <div class="result-review" id="resultReview"></div>
+        <button class="quiz-start-btn" onclick="resetQuiz()">ทำแบบทดสอบอีกครั้ง 🔄</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-main">
+        <div class="footer-logo">⭐ ดาวฤกษ์</div>
+        <p class="footer-tagline">สื่อการเรียนการสอนวิทยาศาสตร์โลกและอวกาศ</p>
+        <div class="footer-teacher">
+          <div class="teacher-avatar">👩‍🏫</div>
+          <div>
+            <div class="teacher-label">จัดทำโดย</div>
+            <div class="teacher-name">ครูสุวรรณษา เดชรักษา</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>เนื้อหา</h4>
+        <a href="#properties">สมบัติของดาวฤกษ์</a>
+        <a href="#evolution">กำเนิดและวิวัฒนาการ</a>
+        <a href="#quiz">แบบทดสอบ</a>
+      </div>
+      <div class="footer-info">
+        <h4>ระดับชั้น</h4>
+        <p>มัธยมศึกษาปีที่ 4 - 6</p>
+        <p>วิชาวิทยาศาสตร์โลกและอวกาศ</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2568 สื่อการเรียนรู้ดาวฤกษ์ | ครูสุวรรณษา เดชรักษา</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
