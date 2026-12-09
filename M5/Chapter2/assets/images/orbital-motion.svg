@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="380" viewBox="0 0 800 380">
+  <defs>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="289" y="99" width="222" height="222" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="16"/><feOffset dx="0" dy="6" result="shadow"/><feFlood flood-color="#2563eb" flood-opacity="0.302"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="radial-gradient-1" cx="383.5" cy="193.5" r="71.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="0.5" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <clipPath id="clip-path-1">
+      <path d="M274 102 L234 102 L234 62 L274 62 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path d="M412 151 L412 191 L372 191 L372 151 Z"/>
+    </clipPath>
+  </defs>
+  <title>orbital-motion.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M16 0 L784 0 C792.837 0 800 7.163 800 16 L800 364 C800 372.837 792.837 380 784 380 L16 380 C7.163 380 0 372.837 0 364 L0 16 C0 7.163 7.163 0 16 0 Z" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <path d="M28 16 L772 16 C776.418 16 780 19.582 780 24 L780 52 C780 56.418 776.418 60 772 60 L28 60 C23.582 60 20 56.418 20 52 L20 24 C20 19.582 23.582 16 28 16 Z" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text transform="matrix(1 0 0 1 400 44)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="18" font-weight="bold" fill="#1e40af" text-anchor="middle"><tspan x="0" y="0">การเคลื่อนที่ของดาวเทียมรอบโลก: แรงโน้มถ่วงทำหน้าที่เป็นแรงสู่ศูนย์กลาง</tspan></text>
+    <path d="M670 210 C670 276.274 549.117 330 400 330 C250.883 330 130 276.274 130 210 C130 143.726 250.883 90 400 90 C549.117 90 670 143.726 670 210 Z" fill="none" stroke="#93c5fd" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <g filter="url(#filter-1)">
+      <circle cx="400" cy="210" r="55" fill="url(#radial-gradient-1)"/>
+    </g>
+    <path d="M375 190 C385 180 396.667 176.667 410 180 C420 190 423.333 201.667 420 215 C406.667 221.667 393.333 221.667 380 215 Z" fill="#34d399" opacity="0.8"/>
+    <circle cx="400" cy="210" r="4" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 400 278)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="15" font-weight="bold" fill="#1e293b" text-anchor="middle"><tspan x="0" y="0">โลก (Earth)</tspan></text>
+    <g>
+      <path d="M390 78 L410 78 C412.209 78 414 79.791 414 82 L414 98 C414 100.209 412.209 102 410 102 L390 102 C387.791 102 386 100.209 386 98 L386 82 C386 79.791 387.791 78 390 78 Z" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+      <path d="M360 81 L380 81 C381.105 81 382 81.895 382 83 L382 97 C382 98.105 381.105 99 380 99 L360 99 C358.895 99 358 98.105 358 97 L358 83 C358 81.895 358.895 81 360 81 Z" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+      <line x1="370" y1="81" x2="370" y2="99" fill="#000000" stroke="#bae6fd"/>
+      <path d="M420 81 L440 81 C441.105 81 442 81.895 442 83 L442 97 C442 98.105 441.105 99 440 99 L420 99 C418.895 99 418 98.105 418 97 L418 83 C418 81.895 418.895 81 420 81 Z" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+      <line x1="430" y1="81" x2="430" y2="99" fill="#000000" stroke="#bae6fd"/>
+      <path d="M394 78 C398 74 402 74 406 78" fill="none" stroke="#475569" stroke-width="2"/>
+      <line x1="400" y1="75" x2="400" y2="69" fill="#000000" stroke="#ef4444" stroke-width="2"/>
+    </g>
+    <text transform="matrix(1 0 0 1 503.524 76.854)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle"><tspan x="0" y="0">ดาวเทียม (Satellite)</tspan></text>
+    <line x1="400" y1="90" x2="250" y2="90" fill="#000000" stroke="#16a34a" stroke-width="4"/>
+    <g clip-path="url(#clip-path-1)">
+      <polygon points="274,102 274,78 238,90" fill="#16a34a"/>
+    </g>
+    <path d="M247.38 118 L345.38 118 C348.694 118 351.38 120.686 351.38 124 L351.38 140 C351.38 143.314 348.694 146 345.38 146 L247.38 146 C244.066 146 241.38 143.314 241.38 140 L241.38 124 C241.38 120.686 244.066 118 247.38 118 Z" fill="#dcfce7" stroke="#86efac"/>
+    <text transform="matrix(1 0 0 1 296.38 135.971)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="13" font-weight="bold" fill="#15803d" text-anchor="middle"><tspan x="0" y="0">ความเร็ววงโคจร v</tspan></text>
+    <line x1="400" y1="90" x2="400" y2="175" fill="#000000" stroke="#dc2626" stroke-width="4"/>
+    <g clip-path="url(#clip-path-2)">
+      <polygon points="412,151 388,151 400,187" fill="#dc2626"/>
+    </g>
+    <path d="M418 118 L541 118 C544.314 118 547 120.686 547 124 L547 140 C547 143.314 544.314 146 541 146 L418 146 C414.686 146 412 143.314 412 140 L412 124 C412 120.686 414.686 118 418 118 Z" fill="#fee2e2" stroke="#fca5a5"/>
+    <text transform="matrix(1 0 0 1 479 137)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="13" font-weight="bold" fill="#b91c1c" text-anchor="middle"><tspan x="0" y="0">แรงโน้มถ่วง F_G = F_c</tspan></text>
+    <path d="M570 140 L765 140 C770.523 140 775 144.477 775 150 L775 310 C775 315.523 770.523 320 765 320 L570 320 C564.477 320 560 315.523 560 310 L560 150 C560 144.477 564.477 140 570 140 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text transform="matrix(1 0 0 1 667 168)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a" text-anchor="middle"><tspan x="0" y="0">เงื่อนไขการโคจร</tspan></text>
+    <line x1="580" y1="180" x2="755" y2="180" fill="#000000" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text transform="matrix(1 0 0 1 575 205)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="13" fill="#334155"><tspan x="0" y="0">• Fc = (m v²) / r</tspan></text>
+    <text transform="matrix(1 0 0 1 575 230)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="13" fill="#334155"><tspan x="0" y="0">• v = √(G M / r)</tspan></text>
+    <text transform="matrix(1 0 0 1 575 258)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="12" fill="#64748b"><tspan x="0" y="0">• ใกล้โลก → r น้อย → v สูง</tspan></text>
+    <text transform="matrix(1 0 0 1 575 282)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="12" fill="#64748b"><tspan x="0" y="0">• ไกลโลก → r มาก → v ต่ำ</tspan></text>
+    <text transform="matrix(1 0 0 1 575 306)" x="0" y="0" xml:space="preserve" font-family="Sarabun, sans-serif" font-size="12" fill="#2563eb"><tspan x="0" y="0">• วงโคจรค้างฟ้า T = 24 ชม.</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="100%" height="100%">
+  <defs>
+    <marker id="arrowF3" markerWidth="8" markerHeight="8" refX="5" refY="2.5" orient="auto">
+      <path d="M0,0 L0,5 L7,2.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowI2" markerWidth="8" markerHeight="8" refX="5" refY="2.5" orient="auto">
+      <path d="M0,0 L0,5 L7,2.5 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrowB3" markerWidth="8" markerHeight="8" refX="5" refY="2.5" orient="auto">
+      <path d="M0,0 L0,5 L7,2.5 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="360" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Title Banner -->
+  <rect x="20" y="16" width="760" height="44" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="400" y="44" font-family="'Sarabun', 'Prompt', sans-serif" font-size="18" font-weight="700" fill="#1e40af" text-anchor="middle">
+    แรงแม่เหล็กกระทำต่อเส้นลวดตัวนำที่มีกระแสไฟฟ้าผ่านในสนามแม่เหล็ก
+  </text>
+
+  <!-- Left: Wire in N-S Magnetic Poles -->
+  <g transform="translate(50, 80)">
+    <!-- Magnet Poles -->
+    <!-- North Pole (Red block) -->
+    <rect x="20" y="40" width="60" height="120" rx="6" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+    <text x="50" y="108" font-family="'Sarabun', 'Prompt', sans-serif" font-size="28" font-weight="800" fill="#dc2626" text-anchor="middle">N</text>
+
+    <!-- South Pole (Blue block) -->
+    <rect x="280" y="40" width="60" height="120" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="310" y="108" font-family="'Sarabun', 'Prompt', sans-serif" font-size="28" font-weight="800" fill="#1d4ed8" text-anchor="middle">S</text>
+
+    <!-- Magnetic Field Lines from N to S -->
+    <line x1="80" y1="70" x2="275" y2="70" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowB3)"/>
+    <line x1="80" y1="100" x2="275" y2="100" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arrowB3)"/>
+    <line x1="80" y1="130" x2="275" y2="130" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowB3)"/>
+    <text x="180" y="55" font-family="'Sarabun', 'Prompt', sans-serif" font-size="13" font-weight="700" fill="#0284c7" text-anchor="middle">สนามแม่เหล็ก B →</text>
+
+    <!-- Conducting Wire passing vertically through B field -->
+    <line x1="180" y1="190" x2="180" y2="20" stroke="#d97706" stroke-width="9" stroke-linecap="round"/>
+    <!-- Current Arrow pointing Up -->
+    <line x1="180" y1="150" x2="180" y2="90" stroke="#ea580c" stroke-width="3" marker-end="url(#arrowI2)"/>
+    <rect x="195" y="110" width="65" height="24" rx="4" fill="#ffedd5" stroke="#fdba74" stroke-width="1"/>
+    <text x="227" y="126" font-family="'Sarabun', 'Prompt', sans-serif" font-size="12" font-weight="700" fill="#c2410c" text-anchor="middle">กระแส I ↑</text>
+
+    <!-- Resulting Force Vector (Out of page / into page depending on perspective) -->
+    <!-- Perspective force vector pointing upward-forward -->
+    <line x1="180" y1="100" x2="180" y2="40" stroke="#dc2626" stroke-width="4" marker-end="url(#arrowF3)"/>
+    <rect x="140" y="10" width="80" height="25" rx="4" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
+    <text x="180" y="27" font-family="'Sarabun', 'Prompt', sans-serif" font-size="12" font-weight="700" fill="#b91c1c" text-anchor="middle">แรง F (ดึงขึ้น)</text>
+
+    <text x="180" y="225" font-family="'Sarabun', 'Prompt', sans-serif" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">
+      สูตรคำนวณ: F = I L B sinθ
+    </text>
+  </g>
+
+  <!-- Right: Parallel Wires Interaction Diagram -->
+  <g transform="translate(450, 80)">
+    <rect width="310" height="245" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="15" y="14" width="280" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="155" y="36" font-family="'Sarabun', 'Prompt', sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">
+      แรงระหว่างลวดตัวนำขนานสองเส้น
+    </text>
+
+    <!-- Case 1: Same current direction -> Attraction -->
+    <g transform="translate(35, 65)">
+      <line x1="40" y1="10" x2="40" y2="70" stroke="#d97706" stroke-width="5"/>
+      <path d="M40,30 L40,15" stroke="#ea580c" stroke-width="2" marker-end="url(#arrowI2)"/>
+      <text x="25" y="45" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#ea580c">I₁ ↑</text>
+
+      <line x1="110" y1="10" x2="110" y2="70" stroke="#d97706" stroke-width="5"/>
+      <path d="M110,30 L110,15" stroke="#ea580c" stroke-width="2" marker-end="url(#arrowI2)"/>
+      <text x="125" y="45" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#ea580c">I₂ ↑</text>
+
+      <!-- Attractive forces arrows -->
+      <line x1="40" y1="40" x2="65" y2="40" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowF3)"/>
+      <line x1="110" y1="40" x2="85" y2="40" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowF3)"/>
+
+      <rect x="150" y="25" width="85" height="30" rx="6" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+      <text x="192" y="45" font-family="'Sarabun', 'Prompt', sans-serif" font-size="13" font-weight="700" fill="#15803d" text-anchor="middle">ดูดกัน</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="25" y1="150" x2="285" y2="150" stroke="#f1f5f9" stroke-width="1.5"/>
+
+    <!-- Case 2: Opposite current direction -> Repulsion -->
+    <g transform="translate(35, 160)">
+      <line x1="40" y1="10" x2="40" y2="70" stroke="#d97706" stroke-width="5"/>
+      <path d="M40,30 L40,15" stroke="#ea580c" stroke-width="2" marker-end="url(#arrowI2)"/>
+      <text x="25" y="45" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#ea580c">I₁ ↑</text>
+
+      <line x1="110" y1="10" x2="110" y2="70" stroke="#d97706" stroke-width="5"/>
+      <path d="M110,50 L110,65" stroke="#ea580c" stroke-width="2" marker-end="url(#arrowI2)"/>
+      <text x="125" y="45" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#ea580c">I₂ ↓</text>
+
+      <!-- Repulsive forces arrows -->
+      <line x1="40" y1="40" x2="15" y2="40" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowF3)"/>
+      <line x1="110" y1="40" x2="135" y2="40" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowF3)"/>
+
+      <rect x="150" y="25" width="85" height="30" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-width="1"/>
+      <text x="192" y="45" font-family="'Sarabun', 'Prompt', sans-serif" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="middle">ผลักกัน</text>
+    </g>
+  </g>
+</svg>
