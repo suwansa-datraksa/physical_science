@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 6 แสงสี | วิทยาศาสตร์กายภาพ ม.5 เล่ม 2</title>
+  <meta name="description"
+    content="สื่อการเรียนรู้ออนไลน์เชิงโต้ตอบ เรื่อง แสงสี (Light and Color) รายวิชาวิทยาศาสตร์กายภาพ 2 (ม.5) ตามหลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน และหนังสือเรียน สสวท." />
+
+  <!-- Thai Academic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet" />
+
+  <!-- KaTeX CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+    crossorigin="anonymous"></script>
+
+  <!-- Site Styles & Script -->
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="./app.js"></script>
+</head>
+
+<body>
+  <!-- Reading Progress Bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="reading-progress"></div>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="ซ่อนหรือแสดงเมนูสารบัญบทเรียน"
+          aria-expanded="true">
+          ☰ ซ่อน/แสดงสารบัญ
+        </button>
+        <div class="brand-badge" aria-hidden="true">บท 6</div>
+        <div class="brand-text">
+          <span class="brand-title">แสงสี (Light and Color)</span>
+          <span class="brand-sub">วิทยาศาสตร์กายภาพ 2 ชั้นมัธยมศึกษาปีที่ 5 • อ้างอิง สสวท.</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a href="#sim-colorblind" class="btn btn-outline btn-sm btn-hide-sm">จำลองตาบอดสี</a>
+        <a href="#sim-filter" class="btn btn-outline btn-sm btn-hide-sm">แผ่นกรองแสงสี</a>
+        <a href="#sim-mixing" class="btn btn-outline btn-sm btn-hide-sm">ผสมแสงสี-สารสี</a>
+        <a href="#sim-object-light" class="btn btn-outline btn-sm btn-hide-sm">วัตถุใต้แสงสี</a>
+        <a href="#module-quiz" class="btn btn-primary btn-sm">ทำแบบทดสอบ (20 ข้อ)</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout-shell" id="layout-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" aria-label="เมนูนำทางบทเรียน">
+      <div class="sidebar-header">
+        <p class="sidebar-heading">สารบัญบทเรียน (บทที่ 6)</p>
+        <button type="button" class="sidebar-close-btn" id="sidebar-close-btn" aria-label="ซ่อนเมนูด้านซ้าย">◀
+          ซ่อน</button>
+      </div>
+      <ul class="nav-list">
+        <li>
+          <a href="#overview" class="nav-link active">
+            <span class="nav-badge">0</span> ภาพรวมและจุดประสงค์
+          </a>
+        </li>
+        <li>
+          <a href="#module-1" class="nav-link">
+            <span class="nav-badge">6.1</span> การมองเห็นสีของวัตถุ
+          </a>
+        </li>
+        <li>
+          <a href="#module-2" class="nav-link">
+            <span class="nav-badge">6.2</span> ตากับการเห็นสี
+          </a>
+        </li>
+        <li>
+          <div class="nav-group-row">
+            <a href="#module-3" class="nav-link">
+              <span class="nav-badge">6.3</span> การบอดสี
+            </a>
+            <button type="button" class="nav-toggle-btn" data-target="sublist-3" aria-expanded="true"
+              aria-label="พับหรือกางหัวข้อย่อย 6.3">▾</button>
+          </div>
+          <ul class="nav-sublist" id="sublist-3">
+            <li><a href="#sec-colorblind-types" class="nav-sublink">สาเหตุ ประเภท และพันธุกรรม</a></li>
+            <li><a href="#sim-colorblind" class="nav-sublink">Simulator: กิจกรรม 6.1 ตาบอดสี</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-group-row">
+            <a href="#module-4" class="nav-link">
+              <span class="nav-badge">6.4</span> แผ่นกรองแสงสี
+            </a>
+            <button type="button" class="nav-toggle-btn" data-target="sublist-4" aria-expanded="true"
+              aria-label="พับหรือกางหัวข้อย่อย 6.4">▾</button>
+          </div>
+          <ul class="nav-sublist" id="sublist-4">
+            <li><a href="#sec-filter-theory" class="nav-sublink">หลักการทำงานของแผ่นกรอง</a></li>
+            <li><a href="#sim-filter" class="nav-sublink">Simulator: ห้องทดลองแผ่นกรอง</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#module-5" class="nav-link">
+            <span class="nav-badge">6.5</span> การผสมแสงสี (RGB)
+          </a>
+        </li>
+        <li>
+          <div class="nav-group-row">
+            <a href="#module-6" class="nav-link">
+              <span class="nav-badge">6.6</span> การผสมสารสี (CMY)
+            </a>
+            <button type="button" class="nav-toggle-btn" data-target="sublist-6" aria-expanded="true"
+              aria-label="พับหรือกางหัวข้อย่อย 6.6">▾</button>
+          </div>
+          <ul class="nav-sublist" id="sublist-6">
+            <li><a href="#sec-pigment-theory" class="nav-sublink">สารสีปฐมภูมิ &amp; เปรียบเทียบ</a></li>
+            <li><a href="#sim-mixing" class="nav-sublink">Simulator: ผสมแสงสี vs สารสี</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-group-row">
+            <a href="#module-7" class="nav-link">
+              <span class="nav-badge">6.7</span> วัตถุภายใต้แสงสีต่าง ๆ
+            </a>
+            <button type="button" class="nav-toggle-btn" data-target="sublist-7" aria-expanded="true"
+              aria-label="พับหรือกางหัวข้อย่อย 6.7">▾</button>
+          </div>
+          <ul class="nav-sublist" id="sublist-7">
+            <li><a href="#sec-object-light" class="nav-sublink">กิจกรรม 6.5 &amp; กุหลาบแดง</a></li>
+            <li><a href="#sim-object-light" class="nav-sublink">Simulator: ฉายแสงสีใส่วัตถุ</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#module-8" class="nav-link">
+            <span class="nav-badge">6.8</span> การนำไปใช้ประโยชน์
+          </a>
+        </li>
+        <li>
+          <a href="#module-9" class="nav-link">
+            <span class="nav-badge">สรุป</span> สรุปบทเรียน &amp; แบบฝึกหัด 12 ข้อ
+          </a>
+        </li>
+        <li>
+          <a href="#module-quiz" class="nav-link">
+            <span class="nav-badge">ทดสอบ</span> แบบทดสอบวัดความรู้ (20 ข้อ)
+          </a>
+        </li>
+      </ul>
+
+      <div class="sidebar-card">
+        <strong>คำแนะนำการใช้งาน</strong>
+        <p style="margin: 0.35rem 0 0; font-size: 0.83rem;">
+          สื่อการเรียนรู้นี้ประกอบด้วยแบบจำลองทางทัศนศาสตร์เชิงโต้ตอบ 4 ชุด พร้อมเฉลยกิจกรรม ตรวจสอบความเข้าใจ
+          แบบฝึกหัดท้ายบทครบ 12 ข้อ และแบบทดสอบวัดผล 20 ข้อ
+        </p>
+      </div>
+    </aside>
+
+    <!-- Main Curriculum Content -->
+    <main class="main-content">
+      <!-- Hero & Learning Objectives -->
+      <section id="overview" class="hero-card">
+        <div class="hero-spectrum-stripe" aria-hidden="true"></div>
+        <span class="hero-tag">วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 • บทที่ 6 (หน้า 182–203)</span>
+        <h1>บทที่ 6 แสงสี (Light and Color)</h1>
+        <p>
+          ในโลกแห่งแสงสีที่มีสีสันสวยงามมากมาย สีสันต่าง ๆ ที่ปรากฏให้เห็นทั้งจากสิ่งของ บรรยากาศ
+          และสิ่งแวดล้อมที่อยู่รอบตัว ส่งผลต่ออารมณ์ความรู้สึกของมนุษย์ ที่อาจทำให้สดชื่น หม่นหมอง หรือน่ากลัวก็ได้
+          ในธรรมชาติ นกหลายชนิดตัวผู้จะมีสีสันที่สวยงามเด่นสะดุดตา เพื่อเรียกร้องความสนใจจากตัวเมียเพื่อการจับคู่ผสมพันธุ์
+          <strong>คำถามสำคัญ:</strong> มนุษย์สามารถมองเห็นสารสี แสงสีต่าง ๆ ได้อย่างไร
+          และสามารถสร้างสารสีใหม่และแสงสีใหม่ได้อย่างไร
+        </p>
+
+        <div class="hero-grid">
+          <div class="hero-stat">
+            <strong>6.1–6.3 การรับรู้สีของตา</strong>
+            <span>การดูดกลืน-สะท้อนแสง เซลล์รูปแท่ง-รูปกรวย และภาวะตาบอดสี</span>
+          </div>
+          <div class="hero-stat">
+            <strong>6.4 แผ่นกรองแสงสี</strong>
+            <span>หลักการกั้นและยอมให้แสงสีเฉพาะความยาวคลื่นผ่านออกมา</span>
+          </div>
+          <div class="hero-stat">
+            <strong>6.5–6.6 ผสมแสงสี &amp; สารสี</strong>
+            <span>ปฐมภูมิ-ทุติยภูมิ สีเติมเต็ม ความต่างระหว่างการผสมแสงสีและสารสี</span>
+          </div>
+          <div class="hero-stat">
+            <strong>6.7–6.8 วัตถุใต้แสงสี &amp; ประยุกต์ใช้</strong>
+            <span>สีของวัตถุในแสงสีต่าง ๆ ระบบจอภาพ RGB สิ่งพิมพ์ CMYK และไฟจราจร</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Objectives & Prior Knowledge -->
+      <section class="module-card" aria-label="จุดประสงค์การเรียนรู้และความรู้ก่อนเรียน">
+        <div class="two-col">
+          <div class="callout callout-knowledge" style="margin: 0;">
+            <div class="callout-title">🎯 จุดประสงค์การเรียนรู้ประจำบทที่ 6 (หน้า 183)</div>
+            <ol style="font-size: 0.92rem; margin-bottom: 0;">
+              <li><strong>6.1</strong> สังเกตและอธิบายการมองเห็นสีของวัตถุ</li>
+              <li><strong>6.2</strong> อธิบายตากับการเห็นสีของมนุษย์</li>
+              <li><strong>6.3</strong> สังเกตและอธิบายการบอดสี</li>
+              <li><strong>6.4</strong> สังเกตและอธิบายการทำงานของแผ่นกรองแสงสี</li>
+              <li><strong>6.5</strong> สังเกตและอธิบายการผสมแสงสี และอธิบายแสงสีปฐมภูมิ</li>
+              <li><strong>6.6</strong> สังเกตและอธิบายการผสมสารสี และอธิบายสารสีปฐมภูมิ</li>
+              <li><strong>6.7</strong> อธิบายการมองเห็นสีของวัตถุภายใต้แสงสีต่าง ๆ</li>
+              <li><strong>6.8</strong> อธิบายการผสมแสงสีและการผสมสารสีที่นำไปใช้ประโยชน์ในชีวิตประจำวัน</li>
+            </ol>
+          </div>
+
+          <div class="callout callout-activity" style="margin: 0;">
+            <div class="callout-title">📚 ความรู้ก่อนเรียนที่ควรทบทวน (หน้า 184)</div>
+            <ul style="font-size: 0.93rem; margin-bottom: 0.75rem;">
+              <li><strong>แนวการเดินทางของแสงและการมองเห็น:</strong> แสงเดินทางเป็นเส้นตรงในตัวกลางสม่ำเสมอ
+                เราเห็นวัตถุได้เมื่อมีแสงจากวัตถุมาเข้าตา</li>
+              <li><strong>ตัวกลางโปร่งใส ตัวกลางโปร่งแสง และวัตถุทึบแสง:</strong> วัตถุทึบแสงกั้นแสงไว้ทั้งหมด
+                (เกิดการสะท้อนและดูดกลืน) ส่วนวัตถุโปร่งใสยอมให้แสงเดินทางผ่านไปได้</li>
+              <li><strong>สเปกตรัมของแสงขาว:</strong> แสงอาทิตย์หรือแสงขาวประกอบด้วยแสงสีต่าง ๆ หลายความยาวคลื่น
+                ได้แก่ สีม่วง สีน้ำเงิน สีเขียว สีเหลือง สีแสด และสีแดง</li>
+            </ul>
+            <div class="spectrum-bar" aria-label="แถบสเปกตรัมของแสงขาวจากม่วงถึงแดง"></div>
+            <div style="display:flex; justify-content:space-between; font-size:0.82rem; font-weight:700; color:var(--text-muted);">
+              <span>ม่วง</span><span>น้ำเงิน</span><span>เขียว</span><span>เหลือง</span><span>แสด</span><span>แดง</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           MODULE 1: 6.1 การมองเห็นสีของวัตถุ
+           =============================================================== -->
+      <article id="module-1" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 6.1</span>
+            <h2 style="margin: 0.35rem 0 0;">6.1 การมองเห็นสีของวัตถุ (Color Perception of Objects)</h2>
+          </div>
+        </div>
+
+        <p>
+          ทุกสิ่งรอบตัวที่มองเห็นทั้งจากธรรมชาติ เช่น ดอกไม้ ต้นไม้ ดิน แม่น้ำ และจากการกระทำของมนุษย์ เช่น เสื้อผ้า
+          เครื่องประดับ ที่อยู่อาศัย งานศิลปะ ต่างมีสีสันมากมายแตกต่างกันไป มนุษย์ใช้ประโยชน์จากสีสันทั้งเพื่อความสวยงาม
+          ด้านอารมณ์ความรู้สึก และการสื่อความหมายจากสีสัน
+        </p>
+
+        <p>
+          นัยน์ตาสามารถมองเห็นวัตถุต่าง ๆ ได้ เพราะ <strong>มีแสงจากวัตถุมาเข้าตาเรา</strong> ในธรรมชาติเรามองเห็นวัตถุได้
+          โดยอาศัยแสงอาทิตย์หรือ <strong>แสงขาว</strong> ที่ตกกระทบวัตถุนั้น ซึ่งเมื่อแสงขาวผ่านปริซึมสามเหลี่ยม (ดังรูป 6.1)
+          จะกระจายออกเป็นสเปกตรัมของแสงสีต่าง ๆ ได้แก่ <strong>สีม่วง สีน้ำเงิน สีเขียว สีเหลือง สีแสด และสีแดง</strong>
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/prism-dispersion-rose.svg"
+            alt="แผนภาพรูป 6.1 การกระจายแสงขาวผ่านปริซึม และรูป 6.2 การดูดกลืนและสะท้อนแสงสีของดอกกุหลาบสีแดง วัตถุสีขาว และวัตถุสีดำ" />
+          <figcaption class="figure-caption">ภาพที่ 1: รูป 6.1 การกระจายแสงของแสงขาวผ่านปริซึมสามเหลี่ยม และ รูป 6.2
+            กลไกการดูดกลืน-สะท้อนแสงสีของดอกกุหลาบสีแดง</figcaption>
+        </figure>
+
+        <div class="two-col">
+          <div class="info-tile">
+            <h4>🔴 วัตถุทึบแสงที่มีสี (เช่น ดอกกุหลาบสีแดง)</h4>
+            <p style="margin-bottom: 0;">
+              เมื่อแสงขาวตกกระทบวัตถุทึบแสง <strong>สารสี (Pigment)</strong> ในวัตถุจะดูดกลืนแสงสีอื่น ๆ เอาไว้ได้มากกว่า
+              แสงสีที่เป็นสีเดียวกับวัตถุ ทำให้แสงสีเดียวกับวัตถุสะท้อนออกมาเข้าตาเรามากกว่าแสงสีอื่น ๆ เช่น ในดอกกุหลาบ
+              มีสารสีแดงที่ทำหน้าที่ดูดกลืนแสงสีอื่นไว้ จึงสะท้อน <strong>แสงสีแดง</strong> ออกมาได้ดีกว่าแสงสีอื่น
+              ทำให้มองเห็นดอกกุหลาบมีสีแดง
+            </p>
+          </div>
+          <div class="info-tile">
+            <h4>⚪ วัตถุสีขาว, ⚫ วัตถุสีดำ และ 🪟 วัตถุโปร่งใส</h4>
+            <ul style="margin-bottom: 0; font-size: 0.94rem;">
+              <li><strong>วัตถุสีขาว:</strong> สารสีของวัตถุสามารถสะท้อนแสงสีทุกสีออกมาได้หมด โดยไม่ดูดกลืนแสงสีใดเลย</li>
+              <li><strong>วัตถุสีดำ:</strong> สารสีของวัตถุดูดกลืนแสงสีทุกสีเอาไว้ ทำให้ไม่มีแสงสีใดสะท้อนออกมาเข้าตา</li>
+              <li><strong>วัตถุโปร่งใสที่มีสี:</strong> ยอมให้แสงสีที่เป็นสีเดียวกับวัตถุทะลุผ่านออกไปได้
+                และดูดกลืนแสงสีอื่นเอาไว้ (หลักการเดียวกับแผ่นกรองแสงสีในหัวข้อ 6.4)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 6.1 (หนังสือเรียน สสวท. หน้า 185)</div>
+
+          <details class="answer-box">
+            <summary>1. การที่เรามองเห็นดอกดาวเรืองมีสีเหลืองและใบไม้มีสีเขียวเกี่ยวข้องกับสิ่งใดบ้าง</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> เกี่ยวข้องกับ 3 องค์ประกอบสำคัญ ได้แก่
+              <ol style="margin: 0.4rem 0 0;">
+                <li><strong>แสงที่ตกกระทบวัตถุ:</strong> แสงขาวจากดวงอาทิตย์ซึ่งประกอบด้วยแสงสีต่าง ๆ ตกกระทบดอกและใบ</li>
+                <li><strong>สารสี (Pigment) บนผิววัตถุ:</strong> สารสีเหลืองในดอกดาวเรืองดูดกลืนแสงสีอื่นไว้และสะท้อนแสงสีเหลือง
+                  (หรือแสงสีแดงและสีเขียว) ออกมา ส่วนสารสีเขียว (คลอโรฟิลล์) ในใบไม้ดูดกลืนแสงสีอื่นไว้และสะท้อนแสงสีเขียวออกมา</li>
+                <li><strong>นัยน์ตาและระบบประสาทของผู้สังเกต:</strong> แสงสะท้อนเข้าตาไปกระตุ้นเซลล์รับแสงบนจอตาและส่งสัญญาณไปแปลผลที่สมอง</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>2. ในแสงขาวเมื่อเห็นวัตถุเป็นสีดำ แสดงว่ามีแสงสีใดสะท้อนออกมาและวัตถุดูดกลืนแสงสีใดไว้ อธิบาย</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> <strong>ไม่มีแสงสีใดสะท้อนออกมา</strong> (หรือสะท้อนออกมาน้อยมากจนไม่กระตุ้นการรับรู้สี)
+              เนื่องจากสารสีของวัตถุสีดำ <strong>ดูดกลืนแสงสีทุกสีของแสงขาวเอาไว้หมด</strong>
+              จึงไม่มีแสงสีใดเดินทางเข้าสู่ตาเรา เราจึงมองเห็นวัตถุนั้นเป็นสีดำ
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 2: 6.2 ตากับการเห็นสี
+           =============================================================== -->
+      <article id="module-2" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 6.2</span>
+            <h2 style="margin: 0.35rem 0 0;">6.2 ตากับการเห็นสี (The Human Eye and Color Vision)</h2>
+          </div>
+        </div>
+
+        <p>
+          การที่ตาของมนุษย์มองเห็นสีต่าง ๆ ได้นั้น เกิดจากแสงจากวัตถุเดินทางมาเข้าตา ผ่าน <strong>เลนส์ตา</strong>
+          และถูกทำให้เกิดภาพไปตกที่ <strong>จอตา (Retina)</strong> ซึ่งประกอบด้วยเซลล์รับแสง 2 ชนิด ดังรูป 6.3 ได้แก่
+          <strong>เซลล์รูปแท่ง (Rod cells)</strong> และ <strong>เซลล์รูปกรวย (Cone cells)</strong>
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/eye-retina-cones-rods.svg"
+            alt="รูป 6.3 ส่วนประกอบของนัยน์ตามนุษย์ จอตา เซลล์รูปแท่ง และเซลล์รูปกรวย 3 ชนิด" />
+          <figcaption class="figure-caption">ภาพที่ 2: รูป 6.3 ส่วนประกอบของนัยน์ตามนุษย์ บริเวณจอตา เซลล์รูปแท่ง
+            และเซลล์รูปกรวยทั้ง 3 ชนิด</figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>หัวข้อเปรียบเทียบ</th>
+                <th>เซลล์รูปแท่ง (Rod Cells)</th>
+                <th>เซลล์รูปกรวย (Cone Cells)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>หน้าที่หลัก</strong></td>
+                <td>รับรู้ความมืดและความสว่าง (ความเข้มแสง)</td>
+                <td>รับรู้เกี่ยวกับการเห็นสีสันและความละเอียดของภาพ</td>
+              </tr>
+              <tr>
+                <td><strong>สภาพแสงที่ทำงานได้ดี</strong></td>
+                <td>ทำงานได้ดีใน <strong>ที่มีแสงน้อย</strong> (เช่น เวลากลางคืน/สลัว)</td>
+                <td>ทำงานได้ดีใน <strong>ที่มีแสงสว่างเพียงพอ</strong> (ลดลงในที่มืด)</td>
+              </tr>
+              <tr>
+                <td><strong>การเกี่ยวข้องกับการเห็นสี</strong></td>
+                <td><strong>ไม่เกี่ยวข้องกับการเห็นสี</strong> (แยกได้เพียงขาว-ดำ เข้ม-จาง)</td>
+                <td><strong>เกี่ยวข้องโดยตรงกับการเห็นสี</strong> มี 3 ชนิด ได้แก่ ชนิดไวสูงสุดต่อแสงสีน้ำเงิน สีเขียว และสีแดง</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-knowledge">
+          <div class="callout-title">🧠 การแปลผลสัญญาณประสาทของเซลล์รูปกรวย 3 ชนิด</div>
+          <ul style="margin-bottom: 0;">
+            <li>เมื่อแสงสีใดสีหนึ่งใน 3 สีหลัก (น้ำเงิน เขียว แดง) มาเข้าตา เซลล์รูปกรวยชนิดที่ไวต่อแสงสีนั้นจะถูกกระตุ้น
+              แล้วส่งสัญญาณผ่าน <strong>เส้นประสาทตา</strong> ไปสู่สมองให้แปลผลเป็นสีนั้น (เช่น แสงสีน้ำเงินกระตุ้นเฉพาะเซลล์รูปกรวยสีน้ำเงิน)</li>
+            <li>เมื่อมีแสงสีอื่น ๆ นอกเหนือจาก 3 สีนี้มาเข้าตา (เช่น แสงสีเหลือง แสงสีแดงม่วง หรือแสงขาว)
+              <strong>เซลล์รูปกรวยมากกว่าหนึ่งชนิดจะถูกกระตุ้นให้ทำงานร่วมกัน</strong>
+              แล้วส่งสัญญาณการกระตุ้นทั้งหมดไปยังสมอง เพื่อแปลผลออกมาเป็นการมองเห็นสีนั้น</li>
+          </ul>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 6.2 (หนังสือเรียน สสวท. หน้า 186)</div>
+
+          <details class="answer-box">
+            <summary>1. เห็นวัตถุเป็นสีขาวเพราะเหตุใด และเซลล์รูปกรวยชนิดใดทำงานบ้าง</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> เห็นวัตถุเป็นสีขาวเพราะวัตถุนั้น <strong>สะท้อนแสงสีทุกสี</strong> (ไม่ดูดกลืนแสงสีใดเลย)
+              เข้าสู่ตาเรา ส่งผลให้ <strong>เซลล์รูปกรวยทั้ง 3 ชนิด</strong> (ชนิดที่ไวต่อแสงสีแดง แสงสีเขียว และแสงสีน้ำเงิน)
+              ถูกกระตุ้นให้ทำงานร่วมกันทั้งหมด และส่งสัญญาณไปยังสมองเพื่อแปลผลเป็นการเห็นสีขาว
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>2. เห็นวัตถุเป็นสีดำเพราะเหตุใด และเซลล์รูปกรวยชนิดใดทำงานบ้าง</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> เห็นวัตถุเป็นสีดำเพราะวัตถุ <strong>ดูดกลืนแสงสีทุกสีเอาไว้</strong>
+              ทำให้ไม่มีแสงสีใดสะท้อนจากวัตถุเข้าสู่ตาเรา จึง <strong>ไม่มีเซลล์รูปกรวยชนิดใดถูกกระตุ้นให้ทำงาน</strong>
+              (ส่งสัญญาณศูนย์) สมองจึงแปลผลเป็นการเห็นสีดำ
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>3. เมื่อเราอยู่ในที่มืดหรือมีแสงสว่างน้อย เพราะเหตุใดจึงแยกแยะสีของวัตถุได้ไม่ชัดเจน</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> เพราะ <strong>เซลล์รูปกรวย</strong> ที่ทำหน้าที่รับรู้สีสันจะทำงานได้ดีเฉพาะในที่มีแสงสว่างเพียงพอ
+              เมื่ออยู่ในที่มืดหรือแสงน้อย ความสามารถในการรับรู้สีของเซลล์รูปกรวยจะลดลงจนไม่ถูกกระตุ้น
+              ตาจึงอาศัย <strong>เซลล์รูปแท่ง</strong> ซึ่งรับรู้ได้เฉพาะความมืดและความสว่าง ทำให้แยกสีไม่ชัดเจน
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>4. ในคืนเดือนเพ็ญขึ้น 15 ค่ำ แสงสว่างจากดวงจันทร์ทำให้เราเห็นวัตถุเป็นสีดำ เข้ม-จาง หรือมืด-สว่าง
+              โดยไม่สามารถแยกแยะสีได้ เพราะเหตุใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> เนื่องจากแสงจันทร์ในเวลากลางคืนมีปริมาณแสงสว่างน้อย ไม่เพียงพอที่จะกระตุ้นการทำงานของ
+              <strong>เซลล์รูปกรวย</strong> ตาจึงรับภาพผ่าน <strong>เซลล์รูปแท่ง</strong> เป็นหลัก
+              ซึ่งทำหน้าที่รับรู้ความมืด-สว่าง (เข้ม-จาง) และไม่เกี่ยวข้องกับการเห็นสี
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>5. เมื่อขับรถตอนกลางวันบนถนนปกติ แล้วต้องเปลี่ยนเส้นทางไปเข้าอุโมงค์ เหตุใดจึงต้องเปิดไฟหน้ารถตลอดเวลา</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> ภายในอุโมงค์มีแสงสว่างน้อยกว่าถนนกลางแจ้งมาก หากไม่เปิดไฟหน้ารถจะทำให้เซลล์รูปกรวย
+              ทำงานลดลงและเซลล์รูปแท่งต้องใช้เวลาปรับตัว (มองเห็นทางและสีป้ายสัญญาณได้ไม่ชัดเจน)
+              การเปิดไฟหน้ารถช่วยให้มีแสงสว่างเพียงพอกระตุ้นเซลล์รับแสงให้เห็นเส้นทางและสิ่งกีดขวางชัดเจน
+              รวมถึงช่วยให้ผู้ขับขี่คันอื่นสังเกตเห็นรถของเราเพื่อความปลอดภัย
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 3: 6.3 การบอดสี
+           =============================================================== -->
+      <article id="module-3" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 6.3</span>
+            <h2 style="margin: 0.35rem 0 0;">6.3 การบอดสี (Color Blindness)</h2>
+          </div>
+        </div>
+
+        <section id="sec-colorblind-types">
+          <p>
+            ในการสอบใบขับขี่รถจักรยานยนต์และรถยนต์ ต้องผ่านการทดสอบการมองเห็นสีของวัตถุเพื่อความปลอดภัยในการขับขี่
+            นอกจากนี้อาชีพบางประเภท เช่น <strong>แพทย์ พยาบาล ทหาร ตำรวจ นักบิน และช่างศิลป์</strong>
+            จำเป็นต้องแยกสีต่าง ๆ ได้อย่างถูกต้องทั้งเพื่อความปลอดภัยและเพื่อการใช้สีให้ตรงตามความต้องการ
+          </p>
+
+          <p>
+            ตาที่มองเห็นสีได้ไม่ตรงตามความเป็นจริง เนื่องจาก <strong>เกิดความบกพร่องของเซลล์รับแสงรูปกรวยที่ไวต่อแสงสีใดสีหนึ่ง</strong>
+            เรียกว่า <strong>การบอดสี (Color Blindness)</strong> ตัวอย่างเช่น หากเซลล์รับแสงรูปกรวยที่ไวต่อแสงสีเขียวบกพร่อง
+            แต่เซลล์รูปกรวยที่ไวต่อแสงสีแดงและสีน้ำเงินทำงานได้ปกติ บุคคลนั้นจะไม่สามารถมองเห็นแสงสีเขียวตามความเป็นจริง
+            แต่มองเห็นได้เฉพาะแสงสีแดง แสงสีน้ำเงิน และสีที่ผสมกันระหว่างแดงกับน้ำเงิน เรียกว่า <strong>คนตาบอดสีเขียว</strong>
+          </p>
+
+          <div class="three-col">
+            <div class="info-tile">
+              <h4>🔴🟢 1. บอดสีแดง-เขียว</h4>
+              <p style="margin-bottom: 0; font-size: 0.92rem;">
+                พบบ่อยที่สุด เกิดจากความบกพร่องของเซลล์รูปกรวยที่ไวต่อแสงสีแดง (Protanopia) หรือแสงสีเขียว (Deuteranopia)
+                หรือบกพร่องทั้งสองชนิด ทำให้แยกสีแดง สีเขียว สีส้ม และสีน้ำตาลออกจากกันได้ยาก
+              </p>
+            </div>
+            <div class="info-tile">
+              <h4>🔵🟡 2. บอดสีน้ำเงิน-เหลือง</h4>
+              <p style="margin-bottom: 0; font-size: 0.92rem;">
+                พบได้น้อย (Tritanopia) เกิดจากความบกพร่องของเซลล์รูปกรวยที่ไวต่อแสงสีน้ำเงิน
+                ทำให้สับสนระหว่างสีน้ำเงินกับสีเขียว และสีเหลืองกับสีม่วงหรือชมพู
+              </p>
+            </div>
+            <div class="info-tile">
+              <h4>⚫⚪ 3. บอดทุกสี</h4>
+              <p style="margin-bottom: 0; font-size: 0.92rem;">
+                พบได้น้อยมาก (Achromatopsia) เกิดจากเซลล์รูปกรวยทั้ง 3 ชนิดทำงานไม่ได้หรือไม่มีเลย
+                มองเห็นภาพเป็นโทนสีขาว เทา ดำ เท่านั้น (รับภาพผ่านเซลล์รูปแท่งเป็นหลัก)
+              </p>
+            </div>
+          </div>
+
+          <div class="callout callout-warning">
+            <div class="callout-title">💡 รู้หรือไม่: พันธุกรรมกับการบอดสี (หน้า 189)</div>
+            <p style="margin-bottom: 0;">
+              ผู้มีอาการตาบอดสีส่วนมากมักมีอาการบอดสีแดงหรือสีเขียว หรือทั้งสองสี มีคนจำนวนน้อยที่มีอาการตาบอดสีน้ำเงิน
+              <strong>คนที่ตาบอดสีมาแต่กำเนิด</strong> เนื่องจากได้รับพันธุกรรมที่ถ่ายทอดมาจากพ่อแม่ <strong>ไม่สามารถรักษาให้หายเป็นปกติได้</strong>
+              พบว่าใน <strong>เพศชายมีโอกาสแสดงลักษณะตาบอดสีมากกว่าเพศหญิง</strong> เนื่องจากเป็นโรคที่ถูกควบคุมโดยยีนด้อยที่อยู่บนโครโมโซมเพศ
+              (โครโมโซม X)
+            </p>
+          </div>
+        </section>
+
+        <div class="callout callout-activity">
+          <div class="callout-title">🧪 กิจกรรม 6.1 การทดสอบการบอดสี (หน้า 188–189)</div>
+          <p style="margin-bottom: 0.45rem;">
+            <strong>ตอนที่ 1 (ตาบอดสีชั่วคราว):</strong> จ้องมองวัตถุสีแดงในที่แสงสว่างจ้า (หรือหน้าจอสีแดง) ประมาณ 1 นาที
+            แล้วหันไปมองกระดาษขาวหรือผนังสีขาวทันที สังเกตสีภาพที่ปรากฏ จากนั้นพักสายตาแล้วมองกระดาษขาวอีกครั้ง<br />
+            <strong>ตอนที่ 2 (แผ่นตรวจตาบอดสี):</strong> อ่านตัวเลขในแต่ละวงกลมจากแผ่นตรวจตาบอดสี (29, 74, 97)
+            หากอ่านผิดพลาดอาจมีความบกพร่องการมองเห็นสีซึ่งต้องได้รับการวินิจฉัยจากจักษุแพทย์
+          </p>
+
+          <figure class="figure-box" style="margin: 0.9rem 0;">
+            <img src="./assets/images/ishihara-afterimage.svg"
+              alt="แผนภาพกิจกรรม 6.1 กลไกตาบอดสีชั่วคราวและตัวอย่างแผ่นตรวจตาบอดสี 29, 74, 97" />
+            <figcaption class="figure-caption">ภาพที่ 3: กิจกรรม 6.1 ตอนที่ 1 กลไกตาบอดสีชั่วคราว และตอนที่ 2
+              ตัวอย่างแผ่นตรวจตาบอดสี (หน้า 188)</figcaption>
+          </figure>
+
+          <details class="answer-box">
+            <summary>คำถามท้ายกิจกรรม 6.1 (ครบ 3 ข้อ): ตาบอดสีชั่วคราว vs ตาบอดสี</summary>
+            <div class="answer-content">
+              <ol style="margin-bottom: 0;">
+                <li><strong>การจ้องสีแดงเป็นเวลานานเทียบเคียงกับอาการตาบอดแสงสีใด:</strong>
+                  เทียบเคียงได้กับ <strong>อาการตาบอดแสงสีแดง</strong> (ชั่วคราว) เนื่องจากเซลล์รูปกรวยที่ไวต่อแสงสีแดงเกิดการอ่อนล้าลง</li>
+                <li><strong>เมื่อจ้องสีแดงนานพอสมควรแล้วเปลี่ยนไปมองบนฉากขาวทันที จะเห็นเป็นสีใด:</strong>
+                  จะมองเห็นภาพวัตถุเป็น <strong>สีน้ำเงินเขียว (Cyan)</strong> เพราะฉากขาวสะท้อนแสงทุกสีออกมา
+                  แต่เซลล์รูปกรวยสีแดงอ่อนล้า จึงกระตุ้นเซลล์รูปกรวยสีน้ำเงินและสีเขียวได้ดีกว่า</li>
+                <li><strong>ความผิดปกติการมองเห็นสีในกิจกรรมตอนที่ 1 แตกต่างจากตาบอดสีอย่างไร:</strong>
+                  ตอนที่ 1 เป็น <strong>ตาบอดสีชั่วคราว</strong> จากการอ่อนล้าของเซลล์รูปกรวย เมื่อพักสายตาสักครู่ก็จะกลับมามองเห็นเป็นปกติ
+                  ส่วนโรคตาบอดสีแต่กำเนิดเกิดจากความบกพร่องทางพันธุกรรมของเซลล์รูปกรวยอย่างถาวร</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+
+        <!-- SIMULATOR 1: Color Blindness & Afterimage Lab -->
+        <section id="sim-colorblind" class="sim-card" aria-label="แบบจำลองกิจกรรม 6.1 การทดสอบการบอดสีและตาบอดสีชั่วคราว">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">Interactive Lab 1 • กิจกรรม 6.1</span>
+              <h3 style="margin: 0.35rem 0 0;">ห้องทดลองตาบอดสีชั่วคราว (Afterimage) &amp; แผ่นตรวจตาบอดสี</h3>
+            </div>
+          </div>
+
+          <div class="sim-mode-tabs" role="tablist">
+            <button type="button" class="sim-mode-btn active" id="cb-tab-afterimage">ตอนที่ 1: ทดลองตาบอดสีชั่วคราว</button>
+            <button type="button" class="sim-mode-btn" id="cb-tab-ishihara">ตอนที่ 2: แผ่นตรวจตาบอดสี &amp; จำลองมุมมอง</button>
+          </div>
+
+          <!-- Panel 1: Afterimage -->
+          <div id="cb-panel-afterimage">
+            <div class="canvas-frame">
+              <canvas id="cb-after-canvas" class="sim-canvas" width="820" height="320"></canvas>
+            </div>
+
+            <div class="controls-grid">
+              <div class="control-group">
+                <label class="control-label" for="cb-stim-color">เลือกสีวัตถุที่จ้องมอง</label>
+                <select id="cb-stim-color">
+                  <option value="red" selected>สีแดง (ตามกิจกรรม 6.1)</option>
+                  <option value="green">สีเขียว</option>
+                  <option value="blue">สีน้ำเงิน</option>
+                  <option value="yellow">สีเหลือง</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="cb-duration">ระยะเวลาจ้องมอง</label>
+                <select id="cb-duration">
+                  <option value="15" selected>15 วินาที (โหมดทดลองเร็ว)</option>
+                  <option value="60">60 วินาที (1 นาทีตามหนังสือเรียน)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="sim-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="cb-start-btn">▶ เริ่มจับเวลาจ้องสี</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="cb-switch-white-btn">👁️ สลับมองฉากขาวทันที</button>
+              <button type="button" class="btn btn-outline btn-sm" id="cb-reset-btn">↺ รีเซ็ต</button>
+            </div>
+
+            <div class="sim-readout">
+              <div class="readout-pill"><span>เวลาจับจ้อง / สถานะ</span><strong id="cb-timer-out">0 / 15 วินาที</strong></div>
+              <div class="readout-pill"><span>สภาพเซลล์รูปกรวย</span><strong id="cb-cone-fatigue-out">ปกติ 100%</strong></div>
+              <div class="readout-pill"><span>สีภาพที่มองเห็นบนฉาก</span><strong id="cb-perceived-out">วัตถุสีแดง</strong></div>
+              <div class="readout-pill"><span>คำอธิบายผล</span><strong id="cb-status-out">พร้อมเริ่มกิจกรรม</strong></div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Ishihara Plates -->
+          <div id="cb-panel-ishihara" class="is-hidden">
+            <div class="canvas-frame">
+              <canvas id="cb-plate-canvas" class="sim-canvas" width="820" height="340"></canvas>
+            </div>
+
+            <div class="controls-grid">
+              <div class="control-group">
+                <label class="control-label" for="cb-plate-select">เลือกแผ่นตรวจตาบอดสี</label>
+                <select id="cb-plate-select">
+                  <option value="29" selected>แผ่นที่ 1: เลข 29 (หน้า 188)</option>
+                  <option value="74">แผ่นที่ 2: เลข 74 (หน้า 188)</option>
+                  <option value="97">แผ่นที่ 3: เลข 97 (หน้า 188)</option>
+                  <option value="12">แผ่นควบคุม: เลข 12</option>
+                  <option value="45">แผ่นคัดกรองน้ำเงิน-เหลือง: เลข 45</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="cb-vision-mode">จำลองมุมมองของสายตา</label>
+                <select id="cb-vision-mode">
+                  <option value="normal" selected>สายตาปกติ (กรวย 3 ชนิดครบ)</option>
+                  <option value="protanopia">ตาบอดสีแดง (กรวยแดงบกพร่อง)</option>
+                  <option value="deuteranopia">ตาบอดสีเขียว (กรวยเขียวบกพร่อง)</option>
+                  <option value="tritanopia">ตาบอดสีน้ำเงิน-เหลือง (กรวยน้ำเงินบกพร่อง)</option>
+                  <option value="achromatopsia">ตาบอดทุกสี (เห็นเฉพาะขาว-เทา-ดำ)</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="cb-guess-input">ทดสอบอ่านตัวเลขที่เห็น</label>
+                <div style="display:flex; gap:0.5rem;">
+                  <input type="text" id="cb-guess-input" placeholder="เช่น 29" maxlength="4" />
+                  <button type="button" class="btn btn-primary btn-sm" id="cb-check-btn">ตรวจ</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="sim-readout">
+              <div class="readout-pill"><span>ตัวเลขจริงบนแผ่นตรวจ</span><strong id="cb-plate-true-out">หมายเลข 29</strong></div>
+              <div class="readout-pill"><span>โหมดมุมมองปัจจุบัน</span><strong id="cb-vision-desc-out">สายตาปกติ</strong></div>
+              <div class="readout-pill"><span>ผลการทดสอบอ่าน</span><strong id="cb-guess-result-out">พิมพ์ตัวเลขที่เห็นแล้วกดตรวจคำตอบ</strong></div>
+              <div class="readout-pill"><span>การทำงานของเซลล์รูปกรวย</span><strong id="cb-cone-status-out">กรวย R, G, B ทำงานปกติ</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 6.3 (หนังสือเรียน สสวท. หน้า 190)</div>
+
+          <details class="answer-box">
+            <summary>1. คนตาบอดสีแดง จะมองเห็นสีแดงเป็นสีอะไร</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> จะมองเห็นสีแดง <strong>ไม่เป็นสีแดงตามความเป็นจริง</strong>
+              เนื่องจากเซลล์รับแสงรูปกรวยที่ไวต่อแสงสีแดงบกพร่องหรือไม่ตอบสนอง จึงอาจเห็นวัตถุสีแดงเป็นสีมืดคล้ำ
+              สีเทา สีน้ำตาล หรือสีเขียวหม่น (ใกล้เคียงกับโทนสีเหลือง/เขียวคล้ำจนแยกออกจากสีเขียวหรือสีดำได้ยาก)
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>2. คนที่เซลล์รับแสงรูปกรวยสีเขียวทำงานผิดปกติ จะมีอาการตาบอดสีใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> จะมีอาการ <strong>ตาบอดสีเขียว</strong>
+              (ซึ่งจัดอยู่ในกลุ่มอาการตาบอดสีแดง-เขียว) ไม่สามารถมองเห็นแสงสีเขียวตามความเป็นจริง
+              แต่มองเห็นแสงสีแดง แสงสีน้ำเงิน และสีที่ผสมระหว่างแดงกับน้ำเงินได้
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 4: 6.4 แผ่นกรองแสงสี
+           =============================================================== -->
+      <article id="module-4" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 6.4</span>
+            <h2 style="margin: 0.35rem 0 0;">6.4 แผ่นกรองแสงสี (Color Filters)</h2>
+          </div>
+        </div>
+
+        <section id="sec-filter-theory">
+          <p>
+            <strong>แผ่นกรองแสงสี (Color Filter)</strong> เป็นวัสดุโปร่งใสที่มีสีต่าง ๆ (ดังรูป 6.4 ก.)
+            เมื่อแสงขาวตกกระทบแผ่นกรองแสงสี แผ่นกรองแสงสีจะ <strong>ยอมให้แสงสีเดียวกับสีของแผ่นกรองแสงสีทะลุผ่านออกมาได้</strong>
+            และ <strong>กั้น (ดูดกลืน) แสงสีอื่น ๆ เอาไว้</strong> เราจึงมองเห็นแสงสีที่ผ่านแผ่นกรองออกมาเป็นสีตามแผ่นกรองแสงสีนั้น
+          </p>
+
+          <div class="two-col">
+            <div class="info-tile">
+              <h4>🔬 แผ่นกรองแสงสีมาตรฐาน (Standard Filter)</h4>
+              <p style="margin-bottom: 0;">
+                ใช้ในงานที่ต้องการความแม่นยำสูง เช่น <strong>งานวิจัยทางวิทยาศาสตร์ และงานถ่ายรูป</strong>
+                มีสมบัติกั้นแสงสีอื่นไว้ได้ทั้งหมด ยอมให้เฉพาะแสงสีเดียวกับสีของแผ่นกรองทะลุผ่านออกมาเท่านั้น
+              </p>
+            </div>
+            <div class="info-tile">
+              <h4>📄 วัสดุใสที่มีสีทั่วไป (General Colored Material)</h4>
+              <p style="margin-bottom: 0;">
+                เช่น แผ่นพลาสติกใสหรือกระจกสีทั่วไป อาจไม่สามารถกั้นแสงสีอื่นไว้ได้ทั้งหมด ดังรูป 6.4 ข.
+                แผ่นกรองแสงสีแดงกั้นแสงสีม่วง น้ำเงิน เขียวไว้ ยอมให้แสงสีแดงผ่านได้ดี และอาจมี
+                <strong>แสงสีแสดและแสงสีเหลืองผ่านออกมาบางส่วน</strong> แต่มีปริมาณน้อย
+              </p>
+            </div>
+          </div>
+
+          <figure class="figure-box">
+            <img src="./assets/images/color-filter-mechanism.svg"
+              alt="รูป 6.4 การทำงานของแผ่นกรองแสงสีแดงและการซ้อนทับแผ่นกรองแสงสีแดงกับสีน้ำเงิน" />
+            <figcaption class="figure-caption">ภาพที่ 4: รูป 6.4 ข การทำงานของแผ่นกรองแสงสีแดง
+              และผลจากการซ้อนทับแผ่นกรองแสงสีแดงกับแผ่นกรองแสงสีน้ำเงิน</figcaption>
+          </figure>
+
+          <div class="callout callout-activity">
+            <div class="callout-title">🧪 กิจกรรม 6.2 แผ่นกรองแสงสี (หน้า 190–191)</div>
+            <p style="margin-bottom: 0.5rem;">
+              นำแผ่นกรองแสงสี สีแดง สีน้ำเงิน และสีเขียว ทีละแผ่นมารับแสงอาทิตย์หรือแสงขาวแล้วสังเกตสีบนฉากขาวด้านหลัง
+            </p>
+            <details class="answer-box" style="margin-bottom: 0;">
+              <summary>คำถามท้ายกิจกรรม 6.2 (2 ข้อ): ความสัมพันธ์และการทำงานของแผ่นกรองแสงสี</summary>
+              <div class="answer-content">
+                <ol style="margin-bottom: 0;">
+                  <li><strong>แสงสีที่ผ่านออกมามีความเกี่ยวข้องกับสีของแผ่นกรองแสงสีอย่างไร:</strong>
+                    แสงสีที่ผ่านออกมาบนฉากขาวจะมี <strong>สีเดียวกับสีของแผ่นกรองแสงสีนั้น</strong>
+                    (แผ่นแดงให้แสงสีแดง, แผ่นน้ำเงินให้แสงสีน้ำเงิน, แผ่นเขียวให้แสงสีเขียว)</li>
+                  <li><strong>จากกิจกรรมแผ่นกรองแสงสีมีการทำงานอย่างไร:</strong>
+                    แผ่นกรองแสงสีทำหน้าที่ <strong>ยอมให้แสงสีเดียวกับสีของแผ่นกรองผ่านไปได้</strong>
+                    และ <strong>กั้นหรือดูดกลืนแสงสีอื่น ๆ ไว้</strong></li>
+                </ol>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- SIMULATOR 2: Color Filter Laboratory -->
+        <section id="sim-filter" class="sim-card" aria-label="แบบจำลองการทำงานของแผ่นกรองแสงสี">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">Interactive Lab 2 • หัวข้อ 6.4</span>
+              <h3 style="margin: 0.35rem 0 0;">ห้องทดลองแผ่นกรองแสงสี (เดี่ยว &amp; ซ้อนทับ)</h3>
+            </div>
+          </div>
+
+          <div class="canvas-frame">
+            <canvas id="filter-canvas" class="sim-canvas" width="860" height="340"></canvas>
+          </div>
+
+          <div class="controls-grid">
+            <div class="control-group">
+              <label class="control-label" for="flt-1">แผ่นกรองแสงสีที่ 1</label>
+              <select id="flt-1">
+                <option value="red" selected>แผ่นกรองแสงสีแดง</option>
+                <option value="green">แผ่นกรองแสงสีเขียว</option>
+                <option value="blue">แผ่นกรองแสงสีน้ำเงิน</option>
+                <option value="yellow">แผ่นกรองแสงสีเหลือง</option>
+                <option value="magenta">แผ่นกรองแสงสีแดงม่วง</option>
+                <option value="cyan">แผ่นกรองแสงสีน้ำเงินเขียว</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label class="control-label" for="flt-2">แผ่นกรองแสงสีที่ 2 (ซ้อนทับ)</label>
+              <select id="flt-2">
+                <option value="none" selected>ไม่ใช้แผ่นที่ 2 (กรองแผ่นเดียว)</option>
+                <option value="red">แผ่นกรองแสงสีแดง</option>
+                <option value="green">แผ่นกรองแสงสีเขียว</option>
+                <option value="blue">แผ่นกรองแสงสีน้ำเงิน</option>
+                <option value="yellow">แผ่นกรองแสงสีเหลือง</option>
+                <option value="magenta">แผ่นกรองแสงสีแดงม่วง</option>
+                <option value="cyan">แผ่นกรองแสงสีน้ำเงินเขียว</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label class="control-label" for="flt-quality">ชนิดของวัสดุแผ่นกรอง</label>
+              <select id="flt-quality">
+                <option value="ideal" selected>แผ่นกรองแสงสีมาตรฐาน (งานวิจัย/ถ่ายรูป)</option>
+                <option value="general">วัสดุใสที่มีสีทั่วไป (เช่น รูป 6.4 ข.)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="sim-readout">
+            <div class="readout-pill"><span>แสงสีที่ทะลุผ่านออกมา</span><strong id="flt-pass-out">สีแดง</strong></div>
+            <div class="readout-pill"><span>แสงสีที่ถูกกั้น/ดูดกลืน</span><strong id="flt-block-out">แสด, เหลือง, เขียว, น้ำเงิน, ม่วง</strong></div>
+            <div class="readout-pill"><span>เซลล์รูปกรวยที่ถูกกระตุ้น</span><strong id="flt-cone-out">กระตุ้นกรวย: แดง</strong></div>
+            <div class="readout-pill"><span>สีที่ปรากฏบนฉากขาว</span><strong id="flt-screen-out">แสงสีแดง</strong></div>
+          </div>
+        </section>
+
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 6.4 (หนังสือเรียน สสวท. หน้า 192)</div>
+
+          <details class="answer-box">
+            <summary>1. ถ้านำแผ่นกรองแสงสีเหลือง และสีม่วงไปรับแสงขาว ครั้งละแผ่น แสงที่ผ่านออกมาจะมีสีใดตามลำดับ เพราะเหตุใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> จะมีสี <strong>เหลือง</strong> และสี <strong>ม่วง</strong> ตามลำดับ
+              เนื่องจากแผ่นกรองแสงสีจะยอมให้แสงสีเดียวกับสีของแผ่นกรองแสงสีทะลุผ่านออกมาได้ และกั้นแสงสีอื่น ๆ ไว้
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>2. ถ้านำแผ่นกรองแสงสีแดงกับแผ่นกรองแสงสีน้ำเงินมาซ้อนทับกันสนิทและนำไปรับแสงขาว
+              แสงสีใดจะผ่านแผ่นกรองแสงสีทั้งสองมาตกบนฉากขาว เพราะเหตุใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> <strong>ไม่มีแสงสีใดผ่านแผ่นกรองแสงสีทั้งสองมาตกบนฉากขาวได้</strong>
+              (ฉากขาวจึงมืดเป็นสีดำ) เพราะแผ่นกรองแสงสีแดงกั้นแสงสีอื่นทั้งหมดไว้ เหลือเพียงแสงสีแดงที่ผ่านไปกระทบแผ่นกรองแสงสีน้ำเงิน
+              ซึ่งแผ่นกรองแสงสีน้ำเงินจะกั้นแสงสีแดงไว้เช่นกัน จึงไม่มีแสงสีใดทะลุผ่านออกมาได้
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>3. จากความรู้เรื่องแผ่นกรองแสงสี สามารถนำไปประยุกต์ใช้ในด้านใดได้บ้าง</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> ใช้เป็น <strong>แผ่นกรองแสงกล้องถ่ายรูป (Camera Filters)</strong> เพื่อปรับแต่งโทนสีและลดแสงสะท้อน,
+              ใช้เป็น <strong>แผ่นกรองแสงสีไฟบนเวทีการแสดง</strong> เพื่อเปลี่ยนสีไฟสร้างบรรยากาศ,
+              ใช้ในงานวิจัยทางวิทยาศาสตร์และการวิเคราะห์สเปกตรัมแสง รวมถึงแว่นตาป้องกันแสงเฉพาะช่วงคลื่น
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 5: 6.5 การผสมแสงสี (Additive Color Mixing)
+           =============================================================== -->
+      <article id="module-5" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 6.5</span>
+            <h2 style="margin: 0.35rem 0 0;">6.5 การผสมแสงสี (Additive Color Mixing)</h2>
+          </div>
+        </div>
+
+        <p>
+          การใช้แสงไฟประกอบการแสดงบนเวทีเป็นสิ่งจำเป็นในการสร้างบรรยากาศเพื่อให้ผู้ชมสัมผัสถึงอารมณ์ความรู้สึกต่าง ๆ
+          แสงไฟสีต่าง ๆ สามารถนำมาฉายซ้อนทับกันเพื่อผสมให้เกิดเป็นแสงสีอื่น ๆ ได้ตามต้องการ โดยอาศัยหลักการ
+          <strong>การผสมแสงสีแบบบวก (Additive Color Mixing)</strong>
+        </p>
+
+        <div class="formula-block">
+          <div class="formula-box">
+            <span class="formula-label">กฎการผสมแสงสีปฐมภูมิ (RGB → YMC &amp; White)</span>
+            $$\text{แดง (R)} + \text{เขียว (G)} = \text{เหลือง (Y)} \qquad \text{แดง (R)} + \text{น้ำเงิน (B)} = \text{แดงม่วง (M)}$$
+            $$\text{น้ำเงิน (B)} + \text{เขียว (G)} = \text{น้ำเงินเขียว (C)} \qquad \text{แดง (R)} + \text{เขียว (G)} + \text{น้ำเงิน (B)} = \text{แสงขาว (White)}$$
+          </div>
+          <div class="formula-breakdown">
+            <div class="formula-breakdown-title">นิยามสำคัญของการผสมแสงสี (หน้า 194)</div>
+            <table class="var-table">
+              <tbody>
+                <tr>
+                  <td><strong>แสงสีปฐมภูมิ (Primary Colors of Light)</strong></td>
+                  <td>ได้แก่ <strong>แสงสีแดง (Red), แสงสีเขียว (Green) และแสงสีน้ำเงิน (Blue)</strong>
+                    ซึ่งเป็นแสงสีที่ไม่สามารถแยกเป็นแสงสีอื่นได้ และแต่ละสีจะกระตุ้นเซลล์รูปกรวยที่ไวต่อแสงสีนั้นเพียงชนิดเดียวตามลำดับ</td>
+                </tr>
+                <tr>
+                  <td><strong>แสงสีทุติยภูมิ (Secondary Colors of Light)</strong></td>
+                  <td>เกิดจากการผสมแสงสีปฐมภูมิเป็นคู่ ๆ ได้แก่ <strong>แสงสีเหลือง (Yellow), แสงสีแดงม่วง (Magenta)
+                    และแสงสีน้ำเงินเขียว (Cyan)</strong> ซึ่งทำให้เซลล์รูปกรวย 2 ชนิดถูกกระตุ้นพร้อมกัน</td>
+                </tr>
+                <tr>
+                  <td><strong>แสงสีเติมเต็ม (Complementary Colors)</strong></td>
+                  <td>แสงสีคู่ใดเมื่อผสมกันในสัดส่วนที่เหมาะสมแล้วได้ <strong>แสงขาว</strong> เช่น แสงสีแดง + แสงสีน้ำเงินเขียว,
+                    แสงสีเขียว + แสงสีแดงม่วง, และแสงสีน้ำเงิน + แสงสีเหลือง</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <figure class="figure-box">
+          <img src="./assets/images/additive-light-mixing.svg"
+            alt="รูป 6.6 การผสมแสงสีปฐมภูมิ แดง เขียว น้ำเงิน และคู่แสงสีเติมเต็ม" />
+          <figcaption class="figure-caption">ภาพที่ 5: รูป 6.6 แผนภาพการผสมแสงสีปฐมภูมิ การเกิดแสงสีทุติยภูมิ
+            และคู่แสงสีเติมเต็ม</figcaption>
+        </figure>
+
+        <div class="callout callout-activity">
+          <div class="callout-title">🧪 กิจกรรม 6.3 การผสมแสงสี (รูป 6.5 หน้า 192–193)</div>
+          <p style="margin-bottom: 0.5rem;">
+            นำชุดกล่องผสมแสงสี (หรือไฟฉายผ่านแผ่นกรองสีแดง เขียว น้ำเงิน) ฉายแสงสีทีละคู่และครบทั้ง 3 สีผสมกันบนฉากสีขาว
+          </p>
+          <details class="answer-box" style="margin-bottom: 0;">
+            <summary>คำถามท้ายกิจกรรม 6.3 (2 ข้อ): ผลลัพธ์ของการผสมแสงสีเป็นคู่และครบ 3 สี</summary>
+            <div class="answer-content">
+              <ol style="margin-bottom: 0;">
+                <li>แดง + เขียว = <strong>แสงสีเหลือง</strong>, แดง + น้ำเงิน = <strong>แสงสีแดงม่วง</strong>,
+                  น้ำเงิน + เขียว = <strong>แสงสีน้ำเงินเขียว</strong></li>
+                <li>เมื่อฉายแสงสีเขียว สีแดง และสีน้ำเงิน ผสมกันบนฉากขาวในสัดส่วนเหมาะสม จะเห็นเป็น <strong>แสงขาว</strong></li>
+              </ol>
+            </div>
+          </details>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 6.5 (หนังสือเรียน สสวท. หน้า 194–195)</div>
+
+          <details class="answer-box">
+            <summary>ข้อ 1–3 และ ก–ข: การผสมแสงสีปฐมภูมิ แสงสีเติมเต็ม และการกระตุ้นเซลล์รูปกรวย</summary>
+            <div class="answer-content">
+              <ol style="margin-bottom: 0;">
+                <li><strong>ฉายแสงสีเขียว แดง และน้ำเงินผสมกันบนฉากขาว:</strong> เห็นเป็น <strong>แสงขาว</strong>
+                  (กระตุ้นเซลล์รูปกรวยทั้ง 3 ชนิดพร้อมกัน)</li>
+                <li><strong>ฉายแสงสีเป็นคู่ ๆ บนฉากขาว:</strong> แดง + เขียว → <strong>เหลือง</strong>,
+                  แดง + น้ำเงิน → <strong>แดงม่วง</strong>, น้ำเงิน + เขียว → <strong>น้ำเงินเขียว</strong></li>
+                <li><strong>แสงสีแดง + แสงสีน้ำเงินเขียว:</strong> เห็นเป็น <strong>แสงขาว</strong> เรียกแสงสีคู่นี้ว่า
+                  <strong>แสงสีเติมเต็ม</strong> และยังมีคู่แสงสีเติมเต็มอื่นอีก ได้แก่
+                  <strong>แสงสีเขียว + แสงสีแดงม่วง</strong> และ <strong>แสงสีน้ำเงิน + แสงสีเหลือง</strong></li>
+                <li><strong>ก. แสงสีแดง + แสงสีน้ำเงิน:</strong> เห็นเป็น <strong>แสงสีแดงม่วง</strong>
+                  อธิบายได้ว่าแสงสีแดงกระตุ้นเซลล์รูปกรวยสีแดง และแสงสีน้ำเงินกระตุ้นเซลล์รูปกรวยสีน้ำเงินพร้อมกัน
+                  แล้วส่งสัญญาณไปยังสมองเพื่อแปลผลเป็นสีแดงม่วง<br />
+                  <strong>ข. แสงสีน้ำเงิน + แสงสีเขียว:</strong> เห็นเป็น <strong>แสงสีน้ำเงินเขียว</strong>
+                  อธิบายได้ว่าแสงสีน้ำเงินและแสงสีเขียวกระตุ้นเซลล์รูปกรวยสีน้ำเงินและสีเขียวให้ทำงานร่วมกัน
+                  แล้วส่งสัญญาณไปยังสมองเพื่อแปลผลเป็นสีน้ำเงินเขียว</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 6: 6.6 การผสมสารสี (Subtractive Color Mixing)
+           =============================================================== -->
+      <article id="module-6" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 6.6</span>
+            <h2 style="margin: 0.35rem 0 0;">6.6 การผสมสารสี (Subtractive Color Mixing)</h2>
+          </div>
+        </div>
+
+        <p>
+          การมองเห็นสีของวัตถุนอกจากจะขึ้นกับแสงสีแล้ว ยังขึ้นกับ <strong>สารสี (Pigment)</strong> ที่อยู่บนวัตถุด้วย
+          เพราะสารสีทำหน้าที่ <strong>ดูดกลืนแสงสีบางสีไว้และสะท้อนแสงสีที่เหลือออกมา</strong>
+          สารสีพื้นฐานที่ไม่สามารถผสมจากสารสีอื่นได้ เรียกว่า <strong>สารสีปฐมภูมิ (Primary Pigments)</strong>
+          ได้แก่ <strong>สีเหลือง (Yellow), สีแดงม่วง (Magenta) และสีน้ำเงินเขียว (Cyan)</strong>
+        </p>
+
+        <div class="callout callout-activity">
+          <div class="callout-title">🧪 กิจกรรม 6.4 การผสมสารสี (รูป 6.7 หน้า 195–196)</div>
+          <p style="margin-bottom: 0.5rem;">
+            เตรียมสีโปสเตอร์หรือสีน้ำสีใกล้เคียงสีหมึกพิมพ์ 3 สี ได้แก่ 1. แดงม่วง (Magenta), 2. น้ำเงินเขียว (Cyan), 3. เหลือง (Yellow)
+            ระบายลงในวงกลมซ้อนเหลื่อมและผสมทีละคู่ในสัดส่วนเท่ากัน
+          </p>
+          <details class="answer-box" style="margin-bottom: 0;">
+            <summary>คำถามท้ายกิจกรรม 6.4 (2 ข้อ): ผลลัพธ์ของการผสมสารสีปฐมภูมิ</summary>
+            <div class="answer-content">
+              <ol style="margin-bottom: 0;">
+                <li><strong>เมื่อผสมสารสีเป็นคู่:</strong> เหลือง + น้ำเงินเขียว = <strong>สารสีเขียว</strong>,
+                  เหลือง + แดงม่วง = <strong>สารสีแดง</strong>, แดงม่วง + น้ำเงินเขียว = <strong>สารสีน้ำเงิน</strong>
+                  (ข้อสังเกต: สารสีปฐมภูมิ 2 สีผสมกันจะได้สีตรงกับแสงสีปฐมภูมิ!)</li>
+                <li><strong>เมื่อผสมสารสีปฐมภูมิทั้ง 3 สีในสัดส่วนเหมาะสม:</strong> จะได้ <strong>สารสีดำ</strong>
+                  (เพราะทุกแสงสีในแสงขาวถูกดูดกลืนจนหมด)</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+
+        <figure class="figure-box">
+          <img src="./assets/images/subtractive-pigment-mixing.svg"
+            alt="รูป 6.8 การผสมสารสีปฐมภูมิ และรูป 6.9 การสะท้อนและดูดกลืนแสงสีของสารสีเหลืองและสารสีน้ำเงินเขียว" />
+          <figcaption class="figure-caption">ภาพที่ 6: รูป 6.7–6.8 การผสมสารสีปฐมภูมิ (CMY) และ รูป 6.9
+            กลไกการดูดกลืนและสะท้อนแสงของสารสีเหลืองกับสารสีน้ำเงินเขียว</figcaption>
+        </figure>
+
+        <section id="sec-pigment-theory">
+          <div class="callout callout-magenta">
+            <div class="callout-title">🔍 กลไกการผสมสารสีแบบลบ &amp; สารสีเติมเต็ม (หน้า 197–198)</div>
+            <ul style="margin-bottom: 0;">
+              <li><strong>การดูดกลืนและสะท้อนแสงของสารสี (รูป 6.9):</strong>
+                วัตถุสารสีเหลืองสะท้อน <strong>แสงสีเขียวและแสงสีแดง</strong> (ดูดกลืนแสงสีน้ำเงิน)
+                ส่วนวัตถุสารสีน้ำเงินเขียวสะท้อน <strong>แสงสีเขียวและแสงสีน้ำเงิน</strong> (ดูดกลืนแสงสีแดง)
+                เมื่อนำสารสีเหลืองมาผสมกับสารสีน้ำเงินเขียว แสงสีแดงและแสงสีน้ำเงินจึงต่างถูกดูดกลืนไว้
+                เหลือเพียง <strong>แสงสีเขียว</strong> ที่สะท้อนออกมาเข้าตา นัยน์ตาจึงเห็นเป็นสีเขียว</li>
+              <li><strong>สารสีเติมเต็ม (Complementary Pigments):</strong> สารสีคู่ใดเมื่อนำมาผสมกันแล้วได้
+                <strong>สารสีดำ</strong> เรียกสารสีคู่นั้นว่า สารสีเติมเต็ม ได้แก่ <strong>สารสีเขียว + สารสีแดงม่วง = สีดำ</strong>,
+                <strong>สารสีน้ำเงิน + สารสีเหลือง = สีดำ</strong>, และ <strong>สารสีแดง + สารสีน้ำเงินเขียว = สีดำ</strong></li>
+            </ul>
+          </div>
+
+          <h3>ตารางเปรียบเทียบความแตกต่างระหว่างการผสมแสงสีและการผสมสารสี</h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>ประเด็นเปรียบเทียบ</th>
+                  <th>การผสมแสงสี (Additive Color Mixing)</th>
+                  <th>การผสมสารสี (Subtractive Color Mixing)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>หลักการทางฟิสิกส์</strong></td>
+                  <td>การรวมกัน (บวกเพิ่ม) ของแสงสีเข้าสู่ตาโดยตรง</td>
+                  <td>การลบออก (ดูดกลืน) แสงสีบางส่วนและสะท้อนส่วนที่เหลือเข้าตา</td>
+                </tr>
+                <tr>
+                  <td><strong>สีปฐมภูมิ (Primary)</strong></td>
+                  <td>แสงสีแดง (R), แสงสีเขียว (G), แสงสีน้ำเงิน (B)</td>
+                  <td>สารสีแดงม่วง (M), สารสีเหลือง (Y), สารสีน้ำเงินเขียว (C)</td>
+                </tr>
+                <tr>
+                  <td><strong>สีทุติยภูมิ (Secondary)</strong></td>
+                  <td>เหลือง (R+G), แดงม่วง (R+B), น้ำเงินเขียว (G+B)</td>
+                  <td>แดง (M+Y), เขียว (Y+C), น้ำเงิน (M+C)</td>
+                </tr>
+                <tr>
+                  <td><strong>ผลเมื่อผสมครบทั้ง 3 สีปฐมภูมิ</strong></td>
+                  <td>ได้ <strong>แสงขาว</strong> (สว่างขึ้น)</td>
+                  <td>ได้ <strong>สารสีดำ</strong> (มืดลง เพราะดูดกลืนแสงทุกสี)</td>
+                </tr>
+                <tr>
+                  <td><strong>ตัวอย่าง: น้ำเงิน + เหลือง</strong></td>
+                  <td>แสงสีน้ำเงิน + แสงสีเหลือง = <strong>แสงขาว</strong></td>
+                  <td>สารสีน้ำเงิน + สารสีเหลือง = <strong>สารสีดำ</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SIMULATOR 3: Additive vs Subtractive Mixing Lab -->
+        <section id="sim-mixing" class="sim-card" aria-label="แบบจำลองเปรียบเทียบการผสมแสงสีและการผสมสารสี">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">Interactive Lab 3 • หัวข้อ 6.5 &amp; 6.6</span>
+              <h3 style="margin: 0.35rem 0 0;">ห้องทดลองเปรียบเทียบ: การผสมแสงสี (RGB) vs การผสมสารสี (CMY)</h3>
+            </div>
+          </div>
+
+          <div class="sim-mode-tabs" role="tablist">
+            <button type="button" class="sim-mode-btn active" id="mix-mode-light">💡 โหมดผสมแสงสี (Additive RGB)</button>
+            <button type="button" class="sim-mode-btn" id="mix-mode-pigment">🎨 โหมดผสมสารสี (Subtractive CMY)</button>
+          </div>
+
+          <div class="canvas-frame">
+            <canvas id="mixing-canvas" class="sim-canvas" width="860" height="380"></canvas>
+          </div>
+
+          <div class="controls-grid">
+            <div class="control-group">
+              <div class="control-label">
+                <span id="mix-c1-label">แสงสีแดง (Red)</span>
+                <span class="control-val" id="mix-c1-val">100%</span>
+              </div>
+              <input type="range" id="mix-c1" min="0" max="100" step="5" value="100" />
+            </div>
+            <div class="control-group">
+              <div class="control-label">
+                <span id="mix-c2-label">แสงสีเขียว (Green)</span>
+                <span class="control-val" id="mix-c2-val">100%</span>
+              </div>
+              <input type="range" id="mix-c2" min="0" max="100" step="5" value="100" />
+            </div>
+            <div class="control-group">
+              <div class="control-label">
+                <span id="mix-c3-label">แสงสีน้ำเงิน (Blue)</span>
+                <span class="control-val" id="mix-c3-val">100%</span>
+              </div>
+              <input type="range" id="mix-c3" min="0" max="100" step="5" value="100" />
+            </div>
+          </div>
+
+          <div class="sim-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="mix-preset-all">ผสมทั้ง 3 สี</button>
+            <button type="button" class="btn btn-outline btn-sm" id="mix-preset-12">คู่ 1 + 2</button>
+            <button type="button" class="btn btn-outline btn-sm" id="mix-preset-13">คู่ 1 + 3</button>
+            <button type="button" class="btn btn-outline btn-sm" id="mix-preset-23">คู่ 2 + 3</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="mix-preset-comp">ตัวอย่างสีเติมเต็ม</button>
+          </div>
+
+          <div class="sim-readout">
+            <div class="readout-pill"><span>สีผลลัพธ์ตรงกลาง</span><strong id="mix-result-out">แสงขาว (ทุกแสงสี)</strong></div>
+            <div class="readout-pill"><span>หลักการผสม</span><strong id="mix-type-out">การผสมแสงสีแบบบวก (Additive)</strong></div>
+            <div class="readout-pill"><span>การทำงานของเซลล์รูปกรวย</span><strong id="mix-eye-out">กระตุ้นกรวย: แดง + เขียว + น้ำเงิน</strong></div>
+            <div class="readout-pill"><span>คู่สีเติมเต็มอ้างอิง</span><strong id="mix-comp-out">แดง+น้ำเงินเขียว = ขาว</strong></div>
+          </div>
+        </section>
+
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 6.6 (หนังสือเรียน สสวท. หน้า 198)</div>
+
+          <details class="answer-box">
+            <summary>1. การนำสารสีปฐมภูมิทั้งหมดมาผสมกัน จะได้สารสีใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> เมื่อนำสารสีปฐมภูมิทั้ง 3 สี (สีเหลือง สีแดงม่วง และสีน้ำเงินเขียว)
+              มาผสมกันในสัดส่วนที่เหมาะสม จะได้ <strong>สารสีดำ</strong>
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>2. เมื่อนำสารสีแดงและสารสีน้ำเงินเขียวมาผสมกันจะได้สารสีใด และเรียกสารสีคู่นี้ว่าอย่างไร</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> จะได้ <strong>สารสีดำ</strong> (เนื่องจากสารสีแดงสะท้อนเฉพาะแดงและดูดกลืนเขียว-น้ำเงิน
+              ส่วนสารสีน้ำเงินเขียวสะท้อนเขียว-น้ำเงินและดูดกลืนแดง จึงดูดกลืนแสงสีทุกสีหมด) และเรียกสารสีคู่นี้ว่า
+              <strong>สารสีเติมเต็ม (Complementary Pigments)</strong>
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>3. เมื่อฉายแสงขาวกระทบวัตถุสีแดงม่วงจะเห็นเป็นสีใด เพราะเหตุใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> จะเห็นเป็น <strong>สีแดงม่วง (Magenta)</strong> เพราะสารสีแดงม่วงจะดูดกลืนแสงสีเขียวไว้
+              และสะท้อน <strong>แสงสีแดงและแสงสีน้ำเงิน</strong> ออกมาเข้าตา กระตุ้นเซลล์รูปกรวยที่ไวต่อแสงสีแดงและแสงสีน้ำเงินให้ทำงานร่วมกัน
+              สมองจึงแปลผลเป็นสีแดงม่วง
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>4. เมื่อผสมสารสีแดงม่วงกับสารสีเหลืองจะเห็นเป็นสารสีใด เพราะเหตุใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> จะเห็นเป็น <strong>สารสีแดง</strong> เนื่องจากสารสีแดงม่วงดูดกลืนแสงสีเขียว
+              (สะท้อนแดง+น้ำเงิน) และสารสีเหลืองดูดกลืนแสงสีน้ำเงิน (สะท้อนแดง+เขียว) เมื่อผสมกันจึงเหลือเพียง
+              <strong>แสงสีแดง</strong> ที่ไม่ถูกดูดกลืนและสะท้อนออกมาเข้าตาเรา
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 7: 6.7 การมองเห็นสีของวัตถุภายใต้แสงสีต่าง ๆ
+           =============================================================== -->
+      <article id="module-7" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 6.7</span>
+            <h2 style="margin: 0.35rem 0 0;">6.7 การมองเห็นสีของวัตถุภายใต้แสงสีต่าง ๆ (Object Color Under Colored Light)</h2>
+          </div>
+        </div>
+
+        <section id="sec-object-light">
+          <p>
+            นักเรียนเคยเลือกซื้อเสื้อผ้าจากร้านที่ตกแต่งด้วยไฟแสงสีต่าง ๆ แล้วเมื่อนำกลับมาดูที่บ้านพบว่าสีของเสื้อผ้าแตกต่างจากตอนอยู่ในร้านหรือไม่
+            สิ่งนี้แสดงให้เห็นว่าการมองเห็นสีของวัตถุไม่ได้ขึ้นกับ <strong>สารสีของวัตถุ</strong> เพียงอย่างเดียว
+            แต่ขึ้นอยู่กับ <strong>แสงสีที่ฉายลงไปบนวัตถุ</strong> และ <strong>เซลล์รูปกรวยบนจอประสาทตา</strong> ด้วย
+          </p>
+
+          <figure class="figure-box">
+            <img src="./assets/images/rose-under-colored-light.svg"
+              alt="รูป 6.10 กุหลาบสีแดงภายใต้แสงขาวและแสงสีน้ำเงิน และวัตถุสีเหลืองภายใต้แสงสีแดงม่วง" />
+            <figcaption class="figure-caption">ภาพที่ 7: รูป 6.10 กุหลาบสีแดงภายใต้แสงขาวกับแสงสีน้ำเงิน
+              และวัตถุสีเหลืองภายใต้แสงสีแดงม่วง</figcaption>
+          </figure>
+
+          <div class="callout callout-activity">
+            <div class="callout-title">🧪 กิจกรรม 6.5 การเห็นสีของวัตถุภายใต้แสงสีต่าง ๆ (หน้า 199–200)</div>
+            <p style="margin-bottom: 0.7rem;">
+              ฉายแสงขาวผ่านแผ่นกรองแสงสีแดง สีน้ำเงิน และสีเขียว ตกกระทบลงบนวัตถุสีขาว สีดำ สีแดง สีเขียว สีเหลือง และสีน้ำเงิน
+              ตารางสรุปผลการทดลองตามหลักการดูดกลืนและสะท้อนแสงเป็นดังนี้:
+            </p>
+            <div class="table-wrap" style="margin: 0.5rem 0 1rem;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>สีของวัตถุ (ภายใต้แสงขาว)</th>
+                    <th>แสงสีที่วัตถุสะท้อนได้</th>
+                    <th>ภายใต้แสงสีแดง</th>
+                    <th>ภายใต้แสงสีเขียว</th>
+                    <th>ภายใต้แสงสีน้ำเงิน</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>วัตถุสีขาว</strong></td>
+                    <td>แดง, เขียว, น้ำเงิน</td>
+                    <td>สีแดง</td>
+                    <td>สีเขียว</td>
+                    <td>สีน้ำเงิน</td>
+                  </tr>
+                  <tr>
+                    <td><strong>วัตถุสีดำ</strong></td>
+                    <td>ไม่สะท้อนสีใดเลย</td>
+                    <td>สีดำ</td>
+                    <td>สีดำ</td>
+                    <td>สีดำ</td>
+                  </tr>
+                  <tr>
+                    <td><strong>วัตถุสีแดง</strong></td>
+                    <td>แดง</td>
+                    <td>สีแดง</td>
+                    <td>สีดำ</td>
+                    <td>สีดำ</td>
+                  </tr>
+                  <tr>
+                    <td><strong>วัตถุสีเขียว</strong></td>
+                    <td>เขียว</td>
+                    <td>สีดำ</td>
+                    <td>สีเขียว</td>
+                    <td>สีดำ</td>
+                  </tr>
+                  <tr>
+                    <td><strong>วัตถุสีน้ำเงิน</strong></td>
+                    <td>น้ำเงิน</td>
+                    <td>สีดำ</td>
+                    <td>สีดำ</td>
+                    <td>สีน้ำเงิน</td>
+                  </tr>
+                  <tr>
+                    <td><strong>วัตถุสีเหลือง</strong></td>
+                    <td>แดง, เขียว</td>
+                    <td>สีแดง</td>
+                    <td>สีเขียว</td>
+                    <td>สีดำ</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <details class="answer-box" style="margin-bottom: 0;">
+              <summary>คำถามท้ายกิจกรรม 6.5 (ครบ 4 ข้อ): วิเคราะห์สีที่เห็นภายใต้แสงสีเดี่ยว</summary>
+              <div class="answer-content">
+                <ol style="margin-bottom: 0;">
+                  <li><strong>แสงสีแดงบนวัตถุสีขาว:</strong> เห็นเป็น <strong>สีแดง</strong> เพราะวัตถุสีขาวสะท้อนแสงสีทุกสีที่ตกกระทบ จึงสะท้อนแสงสีแดงเข้าตา</li>
+                  <li><strong>แสงสีเขียวบนวัตถุสีดำ:</strong> เห็นเป็น <strong>สีดำ</strong> เพราะวัตถุสีดำดูดกลืนแสงสีทุกสี จึงดูดกลืนแสงสีเขียวไว้ทั้งหมด</li>
+                  <li><strong>แสงสีน้ำเงินบนวัตถุสีแดง:</strong> เห็นเป็น <strong>สีดำ</strong> เพราะสารสีแดงดูดกลืนแสงสีน้ำเงินไว้ ไม่มีแสงสีใดสะท้อนออกมา</li>
+                  <li><strong>แสงสีแดงบนวัตถุสีเหลือง:</strong> เห็นเป็น <strong>สีแดง</strong> เพราะสารสีเหลืองสะท้อนได้ทั้งแสงสีแดงและแสงสีเขียว เมื่อมีเฉพาะแสงสีแดงตกกระทบจึงสะท้อนแสงสีแดงออกมา</li>
+                </ol>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- SIMULATOR 4: Object Color Under Colored Light & Filter -->
+        <section id="sim-object-light" class="sim-card" aria-label="แบบจำลองการมองเห็นสีของวัตถุภายใต้แสงสีต่าง ๆ">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">Interactive Lab 4 • กิจกรรม 6.5 &amp; รูป 6.10</span>
+              <h3 style="margin: 0.35rem 0 0;">ห้องทดลองฉายแสงสีตกกระทบวัตถุ &amp; มองผ่านแผ่นกรองแสงสี</h3>
+            </div>
+          </div>
+
+          <div class="canvas-frame">
+            <canvas id="obj-canvas" class="sim-canvas" width="860" height="360"></canvas>
+          </div>
+
+          <div class="controls-grid">
+            <div class="control-group">
+              <label class="control-label" for="obj-light-sel">1. เลือกแสงสีที่ฉายตกกระทบ</label>
+              <select id="obj-light-sel">
+                <option value="white">แสงขาว (แดง + เขียว + น้ำเงิน)</option>
+                <option value="red">แสงสีแดง (Red)</option>
+                <option value="green">แสงสีเขียว (Green)</option>
+                <option value="blue" selected>แสงสีน้ำเงิน (Blue — รูป 6.10)</option>
+                <option value="yellow">แสงสีเหลือง (แดง + เขียว)</option>
+                <option value="magenta">แสงสีแดงม่วง (แดง + น้ำเงิน)</option>
+                <option value="cyan">แสงสีน้ำเงินเขียว (เขียว + น้ำเงิน)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label class="control-label" for="obj-surface-sel">2. เลือกวัตถุที่สังเกต</label>
+              <select id="obj-surface-sel">
+                <option value="rose" selected>ดอกกุหลาบสีแดง + ใบสีเขียว (รูป 6.10)</option>
+                <option value="white">วัตถุสีขาว</option>
+                <option value="black">วัตถุสีดำ</option>
+                <option value="red">วัตถุสีแดง</option>
+                <option value="green">วัตถุสีเขียว</option>
+                <option value="blue">วัตถุสีน้ำเงิน</option>
+                <option value="yellow">วัตถุสีเหลือง</option>
+                <option value="magenta">วัตถุสีแดงม่วง</option>
+                <option value="cyan">วัตถุสีน้ำเงินเขียว</option>
+                <option value="yellow_plus_cyan">สารสีผสม (เหลือง + น้ำเงินเขียว)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label class="control-label" for="obj-filter-sel">3. มองผ่านแผ่นกรองแสงสี (ตัวเลือก)</label>
+              <select id="obj-filter-sel">
+                <option value="none" selected>มองด้วยตาเปล่า (ไม่ใช้แผ่นกรอง)</option>
+                <option value="red">แผ่นกรองแสงสีแดง</option>
+                <option value="green">แผ่นกรองแสงสีเขียว</option>
+                <option value="blue">แผ่นกรองแสงสีน้ำเงิน</option>
+                <option value="yellow">แผ่นกรองแสงสีเหลือง</option>
+                <option value="magenta">แผ่นกรองแสงสีแดงม่วง</option>
+                <option value="cyan">แผ่นกรองแสงสีน้ำเงินเขียว</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="sim-readout">
+            <div class="readout-pill"><span>แสงที่ตกกระทบวัตถุ</span><strong id="obj-incident-out">แสงสีน้ำเงิน</strong></div>
+            <div class="readout-pill"><span>แสงที่สะท้อนออกจากวัตถุ</span><strong id="obj-reflected-out">ไม่มี</strong></div>
+            <div class="readout-pill"><span>เซลล์รูปกรวยที่ถูกกระตุ้น</span><strong id="obj-cones-out">ไม่กระตุ้น</strong></div>
+            <div class="readout-pill"><span>สีที่ตามองเห็น</span><strong id="obj-seen-out">สีดำ</strong></div>
+          </div>
+
+          <div class="sim-explain-box" id="obj-explain-box"></div>
+        </section>
+
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 6.7 (หนังสือเรียน สสวท. หน้า 200)</div>
+
+          <details class="answer-box">
+            <summary>1. แสงสีแดงม่วง จะไปกระตุ้นการทำงานของเซลล์รูปกรวยชนิดใด เพราะเหตุใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> กระตุ้นการทำงานของ <strong>เซลล์รูปกรวยชนิดที่ไวต่อแสงสีแดงและชนิดที่ไวต่อแสงสีน้ำเงิน</strong>
+              ทำงานร่วมกัน เนื่องจากแสงสีแดงม่วงเป็นแสงสีผสมระหว่างแสงสีแดงกับแสงสีน้ำเงิน
+              เมื่อเข้าตาจึงกระตุ้นเซลล์รูปกรวยทั้งสองชนิดให้ส่งสัญญาณไปแปลผลที่สมองเป็นสีแดงม่วง
+            </div>
+          </details>
+
+          <details class="answer-box">
+            <summary>2. เมื่อฉายแสงสีน้ำเงินลงบนวัตถุสีเหลือง จะเห็นวัตถุเป็นสีใด เพราะเหตุใด</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong> จะเห็นวัตถุเป็น <strong>สีดำ</strong> เนื่องจากสารสีเหลืองสามารถสะท้อนได้เฉพาะแสงสีแดงและแสงสีเขียว
+              (ดูดกลืนแสงสีน้ำเงินไว้) ดังนั้นเมื่อฉายแสงสีน้ำเงินตกกระทบ วัตถุสีเหลืองจึงดูดกลืนแสงสีน้ำเงินไว้ทั้งหมด
+              ไม่มีแสงสีใดสะท้อนเข้าตา จึงมองเห็นเป็นสีดำ
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 8: 6.8 การนำไปใช้ประโยชน์ของสารสีและแสงสี
+           =============================================================== -->
+      <article id="module-8" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 6.8</span>
+            <h2 style="margin: 0.35rem 0 0;">6.8 การนำไปใช้ประโยชน์ของสารสีและแสงสี (Applications)</h2>
+          </div>
+        </div>
+
+        <p>
+          ความรู้เรื่องการผสมแสงสี การผสมสารสี และแผ่นกรองแสงสี มีบทบาทสำคัญในชีวิตประจำวัน ศิลปะ การคมนาคม
+          และอุตสาหกรรมสมัยใหม่อย่างกว้างขวาง
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/color-applications-rgb-cmyk.svg"
+            alt="แผนภาพ 6.8 การประยุกต์ใช้สารสีและแสงสี: จอแสดงผล RGB, สิ่งพิมพ์ CMYK, ไฟเวที-กล้องถ่ายรูป, และไฟจราจร-สีทาบ้าน" />
+          <figcaption class="figure-caption">ภาพที่ 8: การนำความรู้เรื่องแสงสีและสารสีไปประยุกต์ใช้ในด้านต่าง ๆ</figcaption>
+        </figure>
+
+        <div class="two-col">
+          <div class="info-tile">
+            <h4>📱 1. จอแสดงผลกับแสงสี (ระบบ RGB)</h4>
+            <p style="margin-bottom: 0;">
+              หน้าจอสมาร์ทโฟน หน้าจอคอมพิวเตอร์ และโทรทัศน์ ใช้ระบบสี <strong>RGB (Red, Green, Blue)</strong>
+              ซึ่งมี <strong>พิกเซล (Pixel)</strong> จำนวนมาก แต่ละพิกเซลประกอบด้วยแหล่งกำเนิดแสงสีแดง เขียว น้ำเงิน
+              ที่ผสมแสงสีด้วยปริมาณต่าง ๆ กัน ทำให้เกิดเฉดสีได้นับล้านสี
+            </p>
+          </div>
+          <div class="info-tile">
+            <h4>🖨️ 2. ด้านสิ่งพิมพ์ (ระบบหมึกพิมพ์ CMYK)</h4>
+            <p style="margin-bottom: 0;">
+              โรงพิมพ์ขนาดใหญ่และเครื่องพิมพ์สี (Printer) ใช้หมึกพิมพ์เพียง 4 สี ได้แก่
+              <strong>สีน้ำเงินเขียว (Cyan), สีแดงม่วง (Magenta), สีเหลือง (Yellow) และสีดำ (Black/Key)</strong>
+              ผสมกันในปริมาณต่าง ๆ บนกระดาษขาว (เติมสีดำ K เพื่อความคมชัดและประหยัดหมึก 3 สี)
+            </p>
+          </div>
+          <div class="info-tile">
+            <h4>🎭 3. การจัดแสงไฟบนเวทีและการแสดง</h4>
+            <p style="margin-bottom: 0;">
+              ใช้หลักการผสมแสงสีและแผ่นกรองแสงสีฉายไฟบนเวทีเพื่อเปลี่ยนบรรยากาศและสื่ออารมณ์ความรู้สึก
+              รวมถึงการคำนึงถึงสีเครื่องแต่งกายและการแต่งหน้าของนักแสดง/พิธีกรให้เหมาะสมกับแสงไฟที่ฉาย
+            </p>
+          </div>
+          <div class="info-tile">
+            <h4>🚦 4. สัญญาณจราจร สีทาบ้าน และเครื่องอุปโภค</h4>
+            <ul style="margin-bottom: 0; font-size: 0.94rem;">
+              <li><strong>จราจรกับแสงสี:</strong> สัญญาณไฟจราจรสีแดง เหลือง เขียว สื่อความหมายตามกฎหมายเพื่อความปลอดภัย</li>
+              <li><strong>สีทาบ้านและอาคาร:</strong> นอกจากช่วยให้สวยงาม ยังป้องกันความเสียหายจากแสงแดด ความชื้น และป้องกันสนิม</li>
+              <li><strong>เครื่องอุปโภค:</strong> สีย้อมผ้าจากพืช-สัตว์ และสีสังเคราะห์ เช่น สีผสมอาหาร สีตกแต่งเครื่องใช้</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 6.8 (หนังสือเรียน สสวท. หน้า 201)</div>
+          <details class="answer-box">
+            <summary>ความรู้เรื่องสารสีและแสงสีสามารถนำไปประยุกต์ใช้ประโยชน์ในด้านใดได้อีกบ้าง</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong>
+              <ul style="margin-bottom: 0;">
+                <li><strong>ด้านการถ่ายภาพและภาพยนตร์:</strong> ใช้แผ่นกรองแสงสี (Filters) และการจัดแสงไฟ 3 สีสร้างเทคนิคภาพและบรรยากาศ</li>
+                <li><strong>ด้านเกษตรกรรมและพฤกษศาสตร์:</strong> ใช้หลอดไฟแสงสีเฉพาะช่วงคลื่น (เช่น LED สีแดงและสีน้ำเงิน) ในโรงเรือนปลูกพืช เพื่อเร่งการสังเคราะห์ด้วยแสง</li>
+                <li><strong>ด้านความปลอดภัยและการออกแบบป้ายเตือน:</strong> ใช้สีสะท้อนแสงและคู่สีที่ตัดกันชัดเจน เช่น เหลือง-ดำ หรือส้มสะท้อนแสงบนถนนและเขตก่อสร้าง</li>
+                <li><strong>ด้านการแพทย์และทันตกรรม:</strong> ใช้แสงสีฟ้าความเข้มสูงในการบ่มวัสดุอุดฟัน หรือใช้แสงสีเฉพาะรักษาอาการตัวเหลืองในทารกแรกเกิด</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 9: สรุปเนื้อหาบทเรียน และเฉลยแบบฝึกหัดท้ายบทที่ 6 (12 ข้อ)
+           =============================================================== -->
+      <article id="module-9" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทสรุปและแบบฝึกหัด</span>
+            <h2 style="margin: 0.35rem 0 0;">สรุปเนื้อหาบทเรียนและแบบฝึกหัดท้ายบทที่ 6</h2>
+          </div>
+        </div>
+
+        <div class="callout callout-knowledge">
+          <div class="callout-title">📌 สรุปเนื้อหาสำคัญภายในบทเรียน (หนังสือเรียน สสวท. หน้า 202 ครบ 9 ข้อ)</div>
+          <ol style="margin-bottom: 0;">
+            <li><strong>การเห็นสีของวัตถุ</strong> เกิดขึ้นเมื่อมีแสงมาตกกระทบวัตถุ แสงสีที่ต่างจากสารสีบนผิววัตถุจะถูกดูดกลืนไว้
+              และสะท้อนแสงสีที่เหลือมาเข้านัยน์ตาเรา</li>
+            <li><strong>จอประสาทตา</strong> มีเซลล์รับแสงรูปกรวยทำหน้าที่รับรู้แสงสี ซึ่งมีชนิดที่รับรู้แสงสีน้ำเงิน
+              แสงสีเขียว และแสงสีแดง</li>
+            <li><strong>ตาบอดสี</strong> เกิดจากความบกพร่องของเซลล์รูปกรวยที่รับรู้แสงสีบางสี
+              และสามารถตรวจสอบได้จากแผ่นตรวจตาบอดสี</li>
+            <li><strong>แสงสีปฐมภูมิ</strong> คือแสงสีที่ไม่สามารถแยกเป็นแสงสีอื่นได้ ได้แก่ แสงสีแดง แสงสีเขียว และแสงสีน้ำเงิน
+              เมื่อผสมแสงสีปฐมภูมิทั้ง 3 สีในปริมาณที่เหมาะสม จะได้แสงขาว</li>
+            <li>แสงสีคู่ใดเมื่อผสมกันแล้วได้แสงขาว เรียกแสงสีคู่นั้นว่า <strong>แสงสีเติมเต็ม</strong></li>
+            <li><strong>แผ่นกรองแสงสี</strong> เป็นแผ่นโปร่งใสที่มีสีต่าง ๆ ที่ยอมให้แสงสีเดียวกับแผ่นกรองแสงสีผ่านออกมาได้
+              โดยกั้นแสงสีอื่น ๆ ไว้</li>
+            <li><strong>สารสีปฐมภูมิ</strong> ได้แก่ สารสีเหลือง สารสีแดงม่วง สารสีน้ำเงินเขียว
+              และเมื่อผสมสารสีปฐมภูมิทั้ง 3 สีในปริมาณเหมาะสม จะได้สารสีดำ</li>
+            <li>สารสีคู่ใดเมื่อผสมกันแล้วได้สีดำ เรียกสารสีคู่นั้นว่า <strong>สารสีเติมเต็ม</strong></li>
+            <li>การมองเห็นสีของวัตถุขึ้นกับ <strong>สารสีของวัตถุ แสงสีที่ฉายลงไปบนวัตถุ และเซลล์รูปกรวยบนจอประสาทตา</strong></li>
+          </ol>
+        </div>
+
+        <h3>แบบฝึกหัดท้ายบทที่ 6 (หนังสือเรียน สสวท. หน้า 203 ครบทั้ง 12 ข้อ)</h3>
+        <p>คลิกที่แต่ละข้อเพื่อตรวจสอบแนวคิดและคำอธิบายที่ถูกต้องตามหลักทัศนศาสตร์</p>
+
+        <details class="answer-box">
+          <summary>ข้อ 1. ถ้าใช้แสงสีแดงฉายลงบนวัตถุชิ้นหนึ่ง ซึ่งมีสารสีเป็นส่วนผสมของสารสีเหลือง สารสีแดง และสารสีเขียว
+            จะมองเห็นวัตถุนี้เป็นสีอะไร เพราะเหตุใด</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> จะมองเห็นวัตถุนี้เป็น <strong>สีดำ</strong><br />
+            <strong>เหตุผล:</strong> แม้สารสีเหลืองและสารสีแดงจะสะท้อนแสงสีแดงได้ แต่เมื่อผสม <strong>สารสีเขียว</strong>
+            (ซึ่งดูดกลืนแสงสีแดงไว้) ร่วมกับสารสีเหลืองและสารสีแดงลงไปด้วย สารสีเขียวจะดูดกลืนแสงสีแดง
+            และสารสีแดงจะดูดกลืนแสงสีเขียว ทำให้แสงสีทุกสีถูกดูดกลืนจนหมด (หรือตามหลักสารสี: สารสีแดง + สารสีเขียว
+            ทำหน้าที่ดูดกลืนแสงสีอื่นทั้งหมด) ดังนั้นเมื่อฉายแสงสีแดงลงไปจึงไม่มีแสงสีใดสะท้อนออกมา จึงเห็นเป็นสีดำ
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 2. วัตถุชนิดหนึ่งสะท้อนแสงสีเขียวกับแสงสีน้ำเงินผสมรวมกันออกมา เมื่อมองวัตถุนี้ภายใต้แสงขาวจะเห็นเป็นสีอะไร
+            และเมื่อมองวัตถุนี้ภายใต้แสงสีเขียวจะมองเห็นวัตถุนี้เป็นสีอะไร เพราะเหตุใด</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong><br />
+            • <strong>ภายใต้แสงขาว:</strong> จะมองเห็นเป็น <strong>สีน้ำเงินเขียว (Cyan)</strong>
+            เพราะแสงสีเขียวและแสงสีน้ำเงินที่สะท้อนออกมาจะกระตุ้นเซลล์รูปกรวยที่ไวต่อแสงสีเขียวและแสงสีน้ำเงินพร้อมกัน<br />
+            • <strong>ภายใต้แสงสีเขียว:</strong> จะมองเห็นเป็น <strong>สีเขียว</strong>
+            เพราะมีเพียงแสงสีเขียวตกกระทบ วัตถุจึงสะท้อนเฉพาะแสงสีเขียวออกมาเข้าตา
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 3. ใบไม้ที่มีสีเขียวเมื่อมองผ่านแผ่นกรองแสงสีเขียว ภายใต้แสงขาวเราจะมองเห็นเป็นสีอะไร
+            และเมื่อมองผ่านแผ่นกรองแสงสีแดงจะมองเห็นใบไม้เป็นสีอะไร เพราะเหตุใด</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong><br />
+            • <strong>มองผ่านแผ่นกรองแสงสีเขียว:</strong> เห็นใบไม้เป็น <strong>สีเขียว</strong>
+            เพราะใบไม้สีเขียวสะท้อนแสงสีเขียวออกมา และแผ่นกรองแสงสีเขียวยอมให้แสงสีเขียวทะลุผ่านเข้าตาได้<br />
+            • <strong>มองผ่านแผ่นกรองแสงสีแดง:</strong> เห็นใบไม้เป็น <strong>สีดำ</strong>
+            เพราะแสงสีเขียวที่สะท้อนจากใบไม้จะถูกแผ่นกรองแสงสีแดงกั้นไว้ทั้งหมด ไม่มีแสงสีใดผ่านเข้าตาเราได้
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 4. ภายใต้แสงขาวถ้ามองเห็นปกสมุดเล่มหนึ่งเป็นสีแดง แสงสีใดบ้างที่ถูกดูดกลืนเอาไว้</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> แสงสีที่ถูกดูดกลืนเอาไว้ ได้แก่ แสงสีอื่น ๆ ที่ไม่ใช่สีแดงทั้งหมดในสเปกตรัมของแสงขาว
+            คือ <strong>สีม่วง สีน้ำเงิน สีเขียว สีเหลือง และสีแสด</strong> (สะท้อนออกมาเฉพาะแสงสีแดง)
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 5. เมื่อเห็นวัตถุมีสีแดงม่วง เซลล์รูปกรวยชนิดใดจะถูกกระตุ้น</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> เซลล์รูปกรวยชนิดที่ไวสูงสุดต่อ <strong>แสงสีแดง</strong> และชนิดที่ไวสูงสุดต่อ
+            <strong>แสงสีน้ำเงิน</strong> จะถูกกระตุ้นให้ทำงานร่วมกัน
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 6. เซลล์รูปกรวยไวต่อแสงสีแดงและสีเขียวที่ตำแหน่งเดียวกันบนจอตาถูกกระตุ้นพร้อมกัน
+            เราจะเห็นวัตถุเป็นสีใด</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> จะมองเห็นวัตถุเป็น <strong>สีเหลือง</strong>
+            (เพราะสมองแปลผลสัญญาณร่วมกันของเซลล์รูปกรวยสีแดงและสีเขียวเป็นการเห็นสีเหลือง)
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 7. ถ้าเราจะเลือกซื้อเสื้อผ้าเพื่อไม่ให้สีเสื้อผ้าที่ซื้อมาผิดเพี้ยนไปจากที่ต้องการ
+            ในร้านขายเสื้อผ้าควรใช้หลอดไฟที่ให้แสงสีอะไร</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> ควรใช้หลอดไฟที่ให้ <strong>แสงขาว</strong> (ใกล้เคียงแสงอาทิตย์ในธรรมชาติ)
+            เพื่อให้มีแสงสีครบทุกสีตกกระทบเนื้อผ้าและสะท้อนสีที่แท้จริงของเสื้อผ้าออกมาโดยไม่ผิดเพี้ยน
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 8. การแต่งหน้าให้พิธีกรรายการโทรทัศน์ ต้องคำนึงถึงเรื่องสารสีและแสงสีอย่างไรบ้าง</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> ต้องคำนึงถึง <strong>ความสอดคล้องระหว่างสารสีของเครื่องสำอางกับแสงไฟในห้องส่ง</strong>
+            (เช่น แสงไฟสีขาวนวล สีส้ม หรือแสงไฟเวที) เพราะหากแสงไฟขาดแสงสีบางช่วง เครื่องสำอางหรือสีเสื้อผ้าอาจดูดกลืนแสงนั้นจนสีผิดเพี้ยน
+            มืดคล้ำ หรือซีดกว่าความเป็นจริงเมื่อถ่ายทอดผ่านกล้องโทรทัศน์
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 9. ในการจัดแสงบนเวที สมมติว่าไม่มีหลอดไฟสีเหลืองแต่มีหลอดไฟสีอื่นครบทุกสี
+            จะมีวิธีจัดแสงไฟบนเวทีอย่างไร ให้ได้แสงสีเหลือง</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> ใช้หลักการ <strong>ผสมแสงสีแบบบวก</strong> โดยเปิด <strong>หลอดไฟแสงสีแดงและหลอดไฟแสงสีเขียว</strong>
+            ฉายซ้อนทับลงบนบริเวณเดียวกันในสัดส่วนความสว่างที่เหมาะสม จะเกิดเป็นแสงสีเหลืองบนเวที
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 10. คนตาบอดสีแดงเมื่อเห็นสัญญาณไฟสีแดงจะเห็นเป็นสีแดงหรือไม่ อย่างไร</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> <strong>ไม่เห็นเป็นสีแดงตามความเป็นจริง</strong>
+            เนื่องจากเซลล์รูปกรวยที่ไวต่อแสงสีแดงบกพร่อง ทำให้รับรู้สัญญาณไฟสีแดงผิดเพี้ยนไป (เห็นเป็นสีคล้ำ เทา น้ำตาล
+            หรือเขียวหม่น จนอาจสับสนกับไฟสัญญาณสีอื่นได้) แต่ผู้ขับขี่ยังสามารถอาศัยการจำ <strong>ตำแหน่งมาตรฐานของดวงไฟ</strong>
+            (เช่น ไฟแดงอยู่ด้านบนสุดหรือซ้ายสุด) ประกอบในการปฏิบัติตามกฎจราจร
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 11. เมื่อรถสีดำ สีเหลือง สีแดง สีน้ำเงิน จอดบริเวณที่มีแสงไฟสีเหลือง
+            เราจะเห็นรถเป็นสีอะไรตามลำดับ</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> เห็นเป็น <strong>สีดำ, สีเหลือง, สีแดง, และสีดำ</strong> ตามลำดับ<br />
+            <strong>อธิบาย:</strong> แสงไฟสีเหลืองประกอบด้วยแสงสีแดงและแสงสีเขียว
+            <ul style="margin: 0.35rem 0 0;">
+              <li><strong>รถสีดำ:</strong> ดูดกลืนแสงสีแดงและเขียวทั้งหมด → เห็นเป็น <strong>สีดำ</strong></li>
+              <li><strong>รถสีเหลือง:</strong> สะท้อนได้ทั้งแสงสีแดงและเขียว → เห็นเป็น <strong>สีเหลือง</strong></li>
+              <li><strong>รถสีแดง:</strong> สะท้อนเฉพาะแสงสีแดง (ดูดกลืนเขียว) → เห็นเป็น <strong>สีแดง</strong></li>
+              <li><strong>รถสีน้ำเงิน:</strong> ดูดกลืนทั้งแสงสีแดงและเขียว (ไม่มีแสงน้ำเงินให้สะท้อน) → เห็นเป็น <strong>สีดำ</strong></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 12. ถ้านำสารสีเหลืองมาผสมกับสารสีน้ำเงินเขียว แล้วฉายแสงสีแดงลงไปจะเห็นเป็นสีอะไร</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> จะมองเห็นเป็น <strong>สีดำ</strong><br />
+            <strong>อธิบาย:</strong> เมื่อผสมสารสีเหลือง (สะท้อนแดง+เขียว, ดูดกลืนน้ำเงิน) กับสารสีน้ำเงินเขียว
+            (สะท้อนเขียว+น้ำเงิน, ดูดกลืนแดง) จะได้ <strong>สารสีเขียว</strong> ซึ่งดูดกลืนแสงสีแดงและสีน้ำเงินไว้
+            ดังนั้นเมื่อฉายแสงสีแดงลงไป แสงสีแดงจะถูกดูดกลืนไว้ทั้งหมด ไม่มีการสะท้อนแสงใด ๆ ออกมา จึงเห็นเป็นสีดำ
+          </div>
+        </details>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 10: แบบทดสอบวัดความรู้ท้ายบทเรียน (2 ชุด × 10 ข้อ)
+           =============================================================== -->
+      <article id="module-quiz" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">การวัดและประเมินผล</span>
+            <h2 style="margin: 0.35rem 0 0;">แบบทดสอบวัดความรู้ท้ายบทเรียน (20 ข้อ)</h2>
+          </div>
+        </div>
+        <p>
+          เลือกชุดแบบทดสอบที่ต้องการ ระบบจะแสดงคำถาม <strong>ทีละ 1 ข้อต่อหน้าจอ</strong>
+          เมื่อกดส่งคำตอบจะแสดงเฉลยพร้อมคำอธิบายอย่างละเอียดทันที และสรุปผลคะแนนเมื่อทำครบทั้ง 10 ข้อ
+        </p>
+
+        <div class="quiz-shell" id="quiz-container">
+          <div class="quiz-tabs" role="tablist" aria-label="เลือกชุดแบบทดสอบ">
+            <button type="button" class="quiz-tab-btn active" id="tab-quiz-1" role="tab" aria-selected="true">
+              ชุดที่ 1: การมองเห็นสี นัยน์ตา การบอดสี และแผ่นกรองแสงสี
+              <small>10 ข้อ • การสะท้อน-ดูดกลืน เซลล์รูปแท่ง/กรวย กิจกรรม 6.1–6.2 และแผ่นกรองแสง</small>
+            </button>
+            <button type="button" class="quiz-tab-btn" id="tab-quiz-2" role="tab" aria-selected="false">
+              ชุดที่ 2: การผสมแสงสี การผสมสารสี วัตถุใต้แสงสี และการประยุกต์
+              <small>10 ข้อ • ระบบ RGB/CMY สีเติมเต็ม วัตถุภายใต้แสงสีต่าง ๆ และเทคโนโลยี RGB/CMYK</small>
+            </button>
+          </div>
+
+          <div id="quiz-stage">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-credit">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
+        <div class="footer-meta">สื่อการเรียนรู้รายวิชาวิทยาศาสตร์กายภาพ 2 ชั้นมัธยมศึกษาปีที่ 5 • บทที่ 6 เรื่อง
+          แสงสี</div>
+      </div>
+      <div class="footer-meta">
+        อ้างอิงเนื้อหาจากหนังสือเรียนรายวิชาพื้นฐานวิทยาศาสตร์ วิทยาศาสตร์กายภาพ เล่ม 2 (สสวท.)
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="กลับขึ้นด้านบน">↑</button>
+</body>
+
+</html>
