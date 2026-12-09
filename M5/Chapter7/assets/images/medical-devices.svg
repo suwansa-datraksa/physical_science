@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 555" role="img" aria-labelledby="medTitle medDesc">
+  <title id="medTitle">หลักการทำงานของอุปกรณ์ที่ใช้คลื่นแม่เหล็กไฟฟ้า</title>
+  <desc id="medDesc">แผนภาพแสดงการทำงานของเครื่องควบคุมระยะไกลอินฟราเรด เครื่องเอกซเรย์คอมพิวเตอร์ CT Scan และเครื่องสร้างภาพการสั่นพ้องแม่เหล็ก MRI</desc>
+  <defs>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrIR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrXray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="555" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="'Prompt', sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">
+    หลักการทำงานของอุปกรณ์ที่ใช้คลื่นแม่เหล็กไฟฟ้า (บทที่ 7.2)
+  </text>
+
+  <!-- Panel 1: Remote Control -->
+  <g transform="translate(24, 54)">
+    <rect width="932" height="148" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="1.4"/>
+    <text x="18" y="26" font-family="'Prompt', sans-serif" font-size="15" font-weight="700" fill="#c2410c">
+      1. เครื่องควบคุมระยะไกล (Remote Control) — ใช้รังสีอินฟราเรด (IR) หรือคลื่นวิทยุ
+    </text>
+
+    <rect x="20" y="44" width="115" height="64" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="77" y="71" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#0f172a">1. กดปุ่มคำสั่ง</text>
+    <text x="77" y="90" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="12" fill="#475569">บนตัวรีโมท</text>
+
+    <line x1="135" y1="76" x2="165" y2="76" stroke="#334155" stroke-width="2" marker-end="url(#arrDark)"/>
+
+    <rect x="168" y="44" width="150" height="64" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="243" y="68" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#0f172a">2. แผงวงจรอิเล็กทรอนิกส์</text>
+    <text x="243" y="88" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="12" fill="#475569">สร้างรหัสคำสั่ง → สัญญาณไฟฟ้า</text>
+
+    <line x1="318" y1="76" x2="348" y2="76" stroke="#334155" stroke-width="2" marker-end="url(#arrDark)"/>
+
+    <rect x="351" y="44" width="135" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="418" y="68" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#9a3412">3. ส่วนส่งสัญญาณ</text>
+    <text x="418" y="88" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="12" fill="#9a3412">ไดโอดเปล่งรังสี IR</text>
+
+    <path d="M 492 76 L 493.44 72.69 L 494.88 69.84 L 496.32 67.86 L 497.76 67.02 L 499.2 67.44 L 500.64 69.07 L 502.08 71.66 L 503.52 74.87 L 504.96 78.24 L 506.4 81.29 L 507.84 83.6 L 509.28 84.84 L 510.72 84.84 L 512.16 83.6 L 513.6 81.29 L 515.04 78.24 L 516.48 74.87 L 517.92 71.66 L 519.36 69.07 L 520.8 67.44 L 522.24 67.02 L 523.68 67.86 L 525.12 69.84 L 526.56 72.69 L 528 76 L 529.44 79.31 L 530.88 82.16 L 532.32 84.14 L 533.76 84.98 L 535.2 84.56 L 536.64 82.93 L 538.08 80.34 L 539.52 77.13 L 540.96 73.76 L 542.4 70.71 L 543.84 68.4 L 545.28 67.16 L 546.72 67.16 L 548.16 68.4 L 549.6 70.71 L 551.04 73.76 L 552.48 77.13 L 553.92 80.34 L 555.36 82.93 L 556.8 84.56 L 558.24 84.98 L 559.68 84.14 L 561.12 82.16 L 562.56 79.31 L 564 76" fill="none" stroke="#ea580c" stroke-width="2.4" marker-end="url(#arrIR)"/>
+    <text x="530" y="57" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11.5" font-weight="700" fill="#c2410c">รังสีอินฟราเรด</text>
+
+    <rect x="572" y="44" width="160" height="64" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="652" y="68" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#0369a1">4. ส่วนรับสัญญาณ TV</text>
+    <text x="652" y="88" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="12" fill="#0369a1">แปลง IR → สัญญาณไฟฟ้า</text>
+
+    <line x1="732" y1="76" x2="762" y2="76" stroke="#334155" stroke-width="2" marker-end="url(#arrDark)"/>
+
+    <rect x="765" y="44" width="146" height="64" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="838" y="68" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#0f172a">5. เครื่องใช้ไฟฟ้าทำงาน</text>
+    <text x="838" y="88" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="12" fill="#475569">ตามรหัสคำสั่งที่ได้รับ</text>
+
+    <text x="466" y="132" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="12.5" fill="#7c2d12">
+      หมายเหตุ: รีโมท TV ใช้รังสีอินฟราเรด (ต้องเล็งตรง ไม่มีสิ่งกีดขวาง) ส่วนเมาส์ไร้สาย/โดรน ใช้คลื่นวิทยุ (ทะลุสิ่งกีดขวางได้ดีกว่า)
+    </text>
+  </g>
+
+  <!-- Panel 2: CT Scan -->
+  <g transform="translate(24, 218)">
+    <rect width="456" height="316" rx="12" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.4"/>
+    <text x="18" y="28" font-family="'Prompt', sans-serif" font-size="15" font-weight="700" fill="#3730a3">
+      2. เครื่องถ่ายภาพเอกซเรย์คอมพิวเตอร์ (CT Scan)
+    </text>
+    <text x="18" y="48" font-family="'Sarabun', sans-serif" font-size="12.5" fill="#4338ca">
+      ใช้รังสีเอกซ์ (X-rays) ฉายรอบทิศทางสร้างภาพตัดขวาง 3 มิติ
+    </text>
+
+    <circle cx="152" cy="182" r="95" fill="#ffffff" stroke="#6366f1" stroke-width="4"/>
+    <circle cx="152" cy="182" r="64" fill="#e0e7ff" stroke="#818cf8" stroke-width="2" stroke-dasharray="5,3"/>
+
+    <path d="M 84 129 A 84 84 0 0 1 217 129" fill="none" stroke="#4f46e5" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrXray)"/>
+    <text x="152" y="102" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11.5" font-weight="700" fill="#3730a3">หมุนรอบตัวผู้ป่วย 360°</text>
+
+    <rect x="130" y="109" width="44" height="22" rx="4" fill="#4f46e5"/>
+    <text x="152" y="124" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">X-Ray</text>
+
+    <polygon points="152,131 110,243 194,243" fill="#6366f1" opacity="0.22"/>
+    <line x1="152" y1="131" x2="152" y2="243" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+    <ellipse cx="152" cy="183" rx="34" ry="24" fill="#fde68a" stroke="#d97706" stroke-width="1.8"/>
+    <circle cx="142" cy="181" r="7" fill="#fca5a5"/>
+    <circle cx="162" cy="181" r="7" fill="#fca5a5"/>
+    <text x="152" y="200" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#78350f">อวัยวะผู้ป่วย</text>
+
+    <path d="M 104 241 Q 152 257 200 241" fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round"/>
+    <text x="152" y="271" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">อุปกรณ์ตรวจวัดรังสีเอกซ์</text>
+
+    <g transform="translate(268, 72)">
+      <rect width="174" height="224" rx="8" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.2"/>
+      <text x="12" y="24" font-family="'Prompt', sans-serif" font-size="12.5" font-weight="700" fill="#3730a3">กระบวนการทำงาน</text>
+      <text x="12" y="48" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">1. แหล่งกำเนิดหมุนรอบ</text>
+      <text x="22" y="65" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">ตัวผู้ป่วยพร้อมฉายรังสี</text>
+      <text x="12" y="90" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">2. ตัวตรวจวัดด้านตรงข้าม</text>
+      <text x="22" y="107" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">รับภาพหลายสิบมุม</text>
+      <text x="12" y="132" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">3. คอมพิวเตอร์ประมวลผล</text>
+      <text x="22" y="149" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">สร้างภาพ 3 มิติ (มีมิติลึก)</text>
+      <rect x="8" y="168" width="158" height="44" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+      <text x="87" y="187" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">ปริมาณรังสีสูงกว่า X-ray</text>
+      <text x="87" y="203" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">ทั่วไป 20 - 100 เท่า</text>
+    </g>
+  </g>
+
+  <!-- Panel 3: MRI -->
+  <g transform="translate(500, 218)">
+    <rect width="456" height="316" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+    <text x="18" y="28" font-family="'Prompt', sans-serif" font-size="15" font-weight="700" fill="#065f46">
+      3. เครื่องถ่ายภาพการสั่นพ้องแม่เหล็ก (MRI)
+    </text>
+    <text x="18" y="48" font-family="'Sarabun', sans-serif" font-size="12.5" fill="#047857">
+      ใช้สนามแม่เหล็กความเข้มสูง + คลื่นวิทยุ (ปลอดภัยกว่า ไม่ใช้รังสีพลังงานสูง)
+    </text>
+
+    <rect x="20" y="72" width="234" height="224" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+    <rect x="34" y="84" width="206" height="28" rx="5" fill="#047857"/>
+    <text x="126" y="102" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="11" font-weight="700" fill="#ffffff">แม่เหล็กสร้างสนามแม่เหล็กสูง (</text>
+    <g transform="translate(214, 102)">
+    <path d="M -5.4 -10.2 L 5.4 -10.2 L 1.4 -14.2" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="0" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="12" font-weight="700" font-style="italic" fill="#ffffff">B<tspan dy="4" font-size="8.16" font-style="normal">0</tspan></text>
+  </g>
+    <text x="226" y="102" font-family="'Prompt', sans-serif" font-size="11" font-weight="700" fill="#ffffff">)</text>
+
+    <rect x="34" y="256" width="206" height="26" rx="5" fill="#047857"/>
+    <text x="137" y="273" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="11" font-weight="700" fill="#ffffff">สแกนเนอร์ตรวจวัดคลื่นวิทยุที่คายออกมา</text>
+
+    <rect x="42" y="118" width="190" height="18" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="137" y="131" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">เครื่องกำเนิดคลื่นวิทยุ (ความถี่สั่นพ้อง)</text>
+
+    <rect x="42" y="144" width="190" height="104" rx="8" fill="#f0fdf4" stroke="#a7f3d0"/>
+    <text x="137" y="162" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11.5" font-weight="700" fill="#065f46">นิวเคลียสไฮโดรเจน (H<tspan dy="-4" font-size="8.5">+</tspan><tspan dy="4">) ในน้ำและไขมัน</tspan></text>
+
+    <g transform="translate(72, 202)">
+      <circle cx="0" cy="0" r="11" fill="#10b981"/>
+      <text x="0" y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">H<tspan dy="-3" font-size="7.5">+</tspan></text>
+      <line x1="0" y1="-23" x2="0" y2="-13" stroke="#047857" stroke-width="2"/>
+      <polygon points="0,-25 -4,-18 4,-18" fill="#047857"/>
+    </g>
+    <g transform="translate(137, 202)">
+      <circle cx="0" cy="0" r="11" fill="#2563eb"/>
+      <text x="0" y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">H<tspan dy="-3" font-size="7.5">+</tspan></text>
+      <path d="M 15 -6 Q 23 -14 31 -6" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+      <text x="0" y="28" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="10.5" fill="#1d4ed8">สั่นพ้อง (Resonance)</text>
+    </g>
+    <g transform="translate(202, 202)">
+      <circle cx="0" cy="0" r="11" fill="#f59e0b"/>
+      <text x="0" y="4" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">H<tspan dy="-3" font-size="7.5">+</tspan></text>
+      <path d="M -8 15 Q 0 23 8 15" fill="none" stroke="#d97706" stroke-width="1.8"/>
+    </g>
+
+    <g transform="translate(266, 72)">
+      <rect width="176" height="224" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+      <text x="12" y="24" font-family="'Prompt', sans-serif" font-size="12.5" font-weight="700" fill="#065f46">กระบวนการทำงาน</text>
+      <text x="12" y="46" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">1. สนามแม่เหล็กจัดเรียง</text>
+      <text x="22" y="63" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">นิวเคลียส H<tspan dy="-3" font-size="9">+</tspan><tspan dy="3"> ในเซลล์</tspan></text>
+      <text x="12" y="86" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">2. ส่งคลื่นวิทยุความถี่</text>
+      <text x="22" y="103" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">สั่นพ้องกระตุ้น H<tspan dy="-3" font-size="9">+</tspan></text>
+      <text x="12" y="126" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">3. หยุดส่งคลื่น → H<tspan dy="-3" font-size="9">+</tspan><tspan dy="3"> คลาย</tspan></text>
+      <text x="22" y="143" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">ตัวและปล่อยคลื่นวิทยุ</text>
+      <text x="12" y="166" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">4. สแกนเนอร์รับสัญญาณ</text>
+      <text x="22" y="183" font-family="'Sarabun', sans-serif" font-size="12" fill="#1e293b">สร้างภาพสมอง/เนื้อเยื่อ</text>
+      <rect x="8" y="194" width="160" height="22" rx="5" fill="#d1fae5"/>
+      <text x="88" y="209" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11" font-weight="700" fill="#065f46">ไม่ทำลายเซลล์ ปลอดภัยสูง</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" role="img" aria-labelledby="fiberTitle fiberDesc">
+  <title id="fiberTitle">หลักการสะท้อนกลับหมดในเส้นใยนำแสง</title>
+  <desc id="fiberDesc">แผนภาพภาคตัดขวางของเส้นใยนำแสง แสดงแกนกลาง แคลดดิง เส้นแนวฉาก มุมตกกระทบมากกว่ามุมวิกฤต และการสะท้อนกลับหมด</desc>
+  <defs>
+    <marker id="arrLight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrLeak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="50%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="980" height="460" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="'Prompt', sans-serif" font-size="18" font-weight="700" fill="#0f172a">
+    การสื่อสารด้วยแสงผ่านเส้นใยนำแสง (Fiber Optic) และหลักการสะท้อนกลับหมด
+  </text>
+  <text x="28" y="58" font-family="'Sarabun', sans-serif" font-size="13.5" fill="#475569">
+    แสงหรือรังสีอินฟราเรดเดินทางภายในแกนกลาง (Core) ด้วยมุมตกกระทบที่มากกว่ามุมวิกฤต (θ<tspan dy="3" font-size="10">i</tspan><tspan dy="-3"> &gt; θ</tspan><tspan dy="3" font-size="10">c</tspan><tspan dy="-3">) ทำให้สะท้อนกลับหมดตลอดสาย</tspan>
+  </text>
+
+  <!-- Clear label badges ABOVE the cable (no dark-on-dark!) -->
+  <rect x="168" y="74" width="144" height="26" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="240" y="92" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="12" font-weight="700" fill="#0f172a">เส้นแนวฉาก (Normal)</text>
+  <line x1="240" y1="100" x2="240" y2="128" stroke="#475569" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+  <rect x="498" y="74" width="170" height="26" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="583" y="92" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="12" font-weight="700" fill="#b91c1c">การสะท้อนกลับหมด (TIR)</text>
+  <line x1="583" y1="100" x2="583" y2="128" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+  <!-- Outer Jacket (x=118..700, w=582) -->
+  <rect x="118" y="112" width="582" height="214" rx="8" fill="#334155"/>
+  <!-- Cladding (n2) -->
+  <rect x="118" y="132" width="582" height="174" fill="#bae6fd" stroke="#0284c7" stroke-width="1"/>
+  <!-- Core (n1 > n2) -->
+  <rect x="118" y="174" width="582" height="90" fill="url(#coreGrad)" stroke="#0369a1" stroke-width="1.5"/>
+
+  <!-- Right-side Labels inside 980px width with comfortable margins -->
+  <g transform="translate(718, 120)">
+    <line x1="-18" y1="4" x2="-4" y2="4" stroke="#334155" stroke-width="1.5"/>
+    <text x="4" y="8" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#334155">เปลือกหุ้มป้องกัน</text>
+    <text x="4" y="25" font-family="'Sarabun', sans-serif" font-size="12" fill="#64748b">(Protective Jacket)</text>
+
+    <line x1="-18" y1="54" x2="-4" y2="54" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="4" y="54" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#0369a1">ชั้นหุ้ม / แคลดดิง (Cladding)</text>
+    <text x="4" y="72" font-family="'Sarabun', sans-serif" font-size="12.5" fill="#0284c7">ดัชนีหักเห n<tspan dy="3" font-size="9.5">2</tspan></text>
+
+    <line x1="-18" y1="104" x2="-4" y2="104" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="4" y="102" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#0f172a">แกนกลาง / คอร์ (Core)</text>
+    <text x="4" y="120" font-family="'Sarabun', sans-serif" font-size="12.5" fill="#334155">ดัชนีหักเห n<tspan dy="3" font-size="9.5">1</tspan><tspan dy="-3"> (โดย n</tspan><tspan dy="3" font-size="9.5">1</tspan><tspan dy="-3"> &gt; n</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">)</tspan></text>
+  </g>
+
+  <!-- Light Source -->
+  <rect x="24" y="201" width="76" height="36" rx="6" fill="#dc2626"/>
+  <text x="62" y="224" text-anchor="middle" font-family="'Prompt', sans-serif" font-size="12" font-weight="700" fill="#ffffff">Laser / LED</text>
+
+  <!-- Light Ray Path inside Core: Bounce 1 (240, 174), Bounce 2 (412, 264), Bounce 3 (583, 174), Exit (692, 231) -->
+  <line x1="100" y1="219" x2="118" y2="219" stroke="#dc2626" stroke-width="3"/>
+  <polyline points="118,219 240,174 412,264 583,174 690,230" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrLight)"/>
+
+  <!-- Normal 1 at (240, 174) -->
+  <line x1="240" y1="138" x2="240" y2="245" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polyline points="240,184 250,184 250,174" fill="none" stroke="#0f172a" stroke-width="1.1"/>
+  <path d="M 215 183 A 27 27 0 0 0 240 201" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <path d="M 240 201 A 27 27 0 0 0 264 186" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="218" y="214" text-anchor="end" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#dc2626">θ<tspan dy="3" font-size="10">i</tspan></text>
+  <text x="262" y="214" font-family="'Prompt', sans-serif" font-size="13" font-weight="700" fill="#0284c7">θ<tspan dy="3" font-size="10">r</tspan><tspan dy="-3"> = θ</tspan><tspan dy="3" font-size="10">i</tspan></text>
+
+  <!-- Normal 2 at (412, 264) -->
+  <line x1="412" y1="196" x2="412" y2="296" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polyline points="412,254 422,254 422,264" fill="none" stroke="#0f172a" stroke-width="1.1"/>
+  <path d="M 388 252 A 27 27 0 0 1 412 237" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <path d="M 412 237 A 27 27 0 0 1 436 252" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="394" y="232" text-anchor="end" font-family="'Prompt', sans-serif" font-size="12.5" font-weight="700" fill="#dc2626">θ<tspan dy="3" font-size="9.5">i</tspan><tspan dy="-3"> &gt; θ</tspan><tspan dy="3" font-size="9.5">c</tspan></text>
+  <text x="430" y="232" font-family="'Prompt', sans-serif" font-size="12.5" font-weight="700" fill="#0284c7">θ<tspan dy="3" font-size="9.5">r</tspan></text>
+
+  <!-- Normal 3 at (583, 174) -->
+  <line x1="583" y1="138" x2="583" y2="236" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polyline points="583,184 593,184 593,174" fill="none" stroke="#0f172a" stroke-width="1.1"/>
+
+  <!-- Comparison escaping ray (placed cleanly in open middle region without touching labels) -->
+  <line x1="472" y1="232" x2="494" y2="174" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="494" y1="174" x2="528" y2="144" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arrLeak)"/>
+  <rect x="444" y="138" width="132" height="22" rx="4" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="510" y="153" text-anchor="middle" font-family="'Sarabun', sans-serif" font-size="11" fill="#475569">หาก θ<tspan dy="2" font-size="8.5">i</tspan><tspan dy="-2"> &lt; θ</tspan><tspan dy="2" font-size="8.5">c</tspan><tspan dy="-2"> แสงหักเหออก</tspan></text>
+
+  <!-- Bottom Formula & Conditions Box -->
+  <g transform="translate(28, 354)">
+    <rect width="924" height="84" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <text x="20" y="29" font-family="'Prompt', sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">
+      เงื่อนไขการเกิดการสะท้อนกลับหมด (Total Internal Reflection):
+    </text>
+    <text x="20" y="58" font-family="'Sarabun', sans-serif" font-size="14" fill="#1e293b">
+      1) ดัชนีหักเหของแกนกลางต้องมากกว่าชั้นหุ้ม (n<tspan dy="3" font-size="10.5">1</tspan><tspan dy="-3"> &gt; n</tspan><tspan dy="3" font-size="10.5">2</tspan><tspan dy="-3">)   •   2) มุมตกกระทบวัดจากเส้นแนวฉากต้องมากกว่ามุมวิกฤต (θ</tspan><tspan dy="3" font-size="10.5">i</tspan><tspan dy="-3"> &gt; θ</tspan><tspan dy="3" font-size="10.5">c</tspan><tspan dy="-3"> โดย sin θ</tspan><tspan dy="3" font-size="10.5">c</tspan><tspan dy="-3"> = n</tspan><tspan dy="3" font-size="10.5">2</tspan><tspan dy="-3"> / n</tspan><tspan dy="3" font-size="10.5">1</tspan><tspan dy="-3">)</tspan>
+    </text>
+  </g>
+</svg>
