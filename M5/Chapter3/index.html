@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>บทที่ 3 พลังงาน | วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 (ฟิสิกส์)</title>
+  
+  <!-- Google Fonts: Prompt (Headings), Sarabun (Body), JetBrains Mono (Code/Numbers) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Prompt:wght@400;500;600;700;800&family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- KaTeX for High-Fidelity Scientific Math & Chemistry CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="reading-progress"></div>
+
+  <!-- Main Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <span>⚡ วิทย์กายภาพ 2</span>
+        <span class="brand-badge">บทที่ 3 พลังงาน</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="เปิดเมนูนำทาง">☰</button>
+
+      <ul class="nav-links">
+        <li><a href="#overview" class="nav-link active">ภาพรวมบทเรียน</a></li>
+        <li><a href="#solar-cell" class="nav-link">3.1 เซลล์สุริยะ</a></li>
+        <li><a href="#nuclear" class="nav-link">3.2 พลังงานนิวเคลียร์</a></li>
+        <li><a href="#energy-tech" class="nav-link">3.3 เทคโนโลยีพลังงาน</a></li>
+        <li><a href="#summary" class="nav-link">3.4 สรุปบทเรียน</a></li>
+        <li><a href="#quiz-zone" class="nav-link nav-cta">แบบทดสอบท้ายบท (20 ข้อ)</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="overview">
+    <div class="hero-container">
+      <div class="hero-meta">
+        <span>หลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน • กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</span>
+      </div>
+      <h1 class="hero-title">วิทยาศาสตร์กายภาพ เล่ม 2 : บทที่ 3 พลังงาน</h1>
+      <p class="hero-subtitle">
+        เรียนรู้ฟิสิกส์ว่าด้วยการเปลี่ยนรูปพลังงานทดแทน เซลล์สุริยะและรอยต่อ p-n, ปฏิกิริยานิวเคลียร์ฟิชชันและฟิวชัน, มวลพร่องตามสมการของไอน์สไตน์ ตลอดจนเทคโนโลยีพลังงานในชีวิตประจำวัน ผ่านสื่อการสอนแบบปฏิสัมพันธ์และแบบจำลองฟิสิกส์เสมือนจริง
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-num">3.1</div>
+          <div class="stat-label">เซลล์สุริยะ &amp; รอยต่อ p-n</div>
+        </div>
+        <div class="stat-card orange">
+          <div class="stat-num">3.2</div>
+          <div class="stat-label">นิวเคลียร์ฟิชชัน &amp; ฟิวชัน</div>
+        </div>
+        <div class="stat-card green">
+          <div class="stat-num">3.3</div>
+          <div class="stat-label">แบตเตอรี่ &amp; เซลล์เชื้อเพลิง</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <main class="main-wrapper">
+
+    <!-- ====================================================================
+         MODULE 3.1: เซลล์สุริยะ (Solar Cells)
+         ==================================================================== -->
+    <section class="module-section" id="solar-cell">
+      <header class="module-header">
+        <span class="module-badge">หัวข้อที่ 3.1</span>
+        <h2 class="module-title">เซลล์สุริยะ (Solar Cells)</h2>
+        <p class="module-desc">หลักการเปลี่ยนพลังงานแสงอาทิตย์เป็นพลังงานไฟฟ้า โครงสร้างสารกึ่งตัวนำ และการประยุกต์ใช้งานในชีวิตประจำวัน</p>
+      </header>
+
+      <div class="topic-block">
+        <h3 class="topic-title">3.1.1 เซลล์สุริยะเปลี่ยนพลังงานแสงอาทิตย์เป็นพลังงานไฟฟ้าได้อย่างไร</h3>
+        <p>
+          <strong>เซลล์สุริยะ (Solar cell)</strong> หรือ <strong>เซลล์โฟโตโวลตาอิก (Photovoltaic cell หรือ PV cell)</strong> คืออุปกรณ์สารกึ่งตัวนำที่ทำหน้าที่เปลี่ยน <em>พลังงานแสงอาทิตย์</em> ให้เป็น <em>พลังงานไฟฟ้ากระแสตรง (DC)</em> โดยตรงผ่าน <strong>ปรากฏการณ์โฟโตโวลตาอิก (Photovoltaic effect)</strong>
+        </p>
+        
+        <p>
+          โครงสร้างพื้นฐานของเซลล์สุริยะส่วนใหญ่ทำจากธาตุซิลิคอน (Silicon: $\text{Si}$) ซึ่งเป็นสารกึ่งตัวนำ โดยนำมาประกบกัน 2 ชั้นที่มีสมบัติทางไฟฟ้าต่างกัน ได้แก่:
+        </p>
+        <ul>
+          <li><strong>สารกึ่งตัวนำชนิด n (n-type semiconductor):</strong> เกิดจากการโดป (Doping) ซิลิคอนด้วยธาตุหมู่ V (เช่น ฟอสฟอรัส: $\text{P}$) ทำให้อะตอมซิลิคอนมีอิเล็กตรอนวาเลนซ์เกินมา 1 ตัว กลายเป็น <strong>อิเล็กตรอนอิสระ (Free electrons)</strong> ซึ่งทำหน้าที่เป็นพาหะส่วนใหญ่ (Majority carriers) ที่มีประจุลบ</li>
+          <li><strong>สารกึ่งตัวนำชนิด p (p-type semiconductor):</strong> เกิดจากการโดปซิลิคอนด้วยธาตุหมู่ III (เช่น โบรอน: $\text{B}$) ซึ่งมีอิเล็กตรอนวาเลนซ์เพียง 3 ตัว ทำให้เกิดที่ว่างของพันธะโควาเลนต์ เรียกว่า <strong>โฮล (Holes: $\text{h}^+$)</strong> ทำหน้าที่เป็นพาหะส่วนใหญ่ที่มีพฤติกรรมเสมือนประจุบวก</li>
+        </ul>
+
+        <p>
+          เมื่อนำสารกึ่งตัวนำชนิด p และชนิด n มาประกบชิดกัน จะเกิดบริเวณรอยต่อที่เรียกว่า <strong>รอยต่อ p-n (p-n junction)</strong> อิเล็กตรอนอิสระจากชั้น n จะแพร่ (Diffuse) ข้ามรอยต่อเข้าไปจับคู่กับโฮลในชั้น p ส่งผลให้อะตอมผู้ให้ (Donor ions) ที่ชั้น n กลายเป็นไอออนบวกตรึงแน่น และอะตอมผู้รับ (Acceptor ions) ที่ชั้น p กลายเป็นไอออนลบตรึงแน่น เกิดเป็นบริเวณที่ปราศจากพาหะอิสระ เรียกว่า <strong>บริเวณปลอดพาหะ (Depletion region)</strong>
+        </p>
+
+        <!-- Vector Rule Strict Compliance -->
+        <div class="callout tip">
+          <div class="callout-title">กลไกสนามไฟฟ้าภายใน $\overset{\rightharpoonup}{E}_{\text{internal}}$ บริเวณรอยต่อ p-n</div>
+          <p>
+            การสะสมของประจุไอออนบวกในชั้น n และไอออนลบในชั้น p ที่บริเวณรอยต่อ ก่อให้เกิด <strong>สนามไฟฟ้าภายใน</strong> ซึ่งเป็นปริมาณเวกเตอร์ มีทิศทางชี้จากชั้น n ไปยังชั้น p ดังเขียนแทนด้วยสัญลักษณ์เวกเตอร์:
+          </p>
+          <div class="formula-display">
+            $$ \overset{\rightharpoonup}{E}_{\text{internal}} \quad (\text{ทิศทางชี้จากชั้น n สู่ชั้น p}) $$
+          </div>
+          <p>
+            เมื่ออนุภาคที่มีประจุ $q$ อยู่ในสนามไฟฟ้านี้ จะได้รับแรงทางไฟฟ้ากระทำตามสมการเวกเตอร์:
+          </p>
+          <div class="formula-display">
+            $$ \overset{\rightharpoonup}{F} = q \overset{\rightharpoonup}{E}_{\text{internal}} $$
+          </div>
+
+          <!-- Diagram: Internal Electric Field Mechanism inside Green Box -->
+          <div class="diagram-card" style="margin: 1.5rem 0 0.5rem; background: #ffffff; border: 1.5px solid #86efac; box-shadow: 0 2px 6px rgba(22, 163, 74, 0.1);">
+            <img src="assets/images/pn-junction-internal-field.svg" alt="กลไกการเกิดสนามไฟฟ้าภายในบริเวณรอยต่อ p-n">
+            <div class="diagram-caption" style="color: #15803d; font-size: 0.95rem;">
+              แผนภาพแสดงกลไกการเกิดสนามไฟฟ้าภายใน $\overset{\rightharpoonup}{E}_{\text{internal}}$ ที่รอยต่อ p-n และทิศทางแรงไฟฟ้า $\overset{\rightharpoonup}{F} = q\overset{\rightharpoonup}{E}_{\text{internal}}$ ที่ผลักอิเล็กตรอน (e⁻) สู่ชั้น n และผลักโฮล (h⁺) สู่ชั้น p
+            </div>
+          </div>
+        </div>
+
+        <!-- Formula Table -->
+        <div class="formula-box">
+          <div class="formula-display">
+            $$ \overset{\rightharpoonup}{F} = q \overset{\rightharpoonup}{E} $$
+          </div>
+          <table class="var-table">
+            <thead>
+              <tr>
+                <th>สัญลักษณ์</th>
+                <th>ความหมายทางฟิสิกส์</th>
+                <th>หน่วยในระบบเอสไอ (SI Unit)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>$\overset{\rightharpoonup}{F}$</td>
+                <td>เวกเตอร์แรงไฟฟ้าที่กระทำต่ออนุภาคพาหะประจุ</td>
+                <td>นิวตัน ($\text{N}$)</td>
+              </tr>
+              <tr>
+                <td>$q$</td>
+                <td>ปริมาณประจุไฟฟ้าของอนุภาค (อิเล็กตรอน $q = -e = -1.6 \times 10^{-19}\text{ C}$, โฮล $q = +e$)</td>
+                <td>คูลอมบ์ ($\text{C}$)</td>
+              </tr>
+              <tr>
+                <td>$\overset{\rightharpoonup}{E}$</td>
+                <td>เวกเตอร์สนามไฟฟ้าภายในบริเวณรอยต่อปลอดพาหะ</td>
+                <td>นิวตันต่อคูลอมบ์ ($\text{N/C}$) หรือ โวลต์ต่อเมตร ($\text{V/m}$)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          เมื่อมีแสงอาทิตย์ที่มีพลังงานโฟตอน ($h\nu$) ตกกระทบเซลล์สุริยะ โฟตอนจะถ่ายโอนพลังงานให้อิเล็กตรอนในแถบวาเลนซ์หลุดข้ามแถบพลังงานต้องห้าม (Bandgap: $E_g \approx 1.1\text{ eV}$ ในซิลิคอน) กลายเป็น <em>คู่อิเล็กตรอน-โฮล (Electron-hole pair)</em> ในบริเวณรอยต่อ:
+        </p>
+        <ol>
+          <li>สนามไฟฟ้า $\overset{\rightharpoonup}{E}_{\text{internal}}$ จะส่งแรง $\overset{\rightharpoonup}{F}$ ผลักอิเล็กตรอน (ประจุลบ) ให้เคลื่อนที่ไปสะสมตัวที่ <strong>ชั้น n</strong></li>
+          <li>สนามไฟฟ้า $\overset{\rightharpoonup}{E}_{\text{internal}}$ จะส่งแรงผลักโฮล (ประจุบวกสมมติ) ให้เคลื่อนที่ไปสะสมตัวที่ <strong>ชั้น p</strong></li>
+          <li>ความต่างศักย์ไฟฟ้า (Voltage) จึงเกิดขึ้นระหว่างขั้วไฟฟ้าทั้งสอง (ชั้น n เป็นขั้วลบ และชั้น p เป็นขั้วบวก)</li>
+          <li>เมื่อต่อสายไฟและโหลด (เครื่องใช้ไฟฟ้า) ครบวงจรภายนอก อิเล็กตรอนจะไหลออกจากขั้วลบ (ชั้น n) ผ่านเครื่องใช้ไฟฟ้าไปยังขั้วบวก (ชั้น p) เกิดเป็น <strong>กระแสไฟฟ้า</strong> ถ่ายโอนพลังงานให้เครื่องใช้ไฟฟ้าทำงานได้ทันที</li>
+        </ol>
+
+        <!-- Diagram 1 -->
+        <div class="diagram-card">
+          <img src="assets/images/solar-cell-structure.svg" alt="ผังโครงสร้างและการทำงานของเซลล์สุริยะรอยต่อ p-n">
+          <div class="diagram-caption">รูป 3.1: แผนภาพแสดงโครงสร้าง รอยต่อ p-n สนามไฟฟ้าภายใน $\overset{\rightharpoonup}{E}_{\text{internal}}$ และทิศทางการเคลื่อนที่ของอิเล็กตรอนในวงจรภายนอก</div>
+        </div>
+
+        <!-- Solar Cell Efficiency Formula -->
+        <div class="formula-box">
+          <h4 style="font-family: var(--font-heading); margin-bottom: 0.5rem; color: var(--primary-dark);">การคำนวณประสิทธิภาพของเซลล์สุริยะ (Solar Cell Efficiency)</h4>
+          <p>ประสิทธิภาพของเซลล์สุริยะคืออัตราส่วนระหว่างพลังงานไฟฟ้า (หรือกำลังไฟฟ้า) ที่ได้จากเซลล์สุริยะ กับพลังงานแสงอาทิตย์ทั้งหมดที่ตกกระทบผิวเซลล์สุริยะ:</p>
+          <div class="formula-display">
+            $$ \text{ประสิทธิภาพของเซลล์สุริยะ} = \frac{P_{\text{out}}}{P_{\text{in}}} \times 100\% = \frac{E_{\text{elec}}}{E_{\text{solar}}} \times 100\% $$
+          </div>
+          <table class="var-table">
+            <thead>
+              <tr>
+                <th>ตัวแปร</th>
+                <th>นิยามความหมาย</th>
+                <th>หน่วยในระบบเอสไอ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>$P_{\text{out}}$</td>
+                <td>กำลังไฟฟ้าที่เซลล์สุริยะผลิตได้ ($P = VI$)</td>
+                <td>วัตต์ ($\text{W}$) หรือ จูลต่อวินาที ($\text{J/s}$)</td>
+              </tr>
+              <tr>
+                <td>$P_{\text{in}}$</td>
+                <td>กำลังของแสงอาทิตย์ทั้งหมดที่ตกกระทบผิวหน้าเซลล์สุริยะ ($P_{\text{in}} = I_{\text{solar}} \times A$)</td>
+                <td>วัตต์ ($\text{W}$)</td>
+              </tr>
+              <tr>
+                <td>$I_{\text{solar}}$</td>
+                <td>ความเข้มแสงอาทิตย์ (Irradiance) ที่ตกกระทบพื้นผิว (ค่ามาตรฐานการทดสอบ STC คือ $1,000\text{ W/m}^2$)</td>
+                <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
+              </tr>
+              <tr>
+                <td>$A$</td>
+                <td>พื้นที่ผิวรับแสงของเซลล์สุริยะ</td>
+                <td>ตารางเมตร ($\text{m}^2$)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Simulator 1: Solar Cell p-n Junction -->
+      <div class="simulator-wrapper">
+        <div class="simulator-header">
+          <div class="simulator-title">
+            <span>🔬 แบบจำลองการทำงานของเซลล์สุริยะ (Solar Cell p-n Junction Simulator)</span>
+            <span class="sim-badge">Interactive Canvas</span>
+          </div>
+          <div class="btn-row">
+            <button id="solar-btn-play" class="control-btn btn-primary">หยุดชั่วคราว (Pause)</button>
+            <button id="solar-btn-reset" class="control-btn btn-secondary">รีเซ็ต (Reset)</button>
+          </div>
+        </div>
+
+        <div class="canvas-container">
+          <canvas id="solar-canvas"></canvas>
+        </div>
+
+        <div class="sim-controls-panel">
+          <div class="control-group">
+            <div class="control-label">
+              <span>ความเข้มแสงอาทิตย์ (Light Intensity):</span>
+              <span id="solar-intensity-val">75%</span>
+            </div>
+            <input type="range" id="solar-intensity" class="control-slider" min="0" max="100" value="75">
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <span>สเปกตรัมแสง / ความยาวคลื่น (Wavelength):</span>
+            </div>
+            <select id="solar-wavelength" class="control-select">
+              <option value="green" selected>แสงสีเขียว (Green 532 nm: ปานกลาง)</option>
+              <option value="blue">แสงสีน้ำเงิน (Blue 450 nm: พลังงานสูง)</option>
+              <option value="uv">รังสีอัลตราไวโอเลต (UV 365 nm: สูงมาก)</option>
+              <option value="red">แสงสีแดง (Red 650 nm: พลังงานต่ำ)</option>
+              <option value="ir">รังสีอินฟราเรด (IR: ต่ำกว่าแถบพลังงาน)</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label">
+              <span>ความต้านทานโหลดภายนอก (Load Resistance R):</span>
+              <span id="solar-resistance-val">10 Ω</span>
+            </div>
+            <input type="range" id="solar-resistance" class="control-slider" min="1" max="100" value="10">
+          </div>
+
+          <div class="control-group" style="justify-content: center;">
+            <label style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600; cursor: pointer; color: #334155;">
+              <input type="checkbox" id="solar-toggle-vectors" checked>
+              แสดงเวกเตอร์สนามไฟฟ้าภายใน $\overset{\rightharpoonup}{E}_{\text{internal}}$
+            </label>
+          </div>
+        </div>
+
+        <div class="sim-readout-grid">
+          <div class="readout-card">
+            <div class="readout-val" id="solar-out-voltage">0.48 V</div>
+            <div class="readout-lbl">แรงดันไฟฟ้าตกคร่อมโหลด (V)</div>
+          </div>
+          <div class="readout-card">
+            <div class="readout-val" id="solar-out-current">48 mA</div>
+            <div class="readout-lbl">กระแสไฟฟ้าในวงจร (I)</div>
+          </div>
+          <div class="readout-card">
+            <div class="readout-val" id="solar-out-power">23.0 mW</div>
+            <div class="readout-lbl">กำลังไฟฟ้าขาออก (P)</div>
+          </div>
+          <div class="readout-card">
+            <div class="readout-val" id="solar-out-eff">18.4%</div>
+            <div class="readout-lbl">ประสิทธิภาพเชิงแสง (Efficiency)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.1.2 การนำเซลล์สุริยะมาใช้งานในชีวิตประจำวัน -->
+      <div class="topic-block">
+        <h3 class="topic-title">3.1.2 การนำเซลล์สุริยะมาใช้งานในชีวิตประจำวัน</h3>
+        <p>
+          เซลล์สุริยะเพียงเซลล์เดียวให้แรงดันไฟฟ้าต่ำมาก (ประมาณ $0.5 - 0.6\text{ V}$) ซึ่งไม่เพียงพอสำหรับการใช้งานกับเครื่องใช้ไฟฟ้าส่วนใหญ่ ในทางปฏิบัติจึงต้องมีการนำมาประกอบรวมกันเป็นลำดับขั้น:
+        </p>
+        <ul>
+          <li><strong>มอดูลเซลล์สุริยะ (Solar Module หรือ PV Module):</strong> การนำเซลล์สุริยะหลายเซลล์มาต่ออนุกรมและขนานกันเพื่อเพิ่มแรงดันและกระแสไฟฟ้า แล้วห่อหุ้มด้วยกระจกนิรภัยและกรอบอะลูมิเนียมกันน้ำ</li>
+          <li><strong>แผงเซลล์สุริยะ (Solar Panel):</strong> หรือ โซลาร์อาร์เรย์ (Solar Array) คือการนำมอดูลหลายมอดูลมาต่อพ่วงเข้าด้วยกันเพื่อให้ได้กำลังไฟฟ้าสูงตามที่ระบบต้องการ (เช่น ระดับกิโลวัตต์ หรือ เมกะวัตต์)</li>
+        </ul>
+
+        <div class="callout warning">
+          <div class="callout-title">อุปกรณ์ประกอบระบบที่จำเป็น (Balance of System)</div>
+          <p>
+            เนื่องจากไฟฟ้าที่ได้จากเซลล์สุริยะเป็น <strong>ไฟฟ้ากระแสตรง (DC)</strong> และแสงแดดมีความไม่แน่นอนตามสภาพอากาศและกลางคืน การนำไปใช้กับบ้านเรือนจึงต้องมีอุปกรณ์เสริมสำคัญ:
+          </p>
+          <ol>
+            <li><strong>อินเวอร์เตอร์ (Inverter หรือ เครื่องแปลงกระแสไฟฟ้า):</strong> แปลงไฟฟ้ากระแสตรง (DC) จากแผงเซลล์สุริยะให้เป็นไฟฟ้ากระแสสลับ (AC, 220V 50Hz) เพื่อใช้กับเครื่องใช้ไฟฟ้ามาตรฐานในบ้าน</li>
+            <li><strong>แบตเตอรี่ (Battery):</strong> ทำหน้าที่กักเก็บพลังงานไฟฟ้าส่วนเกินที่ผลิตได้ในเวลากลางวันเพื่อนำมาจ่ายโหลดในเวลากลางคืนหรือวันที่ฝนตกมืดครึ้ม</li>
+            <li><strong>เครื่องควบคุมการประจุ (Charge Controller):</strong> ควบคุมแรงดันและกระแสไฟฟ้าจากแผงก่อนเข้าสู่แบตเตอรี่ ป้องกันการชาร์จไฟเกิน (Overcharging) และการคายประจุลึกเกินไป (Over-discharging) ซึ่งจะช่วยยืดอายุการใช้งานของแบตเตอรี่</li>
+          </ol>
+        </div>
+
+        <p>
+          รูปแบบการติดตั้งระบบพลังงานแสงอาทิตย์ในปัจจุบันแบ่งออกเป็น 3 ระบบหลักตามลักษณะการเชื่อมต่อ:
+        </p>
+
+        <!-- Diagram 2: Solar System Types -->
+        <div class="diagram-card">
+          <img src="assets/images/solar-system-types.svg" alt="เปรียบเทียบระบบโซลาร์เซลล์ On-Grid, Off-Grid และ Hybrid">
+          <div class="diagram-caption">รูป 3.2: การเปรียบเทียบโครงข่ายระบบเซลล์สุริยะ 3 แบบ (On-Grid, Off-Grid และ Hybrid)</div>
+        </div>
+
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>ประเภทระบบ</th>
+              <th>การเชื่อมต่อสายส่งการไฟฟ้า</th>
+              <th>การใช้แบตเตอรี่</th>
+              <th>ข้อดีและลักษณะการใช้งาน</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>On-Grid (ออนกริด)</strong></td>
+              <td>เชื่อมต่อขนานกับสายส่งการไฟฟ้า</td>
+              <td>ไม่มีแบตเตอรี่</td>
+              <td>ต้นทุนต่ำสุด คืนทุนเร็วที่สุด ไฟฟ้าที่ผลิตได้จะถูกใช้ในบ้านก่อน หากไม่พอจะดึงจากสายส่งมาเสริม แต่หากสายส่งดับ ระบบจะตัดการทำงานทันทีเพื่อความปลอดภัย</td>
+            </tr>
+            <tr>
+              <td><strong>Off-Grid (ออฟกริด)</strong></td>
+              <td>ไม่เชื่อมต่อ (ระบบอิสระ ตัดขาดจากสายส่ง)</td>
+              <td>ต้องมีแบตเตอรี่กักเก็บพลังงาน</td>
+              <td>เหมาะสำหรับพื้นที่ห่างไกล เกาะ ภูเขา หรือเรือนพักที่สายส่งไฟฟ้าเข้าไม่ถึง สามารถใช้ไฟฟ้าได้ตลอด 24 ชั่วโมงจากพลังงานในแบตเตอรี่</td>
+            </tr>
+            <tr>
+              <td><strong>Hybrid (ไฮบริด)</strong></td>
+              <td>เชื่อมต่อกับสายส่งการไฟฟ้า</td>
+              <td>มีแบตเตอรี่สำรองพลังงาน</td>
+              <td>ผสมผสานข้อดีของทั้งสองระบบ มีแบตเตอรี่สำรองไฟฟ้าไว้ใช้ตอนกลางคืนหรือช่วงไฟดับ และสามารถดึงไฟจากการไฟฟ้ามาใช้เมื่อแบตเตอรี่หมด แต่มีต้นทุนสูงที่สุด</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 3.2: พลังงานนิวเคลียร์ (Nuclear Energy)
+         ==================================================================== -->
+    <section class="module-section" id="nuclear">
+      <header class="module-header">
+        <span class="module-badge">หัวข้อที่ 3.2</span>
+        <h2 class="module-title">พลังงานนิวเคลียร์ (Nuclear Energy)</h2>
+        <p class="module-desc">ปฏิกิริยาฟิชชัน ปฏิกิริยาลูกโซ่ โรงไฟฟ้านิวเคลียร์ และปฏิกิริยาฟิวชันตามหลักสมมูลมวล-พลังงาน</p>
+      </header>
+
+      <div class="topic-block">
+        <h3 class="topic-title">3.2.1 ฟิชชัน (Nuclear Fission) และสมการสมมูลมวล-พลังงาน</h3>
+        <p>
+          <strong>พลังงานนิวเคลียร์ (Nuclear Energy)</strong> เป็นพลังงานที่ยึดเหนี่ยวอนุภาคโปรตอนและนิวตรอน (นิวคลีออน) ให้อยู่รวมกันภายในนิวเคลียสของอะตอม ซึ่งมีปริมาณมหาศาลกว่าพลังงานพันธะเคมีในระดับโมเลกุลหลายล้านเท่า
+        </p>
+        <p>
+          <strong>ฟิชชัน (Fission)</strong> คือปฏิกิริยานิวเคลียร์ที่ <em>นิวเคลียสที่มีมวลมาก (นิวเคลียสหนัก) แตกตัวออกเป็นนิวเคลียสใหม่ 2 นิวเคลียสที่มีมวลน้อยกว่า (นิวเคลียสขนาดปานกลาง)</em> พร้อมกับปลดปล่อยอนุภาคนิวตรอนอิสระและพลังงานนิวเคลียร์ออกมาจำนวนมาก
+        </p>
+        <p>
+          ตัวอย่างที่สำคัญที่สุดคือการเกิดฟิชชันของนิวเคลียสยูเรเนียม-235 ($^{235}_{92}\text{U}$) ซึ่งเป็นเชื้อเพลิงหลักในโรงไฟฟ้านิวเคลียร์ เมื่อมี <strong>นิวตรอนช้า (Thermal neutron: $^1_0\text{n}$)</strong> วิ่งเข้าไปชนและถูกนิวเคลียสของยูเรเนียม-235 ดักจับ จะกลายเป็นยูเรเนียม-236 ($^{236}_{92}\text{U}^*$) ซึ่งเป็นนิวเคลียสประกอบชั่วคราวที่ไม่เสถียรอย่างยิ่ง และจะเกิดการแตกตัวทันที:
+        </p>
+
+        <!-- Fission Equation -->
+        <div class="formula-box">
+          <div class="formula-display">
+            $$ ^{235}_{92}\text{U} + ^{1}_{0}\text{n} \longrightarrow ^{141}_{56}\text{Ba} + ^{92}_{36}\text{Kr} + 3\ ^{1}_{0}\text{n} + \text{พลังงาน} $$
+          </div>
+        </div>
+
+        <!-- Diagram 3: Nuclear Fission Reaction -->
+        <div class="diagram-card">
+          <img src="assets/images/nuclear-fission-reaction.svg" alt="กลไกการเกิดปฏิกิริยานิวเคลียร์ฟิชชันและการปลดปล่อยพลังงาน">
+          <div class="diagram-caption">รูป 3.3: การแตกตัวของยูเรเนียม-235 เมื่อดูดกลืนนิวตรอน กลายเป็นแบเรียม-141 คริปตอน-92 และนิวตรอนใหม่ 3 ตัว</div>
+        </div>
+
+        <p>
+          เมื่อทำการชั่งและคำนวณมวลรวมของอนุภาคก่อนและหลังการเกิดปฏิกิริยาฟิชชันอย่างแม่นยำ จะพบข้อเท็จจริงทางฟิสิกส์ว่า:
+        </p>
+        <ul>
+          <li><strong>มวลรวมก่อนเกิดฟิชชัน:</strong> $M_{\text{initial}} = 391.979 \times 10^{-27}\text{ kg}$</li>
+          <li><strong>มวลรวมหลังเกิดฟิชชัน:</strong> $M_{\text{final}} = 391.623 \times 10^{-27}\text{ kg}$</li>
+          <li><strong>มวลที่ลดลง (มวลพร่อง หรือ Mass Defect: $\Delta m$):</strong> $\Delta m = 391.979 \times 10^{-27} - 391.623 \times 10^{-27} = 0.356 \times 10^{-27}\text{ kg}$</li>
+        </ul>
+
+        <!-- Einstein Mass-Energy Equivalence Formula -->
+        <div class="formula-box">
+          <h4 style="font-family: var(--font-heading); margin-bottom: 0.5rem; color: var(--primary-dark);">ความสัมพันธ์ระหว่างมวลและพลังงานของ อัลเบิร์ต ไอน์สไตน์ (Albert Einstein)</h4>
+          <p>
+            มวลที่หายไปไม่ได้สูญสลาย แต่ได้เปลี่ยนรูปไปเป็นพลังงานตามสมการอันโด่งดังของ อัลเบิร์ต ไอน์สไตน์:
+          </p>
+          <div class="formula-display">
+            $$ E = \Delta m \cdot c^2 $$
+          </div>
+          <table class="var-table">
+            <thead>
+              <tr>
+                <th>สัญลักษณ์</th>
+                <th>นิยามความหมายทางกายภาพ</th>
+                <th>หน่วยในระบบเอสไอ (SI Unit)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>$E$</td>
+                <td>พลังงานที่ปลดปล่อยออกมาจากปฏิกิริยานิวเคลียร์</td>
+                <td>จูล ($\text{J}$)</td>
+              </tr>
+              <tr>
+                <td>$\Delta m$</td>
+                <td>มวลที่ลดลงหลังเกิดปฏิกิริยา (มวลพร่อง)</td>
+                <td>กิโลกรัม ($\text{kg}$)</td>
+              </tr>
+              <tr>
+                <td>$c$</td>
+                <td>อัตราเร็วของคลื่นแม่เหล็กไฟฟ้า (แสง) ในสุญญากาศ มีค่าคงที่ $3.0 \times 10^8\text{ m/s}$</td>
+                <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout tip">
+          <div class="callout-title">ตัวอย่างการคำนวณพลังงานที่ได้จากฟิชชัน 1 นิวเคลียส</div>
+          <p>
+            แทนค่ามวลพร่อง $\Delta m = 0.356 \times 10^{-27}\text{ kg}$ ลงในสมการ:
+          </p>
+          <div class="formula-display">
+            $$ E = (0.356 \times 10^{-27}\text{ kg}) \times (3.0 \times 10^8\text{ m/s})^2 = 3.204 \times 10^{-11}\text{ J} $$
+          </div>
+          <p>
+            เมื่อเปรียบเทียบกับพลังงานความร้อนที่ได้จากการเผาไหม้คาร์บอน 1 อะตอมในเชื้อเพลิงฟอสซิล ($E \approx 6.5 \times 10^{-19}\text{ J}$) พบว่า <strong>พลังงานจากฟิชชันมีค่ามากกว่าถึงประมาณ 50 ล้านเท่า!</strong> ด้วยเหตุนี้ เม็ดเชื้อเพลิงนิวเคลียร์ ($\text{UO}_2$) เพียงเม็ดเดียวขนาดเท่าข้อนิ้วก้อย (น้ำหนักประมาณ 7 กรัม) จึงสามารถให้พลังงานเทียบเท่ากับการเผาไหม้น้ำมัน 447 ลิตร หรือ ถ่านหิน 1 ตัน หรือ แก๊สธรรมชาติ 481 ลูกบาศก์เมตร
+          </p>
+        </div>
+
+        <p>
+          <strong>ปฏิกิริยาลูกโซ่ (Chain Reaction):</strong> นิวตรอนที่เกิดขึ้นใหม่ 2-3 อนุภาคในแต่ละครั้งของฟิชชัน หากถูกชะลอความเร็วให้เหมาะสม จะสามารถวิ่งไปชนนิวเคลียสยูเรเนียม-235 ข้างเคียงใหม่อีก 2-3 นิวเคลียส ทำให้เกิดฟิชชันรอบที่สอง ปล่อยนิวตรอนออกมาอีก 4-9 อนุภาค และทวีคูณเป็นลูกโซ่อย่างต่อเนื่อง หากควบคุมไม่ได้จะกลายเป็นระเบิดนิวเคลียร์ แต่หากควบคุมจำนวนนิวตรอนให้คงที่ จะสามารถผลิตพลังงานความร้อนได้อย่างต่อเนื่องและปลอดภัยในโรงไฟฟ้านิวเคลียร์
+        </p>
+      </div>
+
+      <!-- Simulator 2: Nuclear Fission Chain Reaction -->
+      <div class="simulator-wrapper">
+        <div class="simulator-header">
+          <div class="simulator-title">
+            <span>⚛️ แบบจำลองปฏิกิริยาลูกโซ่และเตาปฏิกรณ์นิวเคลียร์ (Nuclear Reactor Simulator)</span>
+            <span class="sim-badge">Interactive Canvas</span>
+          </div>
+          <div class="btn-row">
+            <button id="nuclear-btn-inject" class="control-btn btn-primary">ยิงนิวตรอนเริ่มต้น (Inject Neutrons)</button>
+            <button id="nuclear-btn-scram" class="control-btn btn-danger">🚨 ฉุกเฉิน SCRAM (สับแท่งควบคุม 100%)</button>
+            <button id="nuclear-btn-reset" class="control-btn btn-secondary">รีเซ็ตเตา (Reset)</button>
+          </div>
+        </div>
+
+        <div id="nuclear-status-banner" class="callout tip" style="margin: 0.5rem 0 1rem;">
+          <strong>สถานะเตาปฏิกรณ์:</strong> กำลังประมวลผลการทำงาน...
+        </div>
+
+        <div class="canvas-container">
+          <canvas id="nuclear-canvas"></canvas>
+        </div>
+
+        <div class="sim-controls-panel">
+          <div class="control-group" style="grid-column: span 2;">
+            <div class="control-label">
+              <span>ตำแหน่งความลึกของแท่งควบคุม (Control Rods Depth: Boron/Cadmium):</span>
+              <span id="nuclear-rods-val" style="color: var(--primary-dark); font-weight: 700;">50%</span>
+            </div>
+            <input type="range" id="nuclear-rods" class="control-slider" min="0" max="100" value="50">
+            <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: #64748b;">
+              <span>0% (ถอนแท่งออกหมด: เหนือวิกฤต $k > 1$)</span>
+              <span>50% (วิกฤตสมดุล $k = 1.00$)</span>
+              <span>100% (เสียบแท่งสุด: ใต้วิกฤต $k < 1$ เตาดับ)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sim-readout-grid">
+          <div class="readout-card">
+            <div class="readout-val" id="nuclear-out-k">1.00</div>
+            <div class="readout-lbl">ตัวคูณนิวตรอน (Factor k)</div>
+          </div>
+          <div class="readout-card">
+            <div class="readout-val" id="nuclear-out-temp">310 °C</div>
+            <div class="readout-lbl">อุณหภูมิแกนปฏิกรณ์ (°C)</div>
+          </div>
+          <div class="readout-card">
+            <div class="readout-val" id="nuclear-out-power">140 MW</div>
+            <div class="readout-lbl">กำลังความร้อนผลิตได้ (MW)</div>
+          </div>
+          <div class="readout-card">
+            <div class="readout-val" id="nuclear-out-neutrons">4</div>
+            <div class="readout-lbl">นิวตรอนอิสระในแกน (อนุภาค)</div>
+          </div>
+          <div class="readout-card">
+            <div class="readout-val" id="nuclear-out-fissions">0</div>
+            <div class="readout-lbl">จำนวนการเกิดฟิชชันสะสม</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.2.2 การเปลี่ยนพลังงานนิวเคลียร์จากฟิชชันเป็นพลังงานไฟฟ้า -->
+      <div class="topic-block">
+        <h3 class="topic-title">3.2.2 การเปลี่ยนพลังงานนิวเคลียร์จากฟิชชันเป็นพลังงานไฟฟ้าของโรงไฟฟ้านิวเคลียร์</h3>
+        <p>
+          ในโรงไฟฟ้านิวเคลียร์ (ประเภท Pressurized Water Reactor: PWR) การเปลี่ยนพลังงานนิวเคลียร์เป็นพลังงานไฟฟ้าทำงานผ่าน <strong>3 ระบบวงรอบ (Loops)</strong> ที่แยกขาดออกจากกันอย่างอิสระ เพื่อความปลอดภัยสูงสุด:
+        </p>
+
+        <!-- Diagram 4: Nuclear Power Plant 3 Loops -->
+        <div class="diagram-card">
+          <img src="assets/images/nuclear-power-plant.svg" alt="ผังการทำงานของโรงไฟฟ้านิวเคลียร์ 3 วงรอบ">
+          <div class="diagram-caption">รูป 3.4: ผังการทำงานของโรงไฟฟ้านิวเคลียร์และการแยก 3 วงรอบการถ่ายโอนพลังงานความร้อน</div>
+        </div>
+
+        <ol>
+          <li>
+            <strong>ส่วนที่ 1: วงรอบปฐมภูมิ (Primary Loop - ถังปฏิกรณ์และหม้อกำเนิดไอน้ำ):</strong>
+            ประกอบด้วยแท่งเชื้อเพลิงยูเรเนียม-235, แท่งควบคุม (Control rods: โบรอน/แคดเมียม ที่ดูดกลืนนิวตรอนเพื่อปรับอัตราฟิชชัน) และสารหน่วงนิวตรอน (Moderator: น้ำมวลเบาความดันสูงประมาณ 150 บรรยากาศ ทำให้น้ำไม่เดือดแม้มีอุณหภูมิสูงกว่า $320^\circ\text{C}$) น้ำร้อนความดันสูงนี้จะถ่ายโอนความร้อนให้แก่น้ำในวงรอบที่สองผ่านท่อแลกเปลี่ยนความร้อนในหม้อกำเนิดไอน้ำ (Steam generator) แล้วสูบกลับเข้าเตาปฏิกรณ์ <em>น้ำในวงรอบนี้จะถูกกักขังอยู่ในอาคารคลุมปฏิกรณ์คอนกรีตเสริมเหล็กหนาพิเศษ (Containment building)</em>
+          </li>
+          <li>
+            <strong>ส่วนที่ 2: วงรอบทุติยภูมิ (Secondary Loop - กังหันไอน้ำและเครื่องกำเนิดไฟฟ้า):</strong>
+            น้ำในวงรอบนี้จะรับความร้อนจากหม้อกำเนิดไอน้ำจนเดือดกลายเป็นไอน้ำแรงดันสูง ไอน้ำจะพุ่งไปปะทะใบกังหันไอน้ำ (Turbine) ทำให้กังหันหมุนด้วยความเร็วรอบสูง เพลาของกังหันที่ต่อกับแกนของ <strong>เครื่องกำเนิดไฟฟ้า (Electric Generator)</strong> จะหมุนตัดสนามแม่เหล็ก เกิดการเหนี่ยวนำเปลี่ยน <em>พลังงานกล</em> ให้เป็น <em>พลังงานไฟฟ้า</em> ส่งเข้าหม้อแปลงเพื่อจ่ายไฟฟ้าเข้าสู่สายส่งของประเทศ
+          </li>
+          <li>
+            <strong>ส่วนที่ 3: วงรอบตติยภูมิ (Tertiary Loop - ระบบระบายความร้อนและเครื่องควบแน่น):</strong>
+            ไอน้ำหลังจากผ่านกังหันจะไหลเข้าสู่เครื่องควบแน่น (Condenser) ซึ่งมีน้ำหล่อเย็นจากภายนอก (แม่น้ำ ทะเล หรือหอระบายความร้อน) ไหลผ่านท่อระบายความร้อน ไอน้ำจะคายความร้อนและกลั่นตัวกลับเป็นน้ำเหลวบริสุทธิ์เพื่อสูบกลับไปต้มเป็นไอน้ำใหม่ในวงรอบที่สอง <em>น้ำและควันที่ลอยขึ้นจากหอระบายความร้อนจึงเป็นเพียงไอน้ำบริสุทธิ์ 100% ปราศจากการปนเปื้อนของสารกัมมันตรังสี</em>
+          </li>
+        </ol>
+      </div>
+
+      <!-- 3.2.3 ฟิวชัน -->
+      <div class="topic-block">
+        <h3 class="topic-title">3.2.3 ฟิวชัน (Nuclear Fusion)</h3>
+        <p>
+          <strong>ฟิวชัน (Fusion)</strong> คือปฏิกิริยานิวเคลียร์ที่ <em>นิวเคลียสที่มีมวลน้อย (นิวเคลียสมวลเบา) 2 นิวเคลียส เกิดการหลอมรวมกันเป็นนิวเคลียสใหม่ที่มีมวลมากกว่า</em> พร้อมกับปลดปล่อยพลังงานนิวเคลียร์ออกมามหาศาล ปฏิกิริยานี้คือแหล่งกำเนิดพลังงานหลักที่ส่องสว่างบนดวงอาทิตย์และดาวฤกษ์ทั่วเอกภพ
+        </p>
+
+        <p>
+          ปฏิกิริยาฟิวชันที่มีความเป็นไปได้สูงสุดในการสร้างบนโลกคือปฏิกิริยาระหว่างไอโซโทปของไฮโดรเจน 2 ชนิด ได้แก่ <strong>ดิวเทอเรียม ($^2_1\text{H}$)</strong> และ <strong>ทริเทียม ($^3_1\text{H}$)</strong>:
+        </p>
+
+        <!-- Fusion Equation -->
+        <div class="formula-box">
+          <div class="formula-display">
+            $$ ^{2}_{1}\text{H} + ^{3}_{1}\text{H} \longrightarrow ^{4}_{2}\text{He} + ^{1}_{0}\text{n} + \text{พลังงาน} \ (17.6\text{ MeV} \approx 2.8 \times 10^{-12}\text{ J}) $$
+          </div>
+          <table class="var-table">
+            <thead>
+              <tr>
+                <th>สารตั้งต้น / ผลผลิต</th>
+                <th>มวลก่อนเกิดฟิวชัน</th>
+                <th>มวลหลังเกิดฟิวชัน</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>$^2_1\text{H} + ^3_1\text{H} \rightarrow ^4_2\text{He} + ^1_0\text{n}$</td>
+                <td>$8.353 \times 10^{-27}\text{ kg}$</td>
+                <td>$8.322 \times 10^{-27}\text{ kg}$</td>
+              </tr>
+              <tr>
+                <td><strong>มวลพร่อง ($\Delta m$)</strong></td>
+                <td colspan="2" style="font-weight: 700; color: var(--danger);">$0.031 \times 10^{-27}\text{ kg}$ (เปลี่ยนรูปเป็นพลังงาน $E = \Delta m c^2 = 2.8 \times 10^{-12}\text{ J}$)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Diagram 5: Nuclear Fusion Reaction -->
+        <div class="diagram-card">
+          <img src="assets/images/nuclear-fusion-reaction.svg" alt="กลไกการเกิดปฏิกิริยานิวเคลียร์ฟิวชัน D-T">
+          <div class="diagram-caption">รูป 3.5: ปฏิกิริยานิวเคลียร์ฟิวชันระหว่างดิวเทอเรียมและทริเทียม กลายเป็นฮีเลียม-4 และนิวตรอนพลังงานสูง</div>
+        </div>
+
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>หัวข้อเปรียบเทียบ</th>
+              <th>นิวเคลียร์ฟิชชัน (Fission)</th>
+              <th>นิวเคลียร์ฟิวชัน (Fusion)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>กลไกปฏิกิริยา</strong></td>
+              <td>นิวเคลียสหนักแตกตัว ($^{235}\text{U} \rightarrow \text{Ba} + \text{Kr}$)</td>
+              <td>นิวเคลียสเบาหลอมรวม ($^2\text{H} + ^3\text{H} \rightarrow ^4\text{He}$)</td>
+            </tr>
+            <tr>
+              <td><strong>พลังงานต่อน้ำหนักเชื้อเพลิง</strong></td>
+              <td>สูงมาก (มากกว่าถ่านหิน 10-50 ล้านเท่า)</td>
+              <td><strong>สูงยิ่งกว่าฟิชชันอีกประมาณ 3 - 5 เท่า</strong></td>
+            </tr>
+            <tr>
+              <td><strong>เชื้อเพลิงและความพร้อมใช้งาน</strong></td>
+              <td>แร่ยูเรเนียม (มีจำกัด ต้องสกัดและเสริมสมรรถนะ)</td>
+              <td>ดิวเทอเรียมสกัดจากน้ำทะเล (ไร้ขีดจำกัด) และทริเทียมสร้างจากลิเทียม</td>
+            </tr>
+            <tr>
+              <td><strong>ความปลอดภัยและกากกัมมันตรังสี</strong></td>
+              <td>เกิดกากนิวเคลียร์กัมมันตรังสีสูงอายุยืน ต้องจัดเก็บใต้ดินลึก</td>
+              <td><strong>ปลอดภัยสูงสุด:</strong> ผลผลิตคือแก๊สฮีเลียม ไม่เกิดกากอายุยืน และเตาหยุดทำงานได้ทันทีเมื่อตัดพลังงาน</td>
+            </tr>
+            <tr>
+              <td><strong>ความยากในการควบคุมบนโลก</strong></td>
+              <td>ทำได้ในเชิงพาณิชย์แล้วตั้งแต่ศตวรรษที่ 20</td>
+              <td><strong>ยากมาก:</strong> ต้องใช้สนามแม่เหล็กกักพลาสมาอุณหภูมิสูงกว่า 150 ล้าน °C ในเครื่อง <em>โทคาแมค (Tokamak)</em> ปัจจุบันอยู่ระหว่างการวิจัย (โครงการ ITER)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 3.3: เทคโนโลยีด้านพลังงาน (Energy Technology)
+         ==================================================================== -->
+    <section class="module-section" id="energy-tech">
+      <header class="module-header">
+        <span class="module-badge">หัวข้อที่ 3.3</span>
+        <h2 class="module-title">เทคโนโลยีด้านพลังงาน (Energy Technology)</h2>
+        <p class="module-desc">แบตเตอรี่, การอนุรักษ์พลังงานในอาคาร, เทคโนโลยีในภาคอุตสาหกรรม และเซลล์เชื้อเพลิงไฮโดรเจน</p>
+      </header>
+
+      <!-- 3.3.1 แบตเตอรี่ -->
+      <div class="topic-block">
+        <h3 class="topic-title">3.3.1 แบตเตอรี่ (Battery)</h3>
+        <p>
+          <strong>แบตเตอรี่</strong> คืออุปกรณ์ที่ทำหน้าที่เปลี่ยน <em>พลังงานเคมีที่สะสมอยู่ภายใน</em> ให้เป็น <em>พลังงานไฟฟ้า</em> โดยแบ่งตามคุณสมบัติการนำกลับมาใช้ซ้ำได้เป็น 2 ประเภทหลัก:
+        </p>
+        <ul>
+          <li><strong>แบตเตอรี่แบบปฐมภูมิ (Primary battery):</strong> แบตเตอรี่ที่ไม่สามารถประจุไฟฟ้าหรือชาร์จไฟซ้ำได้ เมื่อสารเคมีทำปฏิกิริยาหมดจะไม่สามารถนำกลับมาใช้ได้อีก เช่น ถ่านไฟฉายคาร์บอน-สังกะสี (แห้ง), ถ่านอัลคาไลน์</li>
+          <li><strong>แบตเตอรี่แบบทุติยภูมิ (Secondary battery):</strong> แบตเตอรี่ที่สามารถประจุไฟฟ้าซ้ำ (Rechargeable) เพื่อนำกลับมาใช้ใหม่ได้หลายร้อยถึงหลายพันรอบ เนื่องจากปฏิกิริยาเคมีไฟฟ้าภายในสามารถผันกลับได้ เช่น แบตเตอรี่ตะกั่ว-กรด (Lead-acid), แบตเตอรี่ลิเทียมไอออน (Lithium-ion: Li-ion)</li>
+        </ul>
+
+        <!-- Diagram 6: Battery Li-ion -->
+        <div class="diagram-card">
+          <img src="assets/images/battery-li-ion.svg" alt="หลักการทำงานของแบตเตอรี่ลิเทียมไอออน">
+          <div class="diagram-caption">รูป 3.6: การเคลื่อนที่ของลิเทียมไอออน ($\text{Li}^+$) และอิเล็กตรอน ($\text{e}^-$) ขณะคายประจุและประจุไฟซ้ำ</div>
+        </div>
+
+        <div class="callout tip">
+          <div class="callout-title">กลไกการทำงานของแบตเตอรี่ลิเทียมไอออน (Li-ion Intercalation)</div>
+          <p>
+            หัวใจของแบตเตอรี่ลิเทียมไอออนคือการเคลื่อนที่สลับไปมาระหว่างขั้วของไอออนลิเทียม:
+          </p>
+          <ul>
+            <li><strong>ขณะคายประจุ (Discharging - ใช้งาน):</strong> อะตอมลิเทียมที่แทรกอยู่ในชั้นโครงสร้างแกรไฟต์ของขั้วลบ (Anode) จะสูญเสียอิเล็กตรอน กลายเป็นไอออนลิเทียม ($\text{Li}^+$) แล้วเคลื่อนที่ผ่านสารละลายอิเล็กโทรไลต์และแผ่นกั้นรูพรุน (Separator) ไปฝังตัวในผลึกเมทัลออกไซด์ที่ขั้วบวก (Cathode) ขณะเดียวกัน อิเล็กตรอน ($\text{e}^-$) จะวิ่งผ่านวงจรภายนอกไปทำงานให้อุปกรณ์</li>
+            <li><strong>ขณะประจุไฟฟ้า (Charging - เสียบสายชาร์จ):</strong> แหล่งจ่ายไฟภายนอกจะบังคับให้อิเล็กตรอนและไอออน $\text{Li}^+$ หลุดออกจากขั้วบวก วิ่งย้อนกลับไปฝังตัวในชั้นแกรไฟต์ที่ขั้วลบ เพื่อสะสมพลังงานเคมีไว้รอการใช้งานรอบถัดไป</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 3.3.2 เทคโนโลยีพลังงานในอาคารและที่พักอาศัย -->
+      <div class="topic-block">
+        <h3 class="topic-title">3.3.2 เทคโนโลยีด้านพลังงานในอาคารและที่พักอาศัย</h3>
+        <p>
+          การอนุรักษ์พลังงานในที่พักอาศัยมุ่งเน้นการลดปริมาณความร้อนจากภายนอกไม่ให้ถ่ายโอนเข้ามาในตัวอาคาร เพื่อลดภาระการทำงานของเครื่องปรับอากาศซึ่งเป็นเครื่องใช้ไฟฟ้าที่กินไฟมากที่สุดในบ้าน:
+        </p>
+
+        <!-- Diagram 7: Building Energy Saving -->
+        <div class="diagram-card">
+          <img src="assets/images/building-energy-saving.svg" alt="เทคโนโลยีพลังงานและการอนุรักษ์พลังงานในอาคาร">
+          <div class="diagram-caption">รูป 3.7: องค์ประกอบเชิงสถาปัตยกรรมและวัสดุฉนวนเพื่อลดการถ่ายโอนความร้อนในอาคาร</div>
+        </div>
+
+        <ol>
+          <li><strong>เทคโนโลยีวัสดุผนังฉนวน:</strong> การใช้อิฐมวลเบา (Autoclaved Aerated Concrete) ซึ่งมีฟองอากาศขนาดเล็กกระจายตัวอยู่หนาแน่น อากาศเป็นตัวนำความร้อนที่แย่มากจึงทำหน้าที่เป็นฉนวนอย่างดี หรือการก่อผนัง 2 ชั้นโดยเว้นช่องว่างอากาศตรงกลาง (Cavity wall) เพื่อตัดสะพานความร้อน</li>
+          <li><strong>เทคโนโลยีกระจกและช่องแสง:</strong> การใช้ <em>กระจกเขียวตัดแสง</em> ซึ่งมีสารประกอบออกไซด์ของโลหะช่วยดูดกลืนรังสีอินฟราเรด (ความร้อน) แต่ยังยอมให้แสงสว่างส่องผ่านได้ หรือการใช้ <em>กระจกสองชั้น (Double Glazing) เคลือบฟิล์ม Low-E</em> ที่ช่วยสะท้อนรังสีความร้อนกลับออกไป</li>
+          <li><strong>ฉนวนใต้หลังคา:</strong> หลังคาเป็นจุดที่รับความร้อนจากดวงอาทิตย์มากที่สุด จึงนิยมปู <em>แผ่นสะท้อนรังสีความร้อนอะลูมิเนียมฟอยล์</em> เพื่อสะท้อนความร้อนจากการแผ่รังสี และเสริมด้วย <em>ฉนวนใยแก้ว (Fiberglass)</em> เหนือฝ้าเพดานเพื่อหน่วงการนำความร้อน</li>
+          <li><strong>เครื่องใช้ไฟฟ้าประหยัดพลังงาน:</strong> การเลือกใช้อุปกรณ์ที่มี <strong>ฉลากประหยัดไฟฟ้าเบอร์ 5</strong>, หลอดไฟ LED ที่ลดพลังงานได้มากกว่าหลอดไส้ถึง 80%, และระบบปรับอากาศแบบ <strong>อินเวอร์เตอร์ (Inverter)</strong> ที่ปรับรอบความเร็วของมอเตอร์คอมเพรสเซอร์ตามอุณหภูมิห้องจริงโดยไม่ต้องตัดต่อไฟบ่อยๆ</li>
+        </ol>
+      </div>
+
+      <!-- 3.3.3 เทคโนโลยีด้านพลังงานในภาคอุตสาหกรรม -->
+      <div class="topic-block">
+        <h3 class="topic-title">3.3.3 เทคโนโลยีด้านพลังงานในภาคอุตสาหกรรม</h3>
+        <p>
+          ภาคอุตสาหกรรมเป็นภาคส่วนที่มีสัดส่วนการใช้พลังงานสูงเป็นอันดับต้นๆ ของประเทศ การเพิ่มประสิทธิภาพการใช้พลังงานจึงช่วยลดต้นทุนการผลิตและลดการปล่อยก๊าซเรือนกระจกได้อย่างมีนัยสำคัญ:
+        </p>
+        <ul>
+          <li><strong>มอเตอร์ไฟฟ้าประสิทธิภาพสูง (High-Efficiency Motors - IE3 / IE4):</strong> มอเตอร์ในโรงงานใช้ไฟฟ้ากว่า 70% ของการใช้ไฟทั้งหมด การเปลี่ยนมาใช้มอเตอร์ที่ออกแบบแกนเหล็กซิลิคอนคุณภาพสูงและขดลวดทองแดงหนา ช่วยลดการสูญเสียพลังงานในรูปความร้อนได้ถึง 25 - 30%</li>
+          <li><strong>ระบบนำความร้อนทิ้งกลับมาใช้ประโยชน์ (Waste Heat Recovery System):</strong> นำไอเสีย แก๊สร้อน หรือไอน้ำแรงดันต่ำที่เหลือจากกระบวนการผลิต ผ่านเครื่องแลกเปลี่ยนความร้อน (Heat Exchanger) เพื่อนำไปอุ่นน้ำป้อนหม้อน้ำ (Boiler Economizer) หรือผลิตไฟฟ้าร่วม (Cogeneration/CHP)</li>
+          <li><strong>การแปรรูปของเสียเป็นพลังงาน:</strong> การนำน้ำเสียและกากตะกอนอินทรีย์จากโรงงานอาหารและเกษตรแปรรูปเข้าสู่ถังหมักไร้อากาศ (Anaerobic Digester) เพื่อผลิต <em>แก๊สชีวภาพ (Biogas: $\text{CH}_4$)</em> นำไปเป็นเชื้อเพลิงผลิตกระแสไฟฟ้าใช้เองภายในโรงงาน</li>
+        </ul>
+      </div>
+
+      <!-- 3.3.4 เซลล์เชื้อเพลิง -->
+      <div class="topic-block">
+        <h3 class="topic-title">3.3.4 เซลล์เชื้อเพลิง (Fuel Cells) และเศรษฐกิจไฮโดรเจน</h3>
+        <p>
+          <strong>เซลล์เชื้อเพลิง (Fuel Cell)</strong> คืออุปกรณ์เคมีไฟฟ้าที่เปลี่ยนพลังงานเคมีของเชื้อเพลิงให้เป็นพลังงานไฟฟ้าโดยตรง มีหลักการคล้ายแบตเตอรี่แต่ <em>ไม่ต้องเสียบประจุไฟฟ้าซ้ำ</em> ตราบใดที่ยังคงจ่ายแก๊สเชื้อเพลิงและออกซิเจนเข้าไปในระบบอย่างต่อเนื่อง เซลล์เชื้อเพลิงจะสามารถผลิตกระแสไฟฟ้าได้ตลอดเวลาโดยไม่มีวันหมด
+        </p>
+
+        <p>
+          เซลล์เชื้อเพลิงชนิดที่นิยมใช้ในยานพาหนะและระบบพลังงานสะอาดคือ <strong>เซลล์เชื้อเพลิงชนิดเยื่อแลกเปลี่ยนโปรตอน (Proton Exchange Membrane Fuel Cell: PEMFC)</strong>:
+        </p>
+
+        <!-- Diagram 8: Fuel Cell Diagram -->
+        <div class="diagram-card">
+          <img src="assets/images/fuel-cell-diagram.svg" alt="ผังโครงสร้างและการทำงานของเซลล์เชื้อเพลิงไฮโดรเจน PEMFC">
+          <div class="diagram-caption">รูป 3.8: การแตกตัวของแก๊สไฮโดรเจน การส่งผ่านโปรตอนผ่านเยื่อ PEM และการรวมตัวเกิดน้ำที่ขั้วแคโทด</div>
+        </div>
+
+        <div class="formula-box">
+          <h4 style="font-family: var(--font-heading); margin-bottom: 0.5rem; color: var(--primary-dark);">ปฏิกิริยาเคมีไฟฟ้าในเซลล์เชื้อเพลิงไฮโดรเจน</h4>
+          <div class="formula-display">
+            $$ \begin{aligned}
+            \text{ขั้วแอโนด (Anode - Oxidation):} \quad & 2\text{H}_2 \longrightarrow 4\text{H}^+ + 4\text{e}^- \\
+            \text{ขั้วแคโทด (Cathode - Reduction):} \quad & \text{O}_2 + 4\text{H}^+ + 4\text{e}^- \longrightarrow 2\text{H}_2\text{O} \\
+            \hline
+            \text{ปฏิกิริยารวม (Overall Reaction):} \quad & 2\text{H}_2 + \text{O}_2 \longrightarrow 2\text{H}_2\text{O} + \text{พลังงานไฟฟ้า} + \text{ความร้อน}
+            \end{aligned} $$
+          </div>
+        </div>
+
+        <!-- Simulator 3: Hydrogen Fuel Cell Flow Simulator -->
+        <div class="simulator-wrapper">
+          <div class="simulator-header">
+            <div class="simulator-title">
+              <span>💧 แบบจำลองเซลล์เชื้อเพลิงไฮโดรเจน (Hydrogen Fuel Cell Simulator)</span>
+              <span class="sim-badge">Interactive Canvas</span>
+            </div>
+            <div class="btn-row">
+              <button id="fc-btn-play" class="control-btn btn-primary">หยุดชั่วคราว (Pause)</button>
+              <button id="fc-btn-reset" class="control-btn btn-secondary">รีเซ็ต (Reset)</button>
+            </div>
+          </div>
+
+          <div class="canvas-container">
+            <canvas id="fuelcell-canvas"></canvas>
+          </div>
+
+          <div class="sim-controls-panel">
+            <div class="control-group">
+              <div class="control-label">
+                <span>อัตราการไหลของแก๊สไฮโดรเจน ($H_2$ Flow Rate):</span>
+                <span id="fc-h2-val">60 sccm</span>
+              </div>
+              <input type="range" id="fc-h2-flow" class="control-slider" min="10" max="100" value="60">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>อัตราการจ่ายแก๊สออกซิเจน ($O_2$ Flow Rate):</span>
+                <span id="fc-o2-val">60 sccm</span>
+              </div>
+              <input type="range" id="fc-o2-flow" class="control-slider" min="10" max="100" value="60">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>ภาระโหลดไฟฟ้าต้านทาน (Load Resistance):</span>
+                <span id="fc-load-val">10 Ω</span>
+              </div>
+              <input type="range" id="fc-load" class="control-slider" min="2" max="50" value="10">
+            </div>
+          </div>
+
+          <div class="sim-readout-grid">
+            <div class="readout-card">
+              <div class="readout-val" id="fc-out-volt">0.86 V</div>
+              <div class="readout-lbl">แรงดันไฟฟ้าเซลล์ (V)</div>
+            </div>
+            <div class="readout-card">
+              <div class="readout-val" id="fc-out-curr">2.70 A</div>
+              <div class="readout-lbl">กระแสไฟฟ้าเคมี (A)</div>
+            </div>
+            <div class="readout-card">
+              <div class="readout-val" id="fc-out-pwr">2.32 W</div>
+              <div class="readout-lbl">กำลังไฟฟ้าจ่ายโหลด (W)</div>
+            </div>
+            <div class="readout-card">
+              <div class="readout-val" id="fc-out-water">20.2 mL/h</div>
+              <div class="readout-lbl">อัตราผลิตน้ำบริสุทธิ์ ($H_2O$)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <div class="callout-title">เศรษฐกิจไฮโดรเจน (Hydrogen Economy)</div>
+          <p>
+            เซลล์เชื้อเพลิงมีประสิทธิภาพการเปลี่ยนพลังงานสูงถึง 60 - 75% (เกือบ 2 เท่าของเครื่องยนต์สันดาปภายใน) และไม่ปล่อยมลพิษเลย ผลพลอยได้มีเพียงน้ำบริสุทธิ์ ($\text{H}_2\text{O}$) และไอร้อน หากโลกสามารถผลิตแก๊สไฮโดรเจนจากพลังงานหมุนเวียน (Green Hydrogen) และขยายโครงสร้างพื้นฐานสถานีเติมไฮโดรเจนได้ครอบคลุม ระบบเศรษฐกิจจะก้าวเข้าสู่ <strong>เศรษฐกิจไฮโดรเจน</strong> ที่มีความมั่นคงทางพลังงานและเป็นมิตรต่อสิ่งแวดล้อมอย่างยั่งยืน
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 3.4: สรุปเนื้อหาบทเรียน (Chapter Summary)
+         ==================================================================== -->
+    <section class="module-section" id="summary">
+      <header class="module-header">
+        <span class="module-badge">หัวข้อที่ 3.4</span>
+        <h2 class="module-title">สรุปเนื้อหาสำคัญประจำบทเรียน (Chapter Summary)</h2>
+        <p class="module-desc">ประมวลแก่นความรู้ฟิสิกส์และเทคโนโลยีพลังงานระดับชั้น ม.5</p>
+      </header>
+
+      <div class="summary-grid">
+        <div class="sum-card">
+          <h4 class="sum-card-title">☀️ เซลล์สุริยะ</h4>
+          <ul>
+            <li>เปลี่ยนพลังงานแสงอาทิตย์เป็นพลังงานไฟฟ้ากระแสตรง (DC)</li>
+            <li>อาศัยรอยต่อ p-n และสนามไฟฟ้าภายใน $\overset{\rightharpoonup}{E}_{\text{internal}}$ แยกคู่อิเล็กตรอน-โฮล</li>
+            <li>ต่อเป็นมอดูลและแผงเพื่อเพิ่มกำลังไฟฟ้า</li>
+            <li>ระบบในบ้านต้องใช้อินเวอร์เตอร์แปลง DC เป็น AC</li>
+            <li>มี 3 ระบบ: On-Grid, Off-Grid และ Hybrid</li>
+          </ul>
+        </div>
+
+        <div class="sum-card">
+          <h4 class="sum-card-title">⚛️ พลังงานนิวเคลียร์</h4>
+          <ul>
+            <li><strong>ฟิชชัน:</strong> นิวเคลียสหนักแตกตัว ($^{235}\text{U}$) ปล่อยนิวตรอนและพลังงาน เกิดปฏิกิริยาลูกโซ่</li>
+            <li><strong>ฟิวชัน:</strong> นิวเคลียสเบาหลอมรวม ($^2\text{H} + ^3\text{H}$) ให้พลังงานต่อน้ำหนักมากกว่าฟิชชัน 3-5 เท่า ปลอดภัย ไร้กากอายุยืน</li>
+            <li>มวลที่ลดลง (มวลพร่อง $\Delta m$) เปลี่ยนเป็นพลังงานตามสมการไอน์สไตน์ $E = \Delta m c^2$</li>
+            <li>โรงไฟฟ้านิวเคลียร์ใช้ความร้อนฟิชชันต้มน้ำหมุนกังหัน โดยแยก 3 วงรอบไม่ให้มีสารรังสีปนเปื้อน</li>
+          </ul>
+        </div>
+
+        <div class="sum-card">
+          <h4 class="sum-card-title">🔋 เทคโนโลยีพลังงาน</h4>
+          <ul>
+            <li><strong>แบตเตอรี่:</strong> เปลี่ยนพลังงานเคมีเป็นไฟฟ้า แบตเตอรี่ทุติยภูมิ (เช่น Li-ion) ชาร์จซ้ำได้</li>
+            <li><strong>อาคารประหยัดพลังงาน:</strong> ลดการถ่ายโอนความร้อนด้วยอิฐมวลเบา ผนัง 2 ชั้น กระจกเขียวตัดแสง ฉนวนใยแก้ว และแอร์ Inverter</li>
+            <li><strong>อุตสาหกรรม:</strong> ใช้มอเตอร์ประสิทธิภาพสูง ลดการสูญเสีย 25-30% และดึงความร้อนทิ้งกลับมาใช้</li>
+            <li><strong>เซลล์เชื้อเพลิง:</strong> จ่าย $\text{H}_2$ และ $\text{O}_2$ เกิดปฏิกิริยาเคมีไฟฟ้า ได้ไฟฟ้า น้ำ และความร้อน ไร้มลพิษ</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MODULE 3.5: แบบทดสอบวัดความรู้ท้ายบทเรียน (Interactive Quizzes)
+         ==================================================================== -->
+    <div class="quiz-section" id="quiz-zone">
+      <header class="module-header" style="border-bottom: none; margin-bottom: 1.5rem;">
+        <span class="module-badge">หัวข้อที่ 3.5</span>
+        <h2 class="module-title">แบบทดสอบวัดความรู้ท้ายบทเรียน (Interactive Quizzes)</h2>
+        <p class="module-desc">ทดสอบความรู้ความเข้าใจ 2 ชุดแบบทดสอบ รวม 20 ข้อ แสดงข้อสอบทีละ 1 ข้อ พร้อมเฉลยอธิบายอย่างละเอียด</p>
+      </header>
+
+      <!-- Quiz Set Tabs -->
+      <div class="quiz-tabs">
+        <button id="quiz-tab-1" class="quiz-tab active">ชุดที่ 1: ความรู้พื้นฐานและหลักฟิสิกส์ (10 ข้อ)</button>
+        <button id="quiz-tab-2" class="quiz-tab">ชุดที่ 2: การวิเคราะห์ คำนวณ และประยุกต์ใช้ (10 ข้อ)</button>
+      </div>
+
+      <!-- Active Quiz Card (1 question per screen) -->
+      <div id="quiz-active-card" class="quiz-card">
+        <div>
+          <div class="quiz-progress-header">
+            <span id="quiz-current-step" class="quiz-step">ข้อที่ 1 จาก 10</span>
+            <span id="quiz-live-score" class="quiz-score-live">คะแนนปัจจุบัน: 0/0</span>
+          </div>
+
+          <div id="quiz-question-text" class="quiz-question-text">
+            กำลังโหลดคำถาม...
+          </div>
+
+          <div id="quiz-options-container" class="quiz-options-list">
+            <!-- Options rendered by JS -->
+          </div>
+
+          <!-- Instant Feedback Explanation Box -->
+          <div id="quiz-feedback-box" class="quiz-feedback-box">
+            <div id="quiz-feedback-title" class="quiz-feedback-title"></div>
+            <div id="quiz-feedback-explanation" class="quiz-explanation"></div>
+          </div>
+        </div>
+
+        <div class="quiz-footer">
+          <button id="quiz-btn-next" class="control-btn btn-primary" disabled>ข้อถัดไป (Next)</button>
+        </div>
+      </div>
+
+      <!-- Final Summary Card (shown upon completion) -->
+      <div id="quiz-summary-card" class="quiz-summary-card">
+        <div class="summary-score-circle">
+          <span id="summary-score" class="summary-score-num">0</span>
+          <span class="summary-score-denom">เต็ม 10</span>
+        </div>
+        <h3 class="summary-title">สรุปผลการทดสอบ</h3>
+        <p id="summary-message" class="summary-msg"></p>
+        <button id="quiz-btn-restart" class="control-btn btn-primary" style="padding: 0.75rem 2rem; font-size: 1.1rem;">ทำแบบทดสอบชุดนี้ใหม่อีกครั้ง</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <div class="footer-brand">⚡ บทที่ 3 พลังงาน | วิทยาศาสตร์กายภาพ ม.5 เล่ม 2</div>
+        <p style="color: #94a3b8; font-size: 0.95rem; margin-bottom: 0.8rem;">
+          สื่อการเรียนรู้เชิงปฏิสัมพันธ์วิชาวิทยาศาสตร์กายภาพ (ฟิสิกส์) ระดับชั้นมัธยมศึกษาปีที่ 5 พัฒนาขึ้นตามหลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน พุทธศักราช 2551 (ฉบับปรับปรุง พ.ศ. 2560)
+        </p>
+        <div class="footer-credit-box">
+          <div class="footer-credit-text">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
+          <div style="font-size: 0.85rem; color: #94a3b8;">กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</div>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="color: #ffffff; margin-bottom: 1rem; font-size: 1.1rem;">เนื้อหาบทเรียน</h4>
+        <ul style="list-style: none; padding-left: 0; font-size: 0.95rem;">
+          <li style="margin-bottom: 0.4rem;"><a href="#solar-cell" style="color: #94a3b8;">3.1 เซลล์สุริยะ</a></li>
+          <li style="margin-bottom: 0.4rem;"><a href="#nuclear" style="color: #94a3b8;">3.2 พลังงานนิวเคลียร์</a></li>
+          <li style="margin-bottom: 0.4rem;"><a href="#energy-tech" style="color: #94a3b8;">3.3 เทคโนโลยีพลังงาน</a></li>
+          <li style="margin-bottom: 0.4rem;"><a href="#summary" style="color: #94a3b8;">3.4 สรุปบทเรียน</a></li>
+          <li style="margin-bottom: 0.4rem;"><a href="#quiz-zone" style="color: #94a3b8;">3.5 แบบทดสอบท้ายบท</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 style="color: #ffffff; margin-bottom: 1rem; font-size: 1.1rem;">แบบจำลองฟิสิกส์</h4>
+        <ul style="list-style: none; padding-left: 0; font-size: 0.95rem;">
+          <li style="margin-bottom: 0.4rem;"><a href="#solar-cell" style="color: #94a3b8;">จำลองรอยต่อ p-n</a></li>
+          <li style="margin-bottom: 0.4rem;"><a href="#nuclear" style="color: #94a3b8;">จำลองปฏิกิริยาลูกโซ่</a></li>
+          <li style="margin-bottom: 0.4rem;"><a href="#energy-tech" style="color: #94a3b8;">จำลองเซลล์เชื้อเพลิง</a></li>
+          <li style="margin-bottom: 0.4rem;"><span style="color: #38bdf8;">HTML5 Canvas Powered</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2026 บทเรียนวิทยาศาสตร์กายภาพ ม.5 เล่ม 2 • จัดทำโดย ครูสุวรรณษา เดชรักษา • พัฒนาสำหรับเผยแพร่บน GitHub Pages
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
