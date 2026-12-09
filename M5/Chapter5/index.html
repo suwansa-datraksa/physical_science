@@ -1,0 +1,2172 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บทที่ 5 พฤติกรรมของเสียง | วิทยาศาสตร์กายภาพ ม.5 เล่ม 2</title>
+  <meta name="description"
+    content="สื่อการเรียนรู้ออนไลน์เชิงโต้ตอบ เรื่อง พฤติกรรมของเสียง รายวิชาวิทยาศาสตร์กายภาพ 2 (ม.5) ตามหลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน และหนังสือเรียน สสวท." />
+
+  <!-- Thai Academic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet" />
+
+  <!-- KaTeX CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+    crossorigin="anonymous"></script>
+
+  <!-- Site Styles & Script -->
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="./app.js"></script>
+</head>
+
+<body>
+  <!-- Reading Progress Bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="reading-progress"></div>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="ซ่อนหรือแสดงเมนูสารบัญบทเรียน"
+          aria-expanded="true">
+          ☰ ซ่อน/แสดงสารบัญ
+        </button>
+        <div class="brand-badge" aria-hidden="true">บท 5</div>
+        <div class="brand-text">
+          <span class="brand-title">พฤติกรรมของเสียง (Sound Behavior)</span>
+          <span class="brand-sub">วิทยาศาสตร์กายภาพ 2 ชั้นมัธยมศึกษาปีที่ 5 • อ้างอิง สสวท.</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a href="#sim-resonance" class="btn btn-outline btn-sm btn-hide-sm">จำลองการสั่นพ้อง</a>
+        <a href="#sim-beat" class="btn btn-outline btn-sm btn-hide-sm">จำลองบีต</a>
+        <a href="#sim-doppler" class="btn btn-outline btn-sm btn-hide-sm">จำลองดอปเพลอร์</a>
+        <a href="#module-quiz" class="btn btn-primary btn-sm">ทำแบบทดสอบ (20 ข้อ)</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout-shell" id="layout-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" aria-label="เมนูนำทางบทเรียน">
+      <div class="sidebar-header">
+        <p class="sidebar-heading">สารบัญบทเรียน (บทที่ 5)</p>
+        <button type="button" class="sidebar-close-btn" id="sidebar-close-btn" aria-label="ซ่อนเมนูด้านซ้าย">◀
+          ซ่อน</button>
+      </div>
+      <ul class="nav-list">
+        <li>
+          <a href="#overview" class="nav-link active">
+            <span class="nav-badge">0</span> ภาพรวมและจุดประสงค์
+          </a>
+        </li>
+        <li>
+          <div class="nav-group-row">
+            <a href="#module-1" class="nav-link">
+              <span class="nav-badge">5.1</span> พฤติกรรมของเสียง
+            </a>
+            <button type="button" class="nav-toggle-btn" data-target="sublist-1" aria-expanded="true"
+              aria-label="พับหรือกางหัวข้อย่อย 5.1">▾</button>
+          </div>
+          <ul class="nav-sublist" id="sublist-1">
+            <li><a href="#sec-reflection" class="nav-sublink">5.1.1 การสะท้อนของเสียง</a></li>
+            <li><a href="#sec-refraction" class="nav-sublink">5.1.2 การหักเหของเสียง</a></li>
+            <li><a href="#sec-diffraction" class="nav-sublink">5.1.3 การเลี้ยวเบนของเสียง</a></li>
+            <li><a href="#sec-superposition" class="nav-sublink">5.1.4 การรวมกันของคลื่นเสียง</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-group-row">
+            <a href="#module-2" class="nav-link">
+              <span class="nav-badge">5.2</span> การได้ยินเสียง
+            </a>
+            <button type="button" class="nav-toggle-btn" data-target="sublist-2" aria-expanded="true"
+              aria-label="พับหรือกางหัวข้อย่อย 5.2">▾</button>
+          </div>
+          <ul class="nav-sublist" id="sublist-2">
+            <li><a href="#sec-intensity" class="nav-sublink">5.2.1 ความเข้มเสียงและระดับเสียง</a></li>
+            <li><a href="#sec-frequency" class="nav-sublink">5.2.2 ความถี่เสียงและช่วงการได้ยิน</a></li>
+            <li><a href="#sec-perception-graph" class="nav-sublink">5.2.3 ผลของความถี่และระดับเสียง</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-group-row">
+            <a href="#module-3" class="nav-link">
+              <span class="nav-badge">5.3</span> ปรากฏการณ์อื่น ๆ ของเสียง
+            </a>
+            <button type="button" class="nav-toggle-btn" data-target="sublist-3" aria-expanded="true"
+              aria-label="พับหรือกางหัวข้อย่อย 5.3">▾</button>
+          </div>
+          <ul class="nav-sublist" id="sublist-3">
+            <li><a href="#sec-echo" class="nav-sublink">5.3.1 เสียงสะท้อนกลับ (Echo)</a></li>
+            <li><a href="#sec-resonance" class="nav-sublink">5.3.2 การสั่นพ้องของเสียง + Simulator</a></li>
+            <li><a href="#sec-beats" class="nav-sublink">5.3.3 บีต (Beats) + Simulator</a></li>
+            <li><a href="#sec-doppler" class="nav-sublink">5.3.4 ดอปเพลอร์ + Simulator</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#module-4" class="nav-link">
+            <span class="nav-badge">5.4</span> ประโยชน์ของเสียงในด้านต่าง ๆ
+          </a>
+        </li>
+        <li>
+          <a href="#module-5" class="nav-link">
+            <span class="nav-badge">5.5</span> สรุปเนื้อหาและแบบฝึกหัดท้ายบท
+          </a>
+        </li>
+        <li>
+          <a href="#module-quiz" class="nav-link">
+            <span class="nav-badge">ทดสอบ</span> แบบทดสอบวัดความรู้ (2 ชุด)
+          </a>
+        </li>
+      </ul>
+
+      <div class="sidebar-card">
+        <strong>คำแนะนำการใช้งาน</strong>
+        <p style="margin: 0.35rem 0 0; font-size: 0.83rem;">
+          สื่อการเรียนรู้นี้ประกอบด้วยแบบจำลองทางฟิสิกส์เชิงโต้ตอบ 3 ชุด พร้อมระบบสังเคราะห์เสียง (Web Audio API)
+          กดปุ่มเปิดเสียงในแต่ละแบบจำลองเพื่อฟังปรากฏการณ์จริง
+        </p>
+      </div>
+    </aside>
+
+    <!-- Main Curriculum Content -->
+    <main class="main-content">
+      <!-- Hero & Learning Objectives -->
+      <section id="overview" class="hero-card">
+        <span class="hero-tag">วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 • บทที่ 5</span>
+        <h1>บทที่ 5 พฤติกรรมของเสียงและการได้ยิน</h1>
+        <p>
+          มนุษย์ได้สัมผัสกับเสียงตลอดเวลามาตั้งแต่แรกเกิด ในชีวิตประจำวันเราเกี่ยวข้องกับเสียงทั้งเพื่อการสื่อสาร ดนตรี
+          และการประยุกต์ใช้ทางเทคโนโลยี <strong>คำถามสำคัญ:</strong> พฤติกรรมของเสียงมีอะไรบ้าง เกิดขึ้นเมื่อใด
+          และสามารถนำความรู้เกี่ยวกับเสียงไปประยุกต์ใช้ประโยชน์ได้อย่างไร
+        </p>
+
+        <div class="hero-grid">
+          <div class="hero-stat">
+            <strong>5.1 พฤติกรรมของเสียง</strong>
+            <span>การสะท้อน การหักเห การเลี้ยวเบน และการรวมกันของคลื่นเสียง</span>
+          </div>
+          <div class="hero-stat">
+            <strong>5.2 การได้ยินเสียง</strong>
+            <span>กำลังเสียง ความเข้มเสียง ระดับเสียง (dB) ความถี่ และอันตรายต่อหู</span>
+          </div>
+          <div class="hero-stat">
+            <strong>5.3 ปรากฏการณ์ของเสียง</strong>
+            <span>เสียงสะท้อนกลับ (Echo) การสั่นพ้อง บีต และปรากฏการณ์ดอปเพลอร์</span>
+          </div>
+          <div class="hero-stat">
+            <strong>5.4 ประโยชน์ของเสียง</strong>
+            <span>การแพทย์ (อัลตราซาวนด์) ประมง-เดินเรือ (โซนาร์) วิศวกรรม และอะคูสติก</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Objectives & Prior Knowledge -->
+      <section class="module-card" aria-label="จุดประสงค์การเรียนรู้และความรู้ก่อนเรียน">
+        <div class="two-col">
+          <div class="callout callout-knowledge" style="margin: 0;">
+            <div class="callout-title">🎯 จุดประสงค์การเรียนรู้ประจำบทที่ 5</div>
+            <ol style="font-size: 0.93rem; margin-bottom: 0;">
+              <li>สังเกตและอธิบายการสะท้อน การหักเห การเลี้ยวเบน และการรวมคลื่นของคลื่นเสียง</li>
+              <li>อธิบายความเข้มเสียง กำลังเสียง ระดับเสียง และความสัมพันธ์ระหว่างความเข้มเสียงกับระดับเสียง</li>
+              <li>อธิบายผลของความถี่และระดับเสียงที่มีต่อการได้ยินเสียงของมนุษย์</li>
+              <li>สังเกตและอธิบายการเกิดเสียงสะท้อนกลับ บีต การสั่นพ้อง และปรากฏการณ์ดอปเพลอร์</li>
+              <li>ยกตัวอย่างการนำความรู้เกี่ยวกับเสียงไปใช้ประโยชน์ในชีวิตประจำวันและด้านต่าง ๆ</li>
+            </ol>
+          </div>
+          <div class="callout callout-activity" style="margin: 0;">
+            <div class="callout-title">📚 ความรู้ก่อนเรียนและพื้นฐานคลื่นเสียง</div>
+            <ul style="font-size: 0.93rem; margin-bottom: 0;">
+              <li>คลื่นเสียงเป็น <strong>คลื่นกลตามยาว (Longitudinal Mechanical Wave)</strong>
+                ที่ต้องอาศัยตัวกลางในการเคลื่อนที่</li>
+              <li>เมื่อแหล่งกำเนิดเสียงสั่น อนุภาคอากาศโดยรอบจะสั่นตามแนวการเคลื่อนที่ของคลื่น ทำให้เกิด <strong>ส่วนอัด
+                  (Compression)</strong> ที่มีความดันอากาศสูงกว่าปกติ สลับกับ <strong>ส่วนขยาย (Rarefaction)</strong>
+                ที่มีความดันอากาศต่ำกว่าปกติ</li>
+              <li>ความสัมพันธ์พื้นฐานของคลื่นเสียงคือ $v = f\lambda$
+                เมื่ออัตราเร็วของเสียงขึ้นอยู่กับชนิดและอุณหภูมิของตัวกลาง</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="formula-block">
+          <div class="formula-box">
+            <span class="formula-label">สมการพื้นฐานของคลื่นเสียง</span>
+            $$v = f\lambda = \frac{|\overset{\rightharpoonup}{s}|}{\Delta t}$$
+          </div>
+          <div class="formula-breakdown">
+            <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$v = |\overset{\rightharpoonup}{v}|$</td>
+                  <td>อัตราเร็วของคลื่นเสียง (ขนาดของเวกเตอร์ความเร็วคลื่นเสียง $\overset{\rightharpoonup}{v}$)</td>
+                  <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                </tr>
+                <tr>
+                  <td>$f$</td>
+                  <td>ความถี่ของคลื่นเสียง (จำนวนรอบการสั่นใน 1 วินาที)</td>
+                  <td>เฮิรตซ์ ($\text{Hz}$) หรือ $\text{s}^{-1}$</td>
+                </tr>
+                <tr>
+                  <td>$\lambda$</td>
+                  <td>ความยาวคลื่นเสียง (ระยะห่างระหว่างส่วนอัดที่อยู่ติดกันหรือส่วนขยายที่อยู่ติดกัน)</td>
+                  <td>เมตร ($\text{m}$)</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{s}$</td>
+                  <td>เวกเตอร์การกระจัดของการเคลื่อนที่ของหน้าคลื่นเสียงในช่วงเวลา $\Delta t$</td>
+                  <td>เมตร ($\text{m}$)</td>
+                </tr>
+                <tr>
+                  <td>$\Delta t$</td>
+                  <td>ช่วงเวลาที่คลื่นเสียงใช้ในการเคลื่อนที่</td>
+                  <td>วินาที ($\text{s}$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===============================================================
+           MODULE 1: 5.1 พฤติกรรมของเสียง
+           =============================================================== -->
+      <article id="module-1" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 5.1</span>
+            <h2 style="margin: 0.35rem 0 0;">5.1 พฤติกรรมของเสียง (Behaviors of Sound)</h2>
+          </div>
+        </div>
+
+        <p>
+          คลื่นกลทั่วไปแสดงพฤติกรรมสำคัญ 4 ประการ ได้แก่ <strong>การสะท้อน การหักเห การเลี้ยวเบน
+            และการรวมกันของคลื่น</strong> เนื่องจากเสียงเป็นคลื่นกลที่ถ่ายโอนพลังงานผ่านการสั่นของอนุภาคตัวกลาง
+          เสียงจึงแสดงพฤติกรรมทั้ง 4 ประการเช่นเดียวกับคลื่นกลชนิดอื่น
+        </p>
+
+        <!-- 5.1.1 การสะท้อน -->
+        <section id="sec-reflection" class="sub-section">
+          <h3 class="sub-title">5.1.1 การสะท้อนของเสียง (Reflection of Sound)</h3>
+          <p>
+            เมื่อคลื่นเสียงเคลื่อนที่ไปตกกระทบสิ่งกีดขวางหรือรอยต่อของตัวกลางที่มีความหนาแน่นต่างกันมาก
+            เสียงจะเกิดการสะท้อนกลับเข้ามาในตัวกลางเดิม โดยเป็นไปตาม <strong>กฎการสะท้อนของคลื่น</strong>
+          </p>
+
+          <div class="callout callout-activity">
+            <div class="callout-title">🧪 กิจกรรม 5.1 การสะท้อนของเสียง (หนังสือเรียน สสวท. หน้า 152)</div>
+            <p style="margin-bottom: 0.5rem;">
+              <strong>วัสดุอุปกรณ์:</strong> แหล่งกำเนิดเสียง 1 ชุด, ท่อปลายเปิด 2 ท่อ, สิ่งกีดขวางผิวเรียบแข็ง 1 อัน
+            </p>
+            <ol style="margin-bottom: 0.6rem;">
+              <li>วางแหล่งกำเนิดเสียงชิดปากปลายท่อส่งเสียง แล้วหันปลายท่ออีกด้านให้ทำมุมใด ๆ กับฉากกั้นผิวเรียบแข็ง</li>
+              <li>นำท่อรับเสียงอีกท่อหนึ่งหันไปรับฟังเสียงที่ฉากกั้น แล้วแนบหูที่ปลายท่อรับเสียง</li>
+              <li>เปรียบเทียบความดังของเสียงที่ฟังได้ในขณะมีฉากกั้นผิวเรียบแข็ง กับเมื่อนำสิ่งกีดขวางออก
+                และทดลองเปลี่ยนฉากกั้นเป็นวัสดุอ่อนนุ่ม เช่น แผ่นโฟม หรือฟองน้ำ (ลองทำดู หน้า 167)</li>
+            </ol>
+            <p style="margin-bottom: 0;">
+              <strong>สรุปผลกิจกรรม:</strong> ขณะมีสิ่งกีดขวางผิวเรียบแข็ง จะได้ยินเสียงผ่านท่อรับเสียง
+              <strong>ดังชัดเจนกว่า</strong> ขณะไม่มีสิ่งกีดขวาง และชัดเจนกว่าการใช้แผ่นโฟมหรือฟองน้ำ
+              แสดงว่าเสียงเกิดการสะท้อนที่ฉากกั้นได้ดีเมื่อพื้นผิวเรียบและแข็ง
+            </p>
+          </div>
+
+          <figure class="figure-box">
+            <img src="./assets/images/reflection-sound.svg"
+              alt="แผนภาพกิจกรรม 5.1 กฎการสะท้อนของเสียงและการดูดกลืนเสียงของพื้นผิว" />
+            <figcaption class="figure-caption">ภาพที่ 1: การจัดกิจกรรม 5.1 กฎการสะท้อนของเสียง ($\theta_i = \theta_r$)
+              และการเปรียบเทียบพื้นผิวสะท้อนกับวัสดุดูดกลืนเสียง</figcaption>
+          </figure>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">กฎการสะท้อนของคลื่นเสียง</span>
+              $$\theta_i = \theta_r$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$\theta_i$</td>
+                    <td>มุมตกกระทบ (มุมระหว่างทิศทางของรังสีเสียงตกกระทบ $\overset{\rightharpoonup}{v}_i$ กับเส้นแนวฉาก)
+                    </td>
+                    <td>เรเดียน ($\text{rad}$) หรือ องศา ($^\circ$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\theta_r$</td>
+                    <td>มุมสะท้อน (มุมระหว่างทิศทางของรังสีเสียงสะท้อน $\overset{\rightharpoonup}{v}_r$ กับเส้นแนวฉาก)
+                    </td>
+                    <td>เรเดียน ($\text{rad}$) หรือ องศา ($^\circ$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="info-tile">
+              <h4>ปัจจัยที่ทำให้สะท้อนเสียงได้ดี</h4>
+              <ul>
+                <li>พื้นผิวของสิ่งกีดขวางมีลักษณะ <strong>เรียบ แข็ง และมีความหนาแน่นสูง</strong> เช่น ผนังปูน กระจก
+                  หน้าผาหิน แผ่นโลหะ</li>
+                <li>ขนาดของสิ่งกีดขวางต้องมีขนาดใหญ่กว่าหรือเทียบเคียงได้กับความยาวคลื่นเสียง ($\lambda$) ที่ตกกระทบ
+                </li>
+              </ul>
+            </div>
+            <div class="info-tile">
+              <h4>ปัจจัยที่ทำให้ดูดกลืนเสียงได้ดี</h4>
+              <ul>
+                <li>พื้นผิวมีลักษณะ <strong>ขรุขระ อ่อนนุ่ม มีรูพรุน</strong> เช่น แผ่นโฟม ฟองน้ำ พรม ผ้าม่านหนา ใยแก้ว
+                </li>
+                <li>พลังงานกลของคลื่นเสียงบางส่วนจะถูกเปลี่ยนเป็นพลังงานความร้อนภายในช่องอากาศเล็ก ๆ ของวัสดุ
+                  ลดการสะท้อนกลับของเสียง</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5.1.2 การหักเห -->
+        <section id="sec-refraction" class="sub-section">
+          <h3 class="sub-title">5.1.2 การหักเหของเสียง (Refraction of Sound)</h3>
+          <p>
+            การหักเหของเสียงเกิดขึ้นเมื่อคลื่นเสียงเคลื่อนที่ผ่านตัวกลางที่ต่างชนิดกัน หรือผ่านตัวกลางชนิดเดียวกันแต่มี
+            <strong>อุณหภูมิแตกต่างกัน</strong> ส่งผลให้อัตราเร็วของเสียง ($\overset{\rightharpoonup}{v}$) เปลี่ยนแปลงไป
+            และเกิดการเปลี่ยนทิศทางการเคลื่อนที่ของคลื่นเสียง (ความถี่ $f$ ยังคงเท่าเดิม)
+          </p>
+
+          <div class="callout callout-knowledge">
+            <div class="callout-title">⚡ เหตุใดจึงเห็นแสงฟ้าแลบแต่ไม่ได้ยินเสียงฟ้าร้อง? (รูป 5.2)</div>
+            <p style="margin-bottom: 0;">
+              ในวันที่มีเมฆฝนฟ้าคะนอง อากาศชั้นบนมีอุณหภูมิต่ำกว่าอากาศชั้นล่าง
+              เมื่อเสียงฟ้าร้องเคลื่อนที่จากด้านบนลงสู่ด้านล่าง อัตราเร็วของเสียงจะค่อย ๆ เพิ่มขึ้นทีละน้อยตลอดเส้นทาง
+              ทำให้ทิศทางการเคลื่อนที่ของเสียง <strong>หักเหเบนออกจากเส้นแนวฉาก (โค้งกลับขึ้นด้านบน)</strong>
+              ต่อเนื่องกันจนข้ามศีรษะของผู้สังเกตไป ผู้สังเกตบนพื้นดินจึงมองเห็นแสงฟ้าแลบแต่ไม่ได้ยินเสียงฟ้าร้อง
+            </p>
+          </div>
+
+          <figure class="figure-box">
+            <img src="./assets/images/refraction-sound.svg"
+              alt="แผนภาพการหักเหของเสียงฟ้าร้องและการหักเหในเวลากลางวันและกลางคืน" />
+            <figcaption class="figure-caption">ภาพที่ 2: การหักเหของเสียงฟ้าร้อง (รูป 5.2)
+              และการเปรียบเทียบทิศทางการโค้งของคลื่นเสียงในเวลากลางวันและกลางคืน</figcaption>
+          </figure>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">สมการอัตราเร็วเสียงในอากาศกับอุณหภูมิ และกฎของสเนลล์ (Snell's Law)</span>
+              $$v = 331\sqrt{1 + \frac{t}{273}} \approx 331 + 0.6t \qquad \text{และ} \qquad
+              \frac{\sin\theta_1}{\sin\theta_2} =
+              \frac{|\overset{\rightharpoonup}{v}_1|}{|\overset{\rightharpoonup}{v}_2|} = \frac{\lambda_1}{\lambda_2}$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$v$</td>
+                    <td>อัตราเร็วของเสียงในอากาศที่อุณหภูมิ $t$ (ค่าประมาณเชิงเส้นใช้ได้ดีในช่วง $-20^\circ\text{C}$ ถึง
+                      $40^\circ\text{C}$)</td>
+                    <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$t$</td>
+                    <td>อุณหภูมิของอากาศในหน่วยองศาเซลเซียส</td>
+                    <td>องศาเซลเซียส ($^\circ\text{C}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\theta_1, \theta_2$</td>
+                    <td>มุมตกกระทบในบริเวณที่ 1 และมุมหักเหในบริเวณที่ 2 (วัดเทียบกับเส้นแนวฉาก)</td>
+                    <td>เรเดียน ($\text{rad}$) หรือ องศา ($^\circ$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\overset{\rightharpoonup}{v}_1, \overset{\rightharpoonup}{v}_2$</td>
+                    <td>ความเร็วของคลื่นเสียงในตัวกลางหรือชั้นอากาศบริเวณที่ 1 และบริเวณที่ 2 ตามลำดับ</td>
+                    <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\lambda_1, \lambda_2$</td>
+                    <td>ความยาวคลื่นเสียงในบริเวณที่ 1 และบริเวณที่ 2 ตามลำดับ (โดยความถี่ $f$ คงตัว)</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="info-tile">
+              <h4>☀️ การหักเหของเสียงในเวลากลางวัน</h4>
+              <p style="margin-bottom: 0;">
+                พื้นดินได้รับความร้อนจากดวงอาทิตย์ ทำให้อากาศใกล้พื้นดินมีอุณหภูมิ <strong>สูงกว่า</strong> อากาศชั้นบน
+                ($v_{\text{ล่าง}} > v_{\text{บน}}$) คลื่นเสียงส่วนล่างเคลื่อนที่เร็วกว่าส่วนบน หน้าคลื่นจึงเอียงขึ้น
+                ทำให้รังสีเสียง <strong>หักเหโค้งขึ้นด้านบน</strong>
+                ผู้ฟังที่อยู่ไกลบนพื้นจึงได้ยินเสียงไม่ชัดหรือไม่ได้ยิน
+              </p>
+            </div>
+            <div class="info-tile">
+              <h4>🌙 การหักเหของเสียงในเวลากลางคืน</h4>
+              <p style="margin-bottom: 0;">
+                พื้นดินคายความร้อนออกได้เร็วกว่าอากาศด้านบน ทำให้อากาศใกล้พื้นดินมีอุณหภูมิ <strong>ต่ำกว่า</strong>
+                อากาศชั้นบน ($v_{\text{ล่าง}} < v_{\text{บน}}$) คลื่นเสียงส่วนบนเคลื่อนที่เร็วกว่าส่วนล่าง รังสีเสียงจึง
+                  <strong>หักเหโค้งลงสู่พื้นดิน</strong> ทำให้เวลากลางคืนได้ยินเสียงจากระยะไกลได้ชัดเจนกว่ากลางวัน
+              </p>
+            </div>
+          </div>
+
+          <!-- Interactive Calculator 1: Speed & Echo Distance -->
+          <div class="sim-card" aria-label="เครื่องคำนวณอัตราเร็วเสียงและระยะสะท้อนกลับ">
+            <div class="sim-header">
+              <div>
+                <span class="sim-badge">เครื่องมือคำนวณโต้ตอบ</span>
+                <h4 style="margin: 0.35rem 0 0;">คำนวณอัตราเร็วเสียงตามอุณหภูมิอากาศและระยะทางขั้นต่ำของเสียงสะท้อนกลับ
+                </h4>
+              </div>
+            </div>
+            <div class="controls-grid">
+              <div class="control-group">
+                <label class="control-label" for="calc-temp">
+                  <span>อุณหภูมิอากาศ ($t$)</span>
+                  <span class="control-val" id="calc-temp-val">25 °C</span>
+                </label>
+                <input type="range" id="calc-temp" min="-10" max="50" step="1" value="25" />
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="calc-freq-wave">
+                  <span>ความถี่เสียง ($f$) สำหรับหาความยาวคลื่น</span>
+                  <span class="control-val" id="calc-freq-wave-val">1000 Hz</span>
+                </label>
+                <input type="range" id="calc-freq-wave" min="100" max="5000" step="50" value="1000" />
+              </div>
+            </div>
+            <div class="sim-readout">
+              <div class="readout-pill">
+                <span>อัตราเร็วเสียง ($v \approx 331 + 0.6t$)</span>
+                <strong id="out-speed-approx">346.0 m/s</strong>
+              </div>
+              <div class="readout-pill">
+                <span>อัตราเร็วเสียงแม่นยำ ($331\sqrt{1+t/273}$)</span>
+                <strong id="out-speed-exact">345.8 m/s</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ความยาวคลื่นเสียง ($\lambda = v/f$)</span>
+                <strong id="out-wavelength">0.346 m</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ระยะกำแพงขั้นต่ำที่เกิด Echo ($\Delta t = 0.1\text{ s}$)</span>
+                <strong id="out-echo-dist">17.30 m</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5.1.3 การเลี้ยวเบน -->
+        <section id="sec-diffraction" class="sub-section">
+          <h3 class="sub-title">5.1.3 การเลี้ยวเบนของเสียง (Diffraction of Sound)</h3>
+          <p>
+            เมื่อคลื่นเสียงเคลื่อนที่ไปพบสิ่งกีดขวางหรือผ่านช่องเปิด (เช่น ช่องประตู หน้าต่าง หรือมุมอาคาร)
+            หน้าคลื่นส่วนที่ขอบของสิ่งกีดขวางจะทำตัวเสมือนแหล่งกำเนิดคลื่นใหม่ (ตามหลักของฮอยเกนส์) ส่งผลให้เสียงสามารถ
+            <strong>แผ่กระจายอ้อมขอบของวัตถุไปยังบริเวณด้านหลังสิ่งกีดขวางได้</strong>
+            เราจึงสามารถได้ยินเสียงพูดคุยหรือเสียงจากภายในห้องได้แม้จะมองไม่เห็นแหล่งกำเนิดเสียง
+            (เพราะแสงมีความยาวคลื่นสั้นมาก จึงเลี้ยวเบนอ้อมสิ่งกีดขวางขนาดใหญ่ได้น้อยกว่าคลื่นเสียงมาก)
+          </p>
+
+          <div class="callout callout-activity">
+            <div class="callout-title">🧪 กิจกรรม 5.2 การเลี้ยวเบนของเสียง (หนังสือเรียน สสวท. หน้า 154–155)</div>
+            <p style="margin-bottom: 0;">
+              เมื่อเปิดแหล่งกำเนิดเสียงในห้องเรียน แล้วให้นักเรียนยืนฟังนอกห้องเรียนที่ตำแหน่ง <strong>A, B และ
+                C</strong> ซึ่งมีผนังห้องบดบังทำให้มองไม่เห็นแหล่งกำเนิดเสียง
+              นักเรียนยังสามารถได้ยินเสียงจากในห้องเรียนได้
+              เนื่องจากคลื่นเสียงเดินทางผ่านขอบช่องประตูและช่องหน้าต่างแล้วเกิดการเลี้ยวเบนอ้อมขอบช่องเปิดมายังผู้ฟัง
+              โดยเสียงที่มีความยาวคลื่นใกล้เคียงหรือมากกว่าความกว้างช่องเปิด ($\lambda \gtrsim d$) จะเลี้ยวเบนได้ชัดเจน
+              เสียงทุ้ม (ความถี่ต่ำ, $\lambda$ ยาว) จึงเลี้ยวเบนอ้อมสิ่งกีดขวางได้ดีกว่าเสียงแหลม (ความถี่สูง, $\lambda$
+              สั้น)
+            </p>
+          </div>
+        </section>
+
+        <!-- 5.1.4 การรวมกันของคลื่นเสียง -->
+        <section id="sec-superposition" class="sub-section">
+          <h3 class="sub-title">5.1.4 การรวมกันของคลื่นเสียง (Superposition &amp; Interference of Sound)</h3>
+          <p>
+            เมื่อคลื่นเสียงตั้งแต่ 2 ขบวนขึ้นไปเคลื่อนที่มาพบกัน ณ ตำแหน่งเดียวกันในตัวกลาง จะเกิด
+            <strong>การรวมกันของคลื่น (Superposition)</strong> หากแหล่งกำเนิดเสียงทั้งสองเป็น <strong>แหล่งกำเนิดอาพันธ์
+              (Coherent Sources)</strong> คือ มีความถี่เท่ากันและมีเฟสสัมพันธ์คงตัว (เช่น ลำโพง 2
+            ตัวต่อจากเครื่องกำเนิดสัญญาณเดียวกันในกิจกรรม 5.3) จะเกิดลวดลาย <strong>การแทรกสอด (Interference)</strong>
+            ที่ตำแหน่งต่าง ๆ คงที่:
+          </p>
+          <ul>
+            <li><strong>การรวมคลื่นแบบเสริม (Constructive Interference):</strong> เกิดเมื่อส่วนอัดพบส่วนอัด
+              หรือส่วนขยายพบส่วนขยาย ความดันอากาศเปลี่ยนแปลงมากกว่าปกติ ผู้ฟังจะได้ยิน <strong>เสียงดังมากกว่าปกติ
+                (แนวปฏิบัพ, Antinode: $A$)</strong></li>
+            <li><strong>การรวมคลื่นแบบหักล้าง (Destructive Interference):</strong> เกิดเมื่อส่วนอัดพบส่วนขยาย
+              ความดันอากาศเปลี่ยนแปลงน้อยกว่าปกติหรือหักล้างกัน ผู้ฟังจะได้ยิน <strong>เสียงค่อยกว่าปกติหรือเงียบ
+                (แนวบัพ, Node: $N$)</strong></li>
+          </ul>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">เงื่อนไขผลต่างระยะทางของการแทรกสอดจากแหล่งกำเนิดอาพันธ์เฟสตรงกัน</span>
+              $$\text{แนวเสริม (เสียงดัง, } A\text{): } |S_1P - S_2P| = n\lambda \qquad (n = 0, 1, 2, \dots)$$
+              $$\text{แนวหักล้าง (เสียงค่อย, } N\text{): } |S_1P - S_2P| = \left(n - \frac{1}{2}\right)\lambda \qquad (n
+              = 1, 2, 3, \dots)$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$S_1P, S_2P$</td>
+                    <td>ระยะทางจากแหล่งกำเนิดเสียงอาพันธ์ $S_1$ และ $S_2$ ไปยังจุดสังเกต $P$</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$n$</td>
+                    <td>ลำดับที่ของแนวปฏิบัพ ($n = 0, 1, 2, \dots$) หรือแนวบัพ ($n = 1, 2, 3, \dots$)</td>
+                    <td>ไม่มีหน่วย (จำนวนเต็ม)</td>
+                  </tr>
+                  <tr>
+                    <td>$\lambda$</td>
+                    <td>ความยาวคลื่นเสียงของแหล่งกำเนิดทั้งสอง</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <figure class="figure-box">
+            <img src="./assets/images/diffraction-interference.svg"
+              alt="แผนภาพกิจกรรม 5.2 การเลี้ยวเบน กิจกรรม 5.3 การแทรกสอดของลำโพงคู่ และกราฟส่วนอัดส่วนขยาย" />
+            <figcaption class="figure-caption">ภาพที่ 3: (ก) กิจกรรม 5.2 การเลี้ยวเบนของเสียงผ่านช่องประตู (ข) กิจกรรม
+              5.3 การแทรกสอดจากลำโพงคู่ และ (ค) คลื่นความดันอากาศ (ส่วนอัด-ส่วนขยาย)</figcaption>
+          </figure>
+
+          <!-- ตรวจสอบความเข้าใจ 5.1 -->
+          <div class="callout">
+            <div class="callout-title">✅ ตรวจสอบความเข้าใจ 5.1 (หนังสือเรียน สสวท. หน้า 158)</div>
+            <details class="answer-box">
+              <summary>1. ถ้าตะโกนใส่กำแพงซึ่งเป็นสิ่งกีดขวางและได้ยินเสียงกลับมา เป็นเพราะพฤติกรรมใดของเสียง</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> เกิดจาก <strong>การสะท้อนของเสียง</strong>
+                เมื่อคลื่นเสียงเคลื่อนที่ไปกระทบกับกำแพงซึ่งเป็นสิ่งกีดขวางที่มีผิวแข็งและเรียบ
+                เสียงจะสะท้อนกลับมายังผู้พูดในตัวกลางเดิม
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>2. เมื่อเราเห็นฟ้าแลบแล้วเตรียมยกมือขึ้นอุดหู แต่กลับไม่ได้ยินเสียงฟ้าร้อง เพราะเหตุใด</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> เกิดจาก <strong>การหักเหของเสียง</strong>
+                เนื่องจากอากาศด้านบนมีอุณหภูมิต่ำกว่าอากาศใกล้พื้นดิน
+                ทำให้อัตราเร็วของเสียงเพิ่มขึ้นเมื่อเคลื่อนที่ลงมาด้านล่าง เสียงฟ้าร้องจึงค่อย ๆ
+                หักเหเบนทิศทางโค้งขึ้นด้านบนจนไม่สามารถเดินทางมาถึงผู้ฟังบนพื้นดินได้
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>3. ในหอประชุมของโรงเรียนที่มีลำโพงตั้งอยู่ด้านหน้าเวที 2 ตัว
+                ผู้ฟังที่นั่งอยู่ในแถวขนานกับหน้าเวที แต่ละตำแหน่งจะได้ยินเสียงดังเท่ากันหรือไม่ อย่างไร</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> <strong>ได้ยินเสียงดังไม่เท่ากัน</strong>
+                ในแต่ละตำแหน่งจะมีเสียงดังมากกว่าปกติสลับกับเสียงค่อยกว่าปกติ เนื่องจากการรวมกันของคลื่นเสียง
+                (การแทรกสอด) จากลำโพงทั้ง 2 ตัว โดยจุดที่รวมกันแบบเสริมจะได้ยินเสียงดัง
+                และจุดที่รวมกันแบบหักล้างจะได้ยินเสียงค่อย
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>4. นักเรียนสามารถได้ยินเสียงคนคุยกันจากคนละด้านของมุมตึกหรือไม่ เพราะพฤติกรรมใดของเสียง</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> <strong>ได้ยิน</strong> แม้จะมองไม่เห็นผู้พูด เกิดจากพฤติกรรม
+                <strong>การเลี้ยวเบนของเสียง</strong> ที่คลื่นเสียงสามารถเดินทางอ้อมขอบมุมตึกมายังหูของผู้ฟังได้
+              </div>
+            </details>
+          </div>
+        </section>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 2: 5.2 การได้ยินเสียง
+           =============================================================== -->
+      <article id="module-2" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 5.2</span>
+            <h2 style="margin: 0.35rem 0 0;">5.2 การได้ยินเสียง (Sound Perception &amp; Hearing)</h2>
+          </div>
+        </div>
+
+        <!-- 5.2.1 ความเข้มเสียงและระดับเสียง -->
+        <section id="sec-intensity" class="sub-section">
+          <h3 class="sub-title">5.2.1 ความเข้มเสียงและระดับเสียง (Sound Intensity &amp; Sound Level)</h3>
+          <p>
+            การที่เราได้ยินเสียงดังมากหรือค่อย (ดัง-เบา) ขึ้นอยู่กับปัจจัยหลัก 2 ประการ คือ
+            <strong>กำลังเสียงของแหล่งกำเนิด</strong> (เช่น การปรับปุ่มเพิ่ม-ลดเสียงโทรทัศน์ในรูป 5.6) และ
+            <strong>ระยะทางระหว่างแหล่งกำเนิดเสียงกับผู้ฟัง</strong>
+          </p>
+          <ul>
+            <li><strong>กำลังเสียง ($P$):</strong> ปริมาณพลังงานเสียงที่ส่งออกจากแหล่งกำเนิดเสียงในหนึ่งหน่วยเวลา
+              มีหน่วยเป็นจูลต่อวินาที ($\text{J/s}$) หรือ <strong>วัตต์ ($\text{W}$)</strong></li>
+            <li><strong>ความเข้มเสียง ($I$):</strong> กำลังเสียงที่ตกตั้งฉากลงบนพื้นที่ 1 หน่วยพื้นที่
+              (หรือพลังงานเสียงที่ตกตั้งฉากบน 1 หน่วยพื้นที่ใน 1 หน่วยเวลา) มีหน่วยเป็น <strong>วัตต์ต่อตารางเมตร
+                ($\text{W/m}^2$)</strong></li>
+          </ul>
+          <p>
+            สำหรับแหล่งกำเนิดเสียงที่มีลักษณะเป็นจุดแผ่กำลังเสียงออกทุกทิศทางเท่า ๆ กัน
+            พื้นที่รองรับในแนวตั้งฉากจะเป็นผิวทรงกลมที่มีพื้นที่ $A = 4\pi R^2$ ดังรูป 5.7 เมื่อระยะห่าง $R$
+            เพิ่มขึ้นเป็น 2 เท่า ($2R$) พื้นที่รับเสียงจะขยายเป็น 4 เท่า ทำให้ความเข้มเสียงลดลงเหลือ $\frac{1}{4}$ เท่า
+            (แปรผกผันกับกำลังสองของระยะห่าง)
+          </p>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">สมการความเข้มเสียงและสมการความเข้มเสียงสำหรับแหล่งกำเนิดแบบจุด</span>
+              $$I = \frac{E}{A\Delta t} = \frac{P}{A} = \frac{P}{4\pi R^2}$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$I$</td>
+                    <td>ความเข้มเสียง (Sound Intensity)</td>
+                    <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
+                  </tr>
+                  <tr>
+                    <td>$P$</td>
+                    <td>กำลังเสียงของแหล่งกำเนิด ($P = E/\Delta t$)</td>
+                    <td>วัตต์ ($\text{W}$) หรือ $\text{J/s}$</td>
+                  </tr>
+                  <tr>
+                    <td>$E$</td>
+                    <td>พลังงานเสียงที่ส่งผ่านพื้นที่ $A$ ในช่วงเวลา $\Delta t$</td>
+                    <td>จูล ($\text{J}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$A$</td>
+                    <td>พื้นที่ที่รองรับคลื่นเสียงในแนวตั้งฉากกับทิศทางความเร็วคลื่นเสียง $\overset{\rightharpoonup}{v}$
+                    </td>
+                    <td>ตารางเมตร ($\text{m}^2$)</td>
+                  </tr>
+                  <tr>
+                    <td>$R$</td>
+                    <td>ระยะห่างจากแหล่งกำเนิดเสียงแบบจุดถึงตำแหน่งผู้ฟัง ($R = |\overset{\rightharpoonup}{r}|$)</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <p>
+            <strong>ระดับเสียง ($\beta$):</strong> ที่ความถี่ $1,000\text{ Hz}$ หูของคนปกติเริ่มได้ยินเสียงที่ความเข้ม
+            $I_0 = 10^{-12}\text{ W/m}^2$ และเริ่มเจ็บปวดหูที่ความเข้ม $1\text{ W/m}^2$
+            จะเห็นว่าช่วงความเข้มเสียงที่มนุษย์ได้ยินกว้างมากถึง $10^{12}$ เท่า
+            เพื่อความสะดวกจึงกำหนดสเกลลอการิทึมเรียกว่า <strong>ระดับเสียง (Sound Intensity Level, $\beta$)</strong>
+            มีหน่วยเป็น <strong>เดซิเบล ($\text{dB}$)</strong>
+          </p>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">สมการระดับเสียงและความสัมพันธ์การเปรียบเทียบระดับเสียง</span>
+              $$\beta = 10 \log_{10}\left(\frac{I}{I_0}\right) \qquad \text{และ} \qquad \Delta\beta = \beta_2 - \beta_1
+              = 10 \log_{10}\left(\frac{I_2}{I_1}\right) = 20 \log_{10}\left(\frac{R_1}{R_2}\right)$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI / หน่วยที่ใช้</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$\beta$</td>
+                    <td>ระดับเสียง (Sound Intensity Level)</td>
+                    <td>เดซิเบล ($\text{dB}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$I$</td>
+                    <td>ความเข้มเสียง ณ ตำแหน่งที่พิจารณา</td>
+                    <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
+                  </tr>
+                  <tr>
+                    <td>$I_0$</td>
+                    <td>ความเข้มเสียงอ้างอิงที่มนุษย์เริ่มได้ยิน ($I_0 = 1.0 \times 10^{-12}\text{ W/m}^2$ เทียบเท่า
+                      $0\text{ dB}$)</td>
+                    <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
+                  </tr>
+                  <tr>
+                    <td>$I_1, I_2$</td>
+                    <td>ความเข้มเสียงที่ตำแหน่งหรือสภาวะที่ 1 และที่ 2</td>
+                    <td>วัตต์ต่อตารางเมตร ($\text{W/m}^2$)</td>
+                  </tr>
+                  <tr>
+                    <td>$R_1, R_2$</td>
+                    <td>ระยะห่างจากแหล่งกำเนิดเสียงแบบจุดกำลังคงตัว ณ ตำแหน่งที่ 1 และที่ 2</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div>
+              <h4>ตาราง 5.1 ระดับเสียงโดยประมาณและความเข้มเสียงจากแหล่งกำเนิดเสียงต่าง ๆ</h4>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>แหล่งกำเนิดเสียง</th>
+                      <th>ระดับเสียง (dB)</th>
+                      <th>ความเข้มเสียง ($\text{W/m}^2$)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>ขีดเริ่มของการได้ยิน (-)</td>
+                      <td>0</td>
+                      <td>$1.0 \times 10^{-12}$</td>
+                    </tr>
+                    <tr>
+                      <td>การหายใจปกติ</td>
+                      <td>10</td>
+                      <td>$1.0 \times 10^{-11}$</td>
+                    </tr>
+                    <tr>
+                      <td>การกระซิบ (ที่ระยะห่าง 1 เมตร)</td>
+                      <td>20</td>
+                      <td>$1.0 \times 10^{-10}$</td>
+                    </tr>
+                    <tr>
+                      <td>ห้องสมุด</td>
+                      <td>40</td>
+                      <td>$1.0 \times 10^{-8}$</td>
+                    </tr>
+                    <tr>
+                      <td>สำนักงาน</td>
+                      <td>50</td>
+                      <td>$1.0 \times 10^{-7}$</td>
+                    </tr>
+                    <tr>
+                      <td>การสนทนา (ที่ระยะห่าง 1 เมตร)</td>
+                      <td>60</td>
+                      <td>$1.0 \times 10^{-6}$</td>
+                    </tr>
+                    <tr>
+                      <td>ถนนที่มีการจราจรหนาแน่น</td>
+                      <td>80</td>
+                      <td>$1.0 \times 10^{-4}$</td>
+                    </tr>
+                    <tr>
+                      <td>เครื่องขุดถนน (ที่ระยะห่าง 1 เมตร)</td>
+                      <td>90</td>
+                      <td>$1.0 \times 10^{-3}$</td>
+                    </tr>
+                    <tr>
+                      <td>แตรรถ (ที่ระยะห่าง 2 เมตร)</td>
+                      <td>110</td>
+                      <td>$1.0 \times 10^{-1}$</td>
+                    </tr>
+                    <tr>
+                      <td>แตรรถ (ที่ระยะห่าง 1 เมตร)</td>
+                      <td>120</td>
+                      <td>$1.0 \times 10^{0}$</td>
+                    </tr>
+                    <tr>
+                      <td>เครื่องบินไอพ่น (ที่ระยะห่าง 50 เมตร)</td>
+                      <td>130</td>
+                      <td>$1.0 \times 10^{1}$</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: -0.6rem;">
+                ที่มา: หนังสือเรียนวิทยาศาสตร์กายภาพ ม.5 เล่ม 2 สสวท. หน้า 160 (ดัดแปลงจาก Tipler 1987 และ Halliday,
+                Resnick, Walker 1993)
+              </p>
+            </div>
+
+            <div>
+              <h4>ตาราง 5.2 ระดับเสียงที่ดังต่อเนื่องกับระยะเวลาที่อนุญาตให้คนงานทำงานได้ต่อวัน</h4>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>ระดับความดัง (เดซิเบล เอ)</th>
+                      <th>ระยะเวลาที่รับเสียงต่อวัน</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>80</td>
+                      <td>24 ชั่วโมง</td>
+                    </tr>
+                    <tr>
+                      <td>82</td>
+                      <td>16 ชั่วโมง</td>
+                    </tr>
+                    <tr>
+                      <td>85</td>
+                      <td>8 ชั่วโมง (มาตรฐานการทำงานปกติ)</td>
+                    </tr>
+                    <tr>
+                      <td>88</td>
+                      <td>4 ชั่วโมง</td>
+                    </tr>
+                    <tr>
+                      <td>91</td>
+                      <td>2 ชั่วโมง</td>
+                    </tr>
+                    <tr>
+                      <td>94</td>
+                      <td>1 ชั่วโมง</td>
+                    </tr>
+                    <tr>
+                      <td>97</td>
+                      <td>30 นาที</td>
+                    </tr>
+                    <tr>
+                      <td>100</td>
+                      <td>15 นาที</td>
+                    </tr>
+                    <tr>
+                      <td>103</td>
+                      <td>7.50 นาที</td>
+                    </tr>
+                    <tr>
+                      <td>106</td>
+                      <td>3.75 นาที</td>
+                    </tr>
+                    <tr>
+                      <td>109</td>
+                      <td>1.88 นาที</td>
+                    </tr>
+                    <tr>
+                      <td>112</td>
+                      <td>0.94 นาที</td>
+                    </tr>
+                    <tr>
+                      <td>115</td>
+                      <td>28.12 วินาที</td>
+                    </tr>
+                    <tr>
+                      <td>118</td>
+                      <td>14.06 วินาที</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: -0.6rem;">
+                ที่มา: สำนักความปลอดภัยแรงงาน กรมสวัสดิการและคุ้มครองแรงงาน (หนังสือเรียนหน้า 161) • ข้อสังเกต: ตั้งแต่
+                82 dBA ขึ้นไป ทุก ๆ การเพิ่มขึ้น 3 dBA ระยะเวลาที่อนุญาตจะลดลงครึ่งหนึ่ง
+              </p>
+            </div>
+          </div>
+
+          <!-- ความรู้เพิ่มเติม หน้า 162 -->
+          <div class="three-col">
+            <div class="callout callout-knowledge" style="margin: 0;">
+              <div class="callout-title">🎛️ เดซิเบล เอ (dBA)</div>
+              <p style="font-size: 0.92rem; margin-bottom: 0;">
+                ในเครื่องวัดระดับเสียง สัญญาณเสียงจะถูกเปลี่ยนเป็นสัญญาณไฟฟ้า ขยายสัญญาณครั้งแรก แล้วป้อนผ่าน
+                <strong>วงจรถ่วงน้ำหนักเอ (A-weighting)</strong>
+                หรือวงจรกรองความถี่เพื่อให้ตอบสนองใกล้เคียงกับการได้ยินของหูมนุษย์
+                จากนั้นขยายอีกครั้งเพื่อแสดงค่าบนหน้าปัด
+              </p>
+            </div>
+            <div class="callout callout-warning" style="margin: 0;">
+              <div class="callout-title">⚠️ อันตรายจากเสียงดัง</div>
+              <p style="font-size: 0.92rem; margin-bottom: 0;">
+                <strong>สูญเสียแบบชั่วคราว:</strong> รับฟังเสียงดังมาก ๆ ช่วงสั้น ๆ ทำให้หูอื้อ
+                เมื่อพักก็จะกลับคืนปกติ<br />
+                <strong>สูญเสียแบบถาวร:</strong> รับฟังเสียงดังเป็นระยะเวลานาน ทำให้เซลล์ขนใน <strong>คอเคลีย
+                  (Cochlea)</strong> ในหูชั้นในถูกทำลาย เกิดหูตึงหรือหูพิการถาวร
+              </p>
+            </div>
+            <div class="callout callout-activity" style="margin: 0;">
+              <div class="callout-title">👂 เครื่องช่วยฟัง (Hearing Aid)</div>
+              <p style="font-size: 0.92rem; margin-bottom: 0;">
+                เป็นเครื่องขยายเสียงให้ดังขึ้นสำหรับผู้มีปัญหาการได้ยิน ประกอบด้วยส่วนสำคัญ 3 ส่วน ได้แก่
+                <strong>ไมโครโฟน</strong> (ตัวรับเสียง), <strong>ตัวขยายเสียง</strong> (เพิ่มกำลังสัญญาณ) และ
+                <strong>ลำโพง</strong> (ตัวปล่อยเสียงเข้าช่องหู)
+              </p>
+            </div>
+          </div>
+
+          <!-- Interactive Calculator 2: Sound Intensity & dB -->
+          <div class="sim-card" aria-label="เครื่องคำนวณกำลังเสียง ความเข้มเสียง และระดับเสียง">
+            <div class="sim-header">
+              <div>
+                <span class="sim-badge">เครื่องมือคำนวณโต้ตอบ</span>
+                <h4 style="margin: 0.35rem 0 0;">คำนวณความเข้มเสียง ($I$) และระดับเสียง ($\beta$)
+                  จากกำลังเสียงและระยะทาง</h4>
+              </div>
+            </div>
+            <div class="controls-grid">
+              <div class="control-group">
+                <label class="control-label" for="calc-power">
+                  <span>กำลังเสียง ($P$)</span>
+                  <span class="control-val" id="calc-power-val">0.010 W</span>
+                </label>
+                <input type="range" id="calc-power" min="-5" max="2" step="0.1" value="-2" />
+                <small style="color: var(--text-muted);">ปรับสเกล $10^{-5}$ ถึง $10^{2}\text{ W}$</small>
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="calc-dist">
+                  <span>ระยะห่างจากแหล่งกำเนิด ($R$)</span>
+                  <span class="control-val" id="calc-dist-val">10.0 m</span>
+                </label>
+                <input type="range" id="calc-dist" min="1" max="100" step="0.5" value="10" />
+              </div>
+            </div>
+            <div class="sim-readout">
+              <div class="readout-pill">
+                <span>พื้นที่ผิวทรงกลม ($4\pi R^2$)</span>
+                <strong id="out-area">1,256.6 m²</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ความเข้มเสียง ($I = P/A$)</span>
+                <strong id="out-intensity">7.96 × 10<sup>-6</sup> W/m²</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ระดับเสียง ($\beta = 10\log(I/I_0)$)</span>
+                <strong id="out-db">69.0 dB</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ระดับความปลอดภัย</span>
+                <strong id="out-safety">ปลอดภัย (สนทนา/จราจร)</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5.2.2 ความถี่เสียง -->
+        <section id="sec-frequency" class="sub-section">
+          <h3 class="sub-title">5.2.2 ความถี่เสียง (Sound Frequency)</h3>
+          <p>
+            ความถี่ของเสียงเป็นปริมาณที่บอก <strong>ระดับเสียงสูง-ต่ำ (เสียงแหลม-เสียงทุ้ม)</strong>
+            โดยเสียงที่มีความถี่สูงจะได้ยินเป็น <strong>เสียงแหลม</strong> และเสียงที่มีความถี่ต่ำจะได้ยินเป็น
+            <strong>เสียงทุ้ม</strong> มนุษย์ทั่วไปสามารถได้ยินเสียงในช่วงความถี่ประมาณ <strong>$20 - 20,000\text{
+              Hz}$</strong> คลื่นเสียงที่มีความถี่นอกเหนือจากช่วงนี้แบ่งออกเป็น 2 ประเภท ได้แก่
+          </p>
+          <div class="two-col">
+            <div class="info-tile">
+              <h4>คลื่นใต้เสียง (Infrasonic Wave / อินฟราซาวนด์)</h4>
+              <p style="margin-bottom: 0;">
+                คลื่นเสียงที่มีความถี่ <strong>ต่ำกว่า $20\text{ Hz}$</strong> พบได้ในสิ่งแวดล้อมทั่วไป เช่น
+                การทำงานของเครื่องจักร เครื่องปรับอากาศ แผ่นดินไหว ภูเขาไฟระเบิด และช้างใช้สื่อสารระยะไกล
+              </p>
+            </div>
+            <div class="info-tile">
+              <h4>คลื่นเหนือเสียง (Ultrasonic Wave / อัลตราซาวนด์)</h4>
+              <p style="margin-bottom: 0;">
+                คลื่นเสียงที่มีความถี่ <strong>สูงกว่า $20,000\text{ Hz}$ ($20\text{ kHz}$)</strong>
+                เกิดจากการสั่นสะเทือนความถี่สูงมาก ใช้ประโยชน์ในทางการแพทย์ (ตรวจครรภ์ สลายนิ่ว) โซนาร์
+                และการหาเหยื่อของค้างคาวและโลมา
+              </p>
+            </div>
+          </div>
+
+          <h4>ตารางสรุปช่วงความถี่ที่ผลิตและรับรู้ได้ของสิ่งมีชีวิต (จากรูป 5.8 หน้า 163)</h4>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>สิ่งมีชีวิต</th>
+                  <th>ช่วงความถี่ที่รับรู้ได้ (Hz)</th>
+                  <th>ช่วงความถี่ที่ผลิตเสียง (Hz)</th>
+                  <th>หมายเหตุสำคัญตามหนังสือเรียน</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>คน</strong></td>
+                  <td>$20 - 20,000$</td>
+                  <td>$85 - 1,100$</td>
+                  <td>ไม่เกินช่วงคลื่นอัลตราซาวนด์</td>
+                </tr>
+                <tr>
+                  <td><strong>โลมา</strong></td>
+                  <td>$150 - 150,000$</td>
+                  <td>$7,000 - 120,000$</td>
+                  <td>รับฟังและส่งคลื่นอัลตราซาวนด์ได้สูงมาก</td>
+                </tr>
+                <tr>
+                  <td><strong>สุนัข</strong></td>
+                  <td>$15 - 50,000$</td>
+                  <td>$452 - 1,080$</td>
+                  <td>ได้ยินนกหวีดฝึกสุนัข (&gt; 20,000 Hz) ที่คนไม่ได้ยิน</td>
+                </tr>
+                <tr>
+                  <td><strong>แมว</strong></td>
+                  <td>$60 - 65,000$</td>
+                  <td>$760 - 1,520$</td>
+                  <td>ได้ยินเสียงความถี่สูงถึงระดับอัลตราซาวนด์</td>
+                </tr>
+                <tr>
+                  <td><strong>ค้างคาว</strong></td>
+                  <td>$1,000 - 120,000$</td>
+                  <td>$10,000 - 120,000$</td>
+                  <td>ใช้คลื่นอัลตราซาวนด์ระบุตำแหน่งเหยื่อในความมืด</td>
+                </tr>
+                <tr>
+                  <td><strong>หนู</strong></td>
+                  <td>$100 - 15,000$</td>
+                  <td>$7,000 - 100,000$</td>
+                  <td>ผลิตเสียงความถี่สูงเกินช่วงที่หูตัวเองรับรู้ได้ในบางช่วง</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 5.2.3 ผลของความถี่และระดับเสียง -->
+        <section id="sec-perception-graph" class="sub-section">
+          <h3 class="sub-title">5.2.3 ผลของความถี่และระดับเสียงที่มีต่อการได้ยินเสียง</h3>
+          <p>
+            ความสามารถในการได้ยินเสียงของมนุษย์ขึ้นอยู่กับทั้ง <strong>ความถี่เสียง</strong> และ
+            <strong>ระดับเสียง</strong> ร่วมกัน ดังแสดงในกราฟรูป 5.9 โดยเส้นล่างคือ <strong>ขีดเริ่มของการได้ยิน
+              (Threshold of Hearing)</strong> และเส้นบนคือ <strong>ขีดเริ่มของการเจ็บปวด (Threshold of Pain)</strong>
+          </p>
+          <ul>
+            <li>ที่ความถี่ต่ำ เช่น <strong>$50\text{ Hz}$</strong> มนุษย์จะเริ่มได้ยินที่ระดับเสียงประมาณ
+              <strong>$50\text{ dB}$</strong> และเริ่มเจ็บปวดที่ประมาณ <strong>$130\text{ dB}$</strong>
+            </li>
+            <li>ที่ความถี่สูง เช่น <strong>$10,000\text{ Hz}$</strong> มนุษย์เริ่มได้ยินที่ประมาณ <strong>$10\text{
+                dB}$</strong> และเริ่มเจ็บปวดที่ประมาณ <strong>$120\text{ dB}$</strong></li>
+            <li>หูมนุษย์มีความไวในการรับเสียงสูงสุดในช่วงความถี่ประมาณ <strong>$2,000 - 5,000\text{ Hz}$</strong>
+              ซึ่งเป็นช่วงที่สามารถได้ยินเสียงที่มีระดับเสียงต่ำกว่า $0\text{ dB}$ ได้</li>
+          </ul>
+
+          <figure class="figure-box">
+            <img src="./assets/images/intensity-hearing-graph.svg"
+              alt="แผนภาพรูป 5.7 การแผ่กำลังเสียงทรงกลม รูป 5.8 ช่วงความถี่สิ่งมีชีวิต และรูป 5.9 กราฟขีดเริ่มการได้ยินกับขีดเริ่มความเจ็บปวด" />
+            <figcaption class="figure-caption">ภาพที่ 4: (ก) รูป 5.7 การแผ่กำลังเสียงทรงกลม (ข) รูป 5.8
+              ช่วงความถี่ของสิ่งมีชีวิต และ (ค) รูป 5.9 กราฟขีดเริ่มการได้ยินและขีดเริ่มความเจ็บปวด</figcaption>
+          </figure>
+
+          <!-- ตรวจสอบความเข้าใจ 5.2 -->
+          <div class="callout">
+            <div class="callout-title">✅ ตรวจสอบความเข้าใจ 5.2 (หนังสือเรียน สสวท. หน้า 165)</div>
+            <details class="answer-box">
+              <summary>1. การได้ยินเสียงดัง-ค่อย เกี่ยวข้องกับกำลังเสียงของแหล่งกำเนิดอย่างไร</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> เมื่อระยะห่างคงตัว หากแหล่งกำเนิดเสียงมี <strong>กำลังเสียงมากขึ้น</strong>
+                จะให้ความเข้มเสียงและระดับเสียงมากขึ้น ทำให้ผู้ฟังได้ยินเสียง <strong>ดังมากขึ้น</strong>
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>2. การได้ยินเสียงดัง-ค่อย เกี่ยวข้องกับความเข้มเสียงอย่างไร</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> ความเข้มเสียงมากทำให้ระดับเสียงสูงขึ้นและได้ยินเสียงดังมาก
+                ส่วนความเข้มเสียงน้อยทำให้ระดับเสียงต่ำลงและได้ยินเสียงค่อยลง
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>3. ความเข้มเสียงเกี่ยวข้องกับกำลังเสียงของแหล่งกำเนิดและระยะห่างจากแหล่งกำเนิดเสียงอย่างไร
+              </summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> ความเข้มเสียง <strong>แปรผันตรง</strong> กับกำลังเสียงของแหล่งกำเนิด
+                และสำหรับแหล่งกำเนิดเสียงที่แผ่ทุกทิศทาง ความเข้มเสียงจะ <strong>แปรผกผันกับกำลังสองของระยะห่าง</strong>
+                ($I = \frac{P}{4\pi R^2}$)
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>4. เมื่อพิจารณาร่วมกันถึงผลของความถี่และระดับเสียงที่มีผลต่อการได้ยินเสียง
+                เสียงที่มีระดับเสียงต่ำกว่า 0 เดซิเบล สามารถได้ยินที่ช่วงความถี่ประมาณเท่าใด</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> จากกราฟรูป 5.9 เส้นขีดเริ่มของการได้ยินลดต่ำลงกว่า $0\text{ dB}$
+                ในช่วงความถี่ประมาณ <strong>$2,000 - 5,000\text{ Hz}$</strong>
+                (ซึ่งเป็นช่วงความถี่ที่หูมนุษย์ไวต่อเสียงมากที่สุด)
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>5. จากตารางที่ 5.1 เมื่อความเข้มเสียงเปลี่ยนไป 10 เท่า ระดับเสียงจะเปลี่ยนไปกี่เดซิเบล</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> เปลี่ยนไป <strong>$10\text{ dB}$</strong> เนื่องจาก $\Delta\beta =
+                10\log_{10}(10) = 10 \times 1 = 10\text{ dB}$
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>6. จากตาราง 5.1 ถ้าระดับเสียงเปลี่ยนไป 30 เดซิเบล ความเข้มเสียงจะเปลี่ยนไปกี่เท่า</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> เปลี่ยนไป <strong>$1,000$ เท่า ($10^3$ เท่า)</strong> เนื่องจาก $30 =
+                10\log_{10}(I_2/I_1) \implies \frac{I_2}{I_1} = 10^3 = 1,000$ เท่า
+              </div>
+            </details>
+          </div>
+        </section>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 3: 5.3 ปรากฏการณ์อื่น ๆ ของเสียง
+           =============================================================== -->
+      <article id="module-3" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 5.3</span>
+            <h2 style="margin: 0.35rem 0 0;">5.3 ปรากฏการณ์อื่น ๆ ของเสียง (Other Sound Phenomena)</h2>
+          </div>
+        </div>
+
+        <!-- 5.3.1 เสียงสะท้อนกลับ -->
+        <section id="sec-echo" class="sub-section">
+          <h3 class="sub-title">5.3.1 การได้ยินเสียงสะท้อนกลับ (Echo) และการกังวาน (Reverberation)</h3>
+          <p>
+            เมื่อเราพูดหรือตะโกนออกไป เสียงที่ได้ยินครั้งแรกจะยังคงค้างอยู่ในระบบประสาทการได้ยินของมนุษย์นานประมาณ
+            <strong>$\frac{1}{10}$ วินาที ($0.1\text{ s}$)</strong>
+            ดังนั้นเมื่อเสียงเดินทางไปกระทบสิ่งกีดขวางแล้วสะท้อนกลับมา จะเกิดผลต่อการได้ยิน 2 ลักษณะ:
+          </p>
+          <ul>
+            <li><strong>เสียงสะท้อนกลับ (Echo):</strong> เกิดขึ้นเมื่อเสียงสะท้อนใช้เวลาเดินทางไปและกลับรวมแล้ว
+              <strong>มากกว่าหรือเท่ากับ $0.1\text{ s}$</strong> ($\Delta t \ge 0.1\text{ s}$)
+              ทำให้ผู้ฟังแยกเสียงต้นกำเนิดกับเสียงที่สะท้อนกลับมาเป็นเสียงซ้ำอีก 1 ครั้งชัดเจน เช่น
+              การตะโกนเข้าหาหน้าผาหรือในห้องโถงขนาดใหญ่ (ที่อัตราเร็วเสียง $340\text{ m/s}$
+              ต้องห่างจากฉากสะท้อนอย่างน้อย $d = \frac{340 \times 0.1}{2} = 17\text{ m}$)
+            </li>
+            <li><strong>การกังวานหรือการก้องของเสียง (Reverberation):</strong>
+              เกิดขึ้นเมื่อเสียงสะท้อนกลับมาถึงหูในเวลาน้อยกว่า $0.1\text{ s}$ ($\Delta t &lt; 0.1\text{ s}$)
+              เสียงสะท้อนจะซ้อนทับกับเสียงเดิม ทำให้ได้ยินเสียงต่อเนื่องยาวนานกว่าปกติ เช่น การร้องเพลงในห้องน้ำ</li>
+          </ul>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">สมการเงื่อนไขการเกิดเสียงสะท้อนกลับ (Echo)</span>
+              $$\Delta t = \frac{2d}{|\overset{\rightharpoonup}{v}|} \ge 0.1\text{ s} \qquad \implies \qquad d_{\min} =
+              \frac{|\overset{\rightharpoonup}{v}|(0.1)}{2} = 0.05|\overset{\rightharpoonup}{v}|$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$\Delta t$</td>
+                    <td>เวลาทั้งหมดที่คลื่นเสียงเดินทางไปกระทบสิ่งกีดขวางและสะท้อนกลับมายังผู้ฟัง</td>
+                    <td>วินาที ($\text{s}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$d$</td>
+                    <td>ระยะห่างระหว่างผู้ฟัง (แหล่งกำเนิด) กับสิ่งกีดขวางผิวสะท้อน (ไป-กลับ รวมระยะทาง $2d$)</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$d_{\min}$</td>
+                    <td>ระยะห่างขั้นต่ำที่เริ่มได้ยินเสียงสะท้อนกลับแยกจากเสียงเดิมชัดเจน</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\overset{\rightharpoonup}{v}$</td>
+                    <td>ความเร็วของคลื่นเสียงในอากาศขณะนั้น</td>
+                    <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="callout callout-knowledge">
+            <div class="callout-title">🏛️ รู้หรือไม่: การออกแบบห้องเพื่อลดเสียงสะท้อนกลับ (หน้า 166)</div>
+            <p style="margin-bottom: 0;">
+              ในการออกแบบหอประชุม โรงภาพยนตร์ ห้องจัดแสดง หรือห้องบันทึกเสียง
+              ต้องลดการสะท้อนกลับและการก้องที่ไม่พึงประสงค์ โดยใช้วิธี <strong>ทำฝ้าเพดานหรือผนังให้เป็นหลืบ
+                ทำพื้นไล่ระดับ ใช้วัสดุที่อ่อนนุ่มหรือมีรูพรุน เช่น แผ่นบุผนังดูดซับเสียง ปูพรมที่พื้น
+                และติดผ้าม่านหนา</strong>
+            </p>
+          </div>
+        </section>
+
+        <!-- 5.3.2 การสั่นพ้อง -->
+        <section id="sec-resonance" class="sub-section">
+          <h3 class="sub-title">5.3.2 การสั่นพ้องของเสียง (Resonance of Sound)</h3>
+          <p>
+            <strong>การสั่นพ้องของเสียง</strong>
+            เกิดขึ้นเมื่อลำอากาศในท่อหรือช่องว่างถูกกระตุ้นด้วยคลื่นเสียงที่มีความถี่ตรงกับ <strong>ความถี่ธรรมชาติ
+              (Natural Frequency)</strong> ค่าหนึ่งของลำอากาศนั้น ทำให้เกิดคลื่นนิ่ง (Standing Wave)
+            ที่มีความแอมพลิจูดการสั่นมากที่สุดและได้ยิน <strong>เสียงดังมากที่สุด</strong>
+          </p>
+
+          <div class="callout callout-activity">
+            <div class="callout-title">🧪 กิจกรรม 5.4 การสั่นพ้องของเสียง (หลอดเรโซแนนซ์ หน้า 167–168)</div>
+            <p style="margin-bottom: 0;">
+              จุ่มท่อพีวีซีปลายเปิดลงในถังน้ำแล้วค่อย ๆ เลื่อนท่อให้จมลงเพื่อเปลี่ยนความยาวลำอากาศ $L$
+              ขณะจ่อแหล่งกำเนิดเสียงความถี่ $1,000\text{ Hz}$, $2,000\text{ Hz}$ และ $3,000\text{ Hz}$ ที่ปากท่อ
+              จะได้ยินเสียงดังมากที่สุดเป็นจังหวะหลายครั้ง (ครั้งที่ 1 ที่ $L_1 = \frac{\lambda}{4}$, ครั้งที่ 2 ที่
+              $L_2 = \frac{3\lambda}{4}$, ครั้งที่ 3 ที่ $L_3 = \frac{5\lambda}{4}$)
+              โดยระยะห่างระหว่างตำแหน่งที่เกิดการสั่นพ้องติดกันมีค่าเท่ากับ $\Delta L = \frac{\lambda}{2}$ เสมอ
+              เมื่อเพิ่มความถี่ ความยาวคลื่น $\lambda$ จะสั้นลง ทำให้ความยาวลำอากาศขณะเกิดเสียงดังมากที่สุดลดลงตามไปด้วย
+            </p>
+          </div>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">สมการความถี่การสั่นพ้องในท่อปลายปิด 1 ด้าน และท่อปลายเปิด 2 ด้าน</span>
+              $$\text{ท่อปลายปิด 1 ด้าน: } L_n = \frac{(2n-1)\lambda}{4}, \quad f_n =
+              \frac{(2n-1)|\overset{\rightharpoonup}{v}|}{4L} \quad (n = 1, 2, 3, \dots)$$
+              $$\text{ท่อปลายเปิด 2 ด้าน: } L_n = \frac{n\lambda}{2}, \quad f_n =
+              \frac{n|\overset{\rightharpoonup}{v}|}{2L} \quad (n = 1, 2, 3, \dots)$$
+              $$\text{ระยะระหว่างการสั่นพ้องติดกันในหลอดเรโซแนนซ์: } \Delta L = L_{n+1} - L_n = \frac{\lambda}{2}$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$L, L_n$</td>
+                    <td>ความยาวของลำอากาศในท่อที่เกิดการสั่นพ้องลำดับที่ $n$ (ปลายเปิดเป็นปฏิบัพ $A$, ปลายปิดเป็นบัพ
+                      $N$)</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$f_n$</td>
+                    <td>ความถี่ธรรมชาติ (ความถี่สั่นพ้อง) ลำดับที่ $n$ ของลำอากาศ</td>
+                    <td>เฮิรตซ์ ($\text{Hz}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$n$</td>
+                    <td>ลำดับของการสั่นพ้อง ($n=1$ คือความถี่หลักมูล; ท่อปลายปิด 1 ด้านมีเฉพาะฮาร์มอนิกคี่)</td>
+                    <td>ไม่มีหน่วย (จำนวนเต็มบวก)</td>
+                  </tr>
+                  <tr>
+                    <td>$\overset{\rightharpoonup}{v}$</td>
+                    <td>ความเร็วของคลื่นเสียงในอากาศภายในท่อ</td>
+                    <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\lambda$</td>
+                    <td>ความยาวคลื่นเสียงที่ทำให้เกิดคลื่นนิ่งในท่อ</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\Delta L$</td>
+                    <td>ผลต่างความยาวลำอากาศระหว่างตำแหน่งที่เกิดการสั่นพ้องติดกัน 2 ครั้ง</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <figure class="figure-box">
+            <img src="./assets/images/echo-resonance.svg"
+              alt="แผนภาพการเกิดเสียงสะท้อนกลับและการสั่นพ้องในท่อปลายปิด 1 ด้าน และท่อปลายเปิด 2 ด้าน" />
+            <figcaption class="figure-caption">ภาพที่ 5: (ก) เงื่อนไขเสียงสะท้อนกลับ (ข) ตำแหน่งบัพ ($N$) และปฏิบัพ
+              ($A$) ในท่อปลายปิด 1 ด้าน และ (ค) ท่อปลายเปิด 2 ด้าน</figcaption>
+          </figure>
+
+          <p>
+            <strong>การประยุกต์ในชีวิตประจำวัน:</strong> เครื่องดนตรีประเภทเป่า เช่น ขลุ่ย แซกโซโฟน ทรัมเป็ต
+            ใช้การเปิด-ปิดรูนิ้วหรือท่อลมเพื่อปรับความยาวลำอากาศให้ได้ความถี่ธรรมชาติเป็นตัวโน้ตต่าง ๆ
+            นอกจากนี้การเปล่งเสียงของมนุษย์เกิดจากลมจากปอดผ่านท่อลมไปสั่น <strong>เส้นเสียง (Vocal Cords)</strong>
+            ในกล่องเสียง แล้วเกิดการสั่นพ้องปรับแต่งโทนเสียงในคอหอย ช่องปาก และโพรงจมูก (หน้า 170)
+          </p>
+
+          <!-- Canvas Simulator 1: Air Column Resonance -->
+          <div id="sim-resonance" class="sim-card" aria-label="แบบจำลองหลอดเรโซแนนซ์">
+            <div class="sim-header">
+              <div>
+                <span class="sim-badge">Interactive Canvas Simulator 1</span>
+                <h3 style="margin: 0.35rem 0 0;">แบบจำลองการสั่นพ้องของเสียงในหลอดเรโซแนนซ์ (Air Column Resonance)</h3>
+              </div>
+              <div class="sim-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="res-audio-btn">🔊 เปิดเสียงจำลอง</button>
+                <button type="button" class="btn btn-outline btn-sm" id="res-snap-btn">🎯
+                  เลื่อนไปยังตำแหน่งสั่นพ้องถัดไป</button>
+              </div>
+            </div>
+            <p style="font-size: 0.92rem; margin-bottom: 0.85rem;">
+              ปรับความยาวลำอากาศ ($L$) ความถี่ของแหล่งกำเนิดเสียง ($f$) และรูปแบบท่อ เพื่อสังเกตตำแหน่ง <strong>บัพ
+                ($N$)</strong> และ <strong>ปฏิบัพ ($A$)</strong> พร้อมความดังเสียงที่เกิดขึ้นเมื่อ $L$
+              ตรงกับเงื่อนไขการสั่นพ้อง
+            </p>
+            <div class="canvas-frame">
+              <canvas id="resonance-canvas" class="sim-canvas" width="840" height="290"></canvas>
+            </div>
+            <div class="controls-grid">
+              <div class="control-group">
+                <label class="control-label" for="res-length">
+                  <span>ความยาวลำอากาศ ($L$)</span>
+                  <span class="control-val" id="res-length-val">0.250 m (25.0 cm)</span>
+                </label>
+                <input type="range" id="res-length" min="0.05" max="1.00" step="0.005" value="0.25" />
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="res-freq">
+                  <span>ความถี่แหล่งกำเนิด ($f$)</span>
+                  <span class="control-val" id="res-freq-val">680 Hz</span>
+                </label>
+                <input type="range" id="res-freq" min="250" max="1500" step="10" value="680" />
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="res-type">
+                  <span>ประเภทของท่อ (อัตราเร็วเสียง 340 m/s)</span>
+                </label>
+                <select id="res-type">
+                  <option value="closed">ท่อปลายปิด 1 ด้าน (กิจกรรม 5.4)</option>
+                  <option value="open">ท่อปลายเปิด 2 ด้าน (เช่น ขลุ่ย)</option>
+                </select>
+              </div>
+            </div>
+            <div class="sim-readout">
+              <div class="readout-pill">
+                <span>ความยาวคลื่น ($\lambda = v/f$)</span>
+                <strong id="res-lambda-out">0.500 m</strong>
+              </div>
+              <div class="readout-pill">
+                <span>อัตราส่วนความยาวท่อ ($L/\lambda$)</span>
+                <strong id="res-ratio-out">0.50 λ</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ดัชนีความเข้มการสั่นพ้อง</span>
+                <strong id="res-strength-out">8% (ไม่สั่นพ้อง)</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ตำแหน่งสั่นพ้องใกล้สุด ($L_n$)</span>
+                <strong id="res-target-out">L₁ = 0.125 m</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5.3.3 บีต -->
+        <section id="sec-beats" class="sub-section">
+          <h3 class="sub-title">5.3.3 บีตของเสียง (Beats)</h3>
+          <p>
+            <strong>บีต (Beats)</strong> เป็นปรากฏการณ์การแทรกสอดของคลื่นเสียง 2 ขบวนที่มี
+            <strong>ความถี่แตกต่างกันเล็กน้อย</strong> เคลื่อนที่มารวมกัน ทำให้ผู้ฟังได้ยินเสียง
+            <strong>ดังและค่อยสลับกันเป็นจังหวะสม่ำเสมอ</strong> (จังหวะดังเกิดจากการรวมคลื่นแบบเสริม
+            และจังหวะค่อยเกิดจากการรวมคลื่นแบบหักล้าง)
+          </p>
+          <p>
+            จำนวนครั้งที่ได้ยินเสียงดัง (หรือเสียงค่อย) ในเวลา 1 วินาที เรียกว่า <strong>ความถี่บีต ($f_B$)</strong>
+            ซึ่งมนุษย์สามารถแยกแยะจังหวะบีตได้ดีเมื่อความถี่แตกต่างกันไม่มากนัก (โดยทั่วไป $f_B \le 7-10\text{ Hz}$
+            ตามกิจกรรม 5.5 ทดลองเทียบ $440\text{ Hz}$ กับ $442\text{ Hz}$, $445\text{ Hz}$ และ $460\text{ Hz}$)
+            นิยมใช้ในการปรับเทียบเสียงเครื่องดนตรี เช่น การตั้งสายกีตาร์หรือขิมให้ตรงกับความถี่มาตรฐานจากหลอดเทียบเสียง
+            เมื่อปรับจนเสียงดังสม่ำเสมอไม่เกิดบีต ($f_B = 0$) แสดงว่าความถี่เท่ากันแล้ว
+          </p>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">สมการความถี่บีต คาบบีต และความถี่เสียงเฉลี่ยที่ได้ยิน</span>
+              $$f_B = |f_1 - f_2|, \qquad T_B = \frac{1}{f_B}, \qquad f_{\text{avg}} = \frac{f_1 + f_2}{2}$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$f_B$</td>
+                    <td>ความถี่บีต (จำนวนจังหวะเสียงดังสลับค่อยที่ได้ยินใน 1 วินาที)</td>
+                    <td>เฮิรตซ์ ($\text{Hz}$) หรือ ครั้ง/วินาที</td>
+                  </tr>
+                  <tr>
+                    <td>$f_1, f_2$</td>
+                    <td>ความถี่ของคลื่นเสียงจากแหล่งกำเนิดที่ 1 และที่ 2 ตามลำดับ</td>
+                    <td>เฮิรตซ์ ($\text{Hz}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$T_B$</td>
+                    <td>คาบของบีต (ช่วงเวลาระหว่างเสียงดัง 2 ครั้งที่อยู่ติดกัน)</td>
+                    <td>วินาที ($\text{s}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$f_{\text{avg}}$</td>
+                    <td>ความถี่เฉลี่ยของเสียงที่หูรับรู้ระดับเสียงสูง-ต่ำขณะเกิดบีต</td>
+                    <td>เฮิรตซ์ ($\text{Hz}$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <figure class="figure-box">
+            <img src="./assets/images/beat-wave-diagram.svg" alt="แผนภาพรูป 5.14 การรวมคลื่นเสียง 2 ความถี่เกิดบีต" />
+            <figcaption class="figure-caption">ภาพที่ 6: การรวมคลื่นเสียงความถี่ $f_1$ และ $f_2$ ที่ต่างกันเล็กน้อย
+              ทำให้เกิดคลื่นรวมที่มีแอมพลิจูดเปลี่ยนเป็นจังหวะดัง-ค่อย (รูป 5.14)</figcaption>
+          </figure>
+
+          <!-- Canvas Simulator 2: Beat Frequency -->
+          <div id="sim-beat" class="sim-card" aria-label="แบบจำลองความถี่บีตของเสียง">
+            <div class="sim-header">
+              <div>
+                <span class="sim-badge">Interactive Canvas Simulator 2</span>
+                <h3 style="margin: 0.35rem 0 0;">แบบจำลองความถี่บีต (Beat Frequency Simulator)</h3>
+              </div>
+              <div class="sim-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="beat-pause-btn">⏸ หยุดกราฟ</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="beat-audio-btn">🔊 เปิดเสียงสังเคราะห์ 2
+                  ความถี่</button>
+                <button type="button" class="btn btn-outline btn-sm" id="beat-match-btn">🎵 ตั้งให้เท่ากัน (440
+                  Hz)</button>
+              </div>
+            </div>
+            <p style="font-size: 0.92rem; margin-bottom: 0.85rem;">
+              ปรับความถี่ $f_1$ และ $f_2$ หรือกดหยุดกราฟ/ปรับความเร็ว
+              เพื่อสังเกตกราฟคลื่นทั้งสองขบวนและคลื่นรวมที่แสดงขอบเขตแอมพลิจูด (Envelope)
+              พร้อมกดเปิดเสียงเพื่อฟังจังหวะเสียงดัง-ค่อยที่เปลี่ยนไปตามค่า $f_B = |f_1 - f_2|$
+            </p>
+            <div class="canvas-frame">
+              <canvas id="beat-canvas" class="sim-canvas" width="840" height="310"></canvas>
+            </div>
+            <div class="controls-grid">
+              <div class="control-group">
+                <label class="control-label" for="beat-f1">
+                  <span>ความถี่เสียงที่ 1 ($f_1$)</span>
+                  <span class="control-val" id="beat-f1-val">440 Hz</span>
+                </label>
+                <input type="range" id="beat-f1" min="400" max="480" step="1" value="440" />
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="beat-f2">
+                  <span>ความถี่เสียงที่ 2 ($f_2$)</span>
+                  <span class="control-val" id="beat-f2-val">444 Hz</span>
+                </label>
+                <input type="range" id="beat-f2" min="400" max="480" step="1" value="444" />
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="beat-speed">
+                  <span>ความเร็วการเลื่อนกราฟ</span>
+                  <span class="control-val" id="beat-speed-val">0.6x</span>
+                </label>
+                <input type="range" id="beat-speed" min="0.1" max="2.0" step="0.1" value="0.6" />
+              </div>
+            </div>
+            <div class="sim-readout">
+              <div class="readout-pill">
+                <span>ความถี่บีต ($f_B = |f_1 - f_2|$)</span>
+                <strong id="beat-fb-out">4 Hz (4 ครั้ง/วินาที)</strong>
+              </div>
+              <div class="readout-pill">
+                <span>คาบบีต ($T_B = 1/f_B$)</span>
+                <strong id="beat-tb-out">0.25 s</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ความถี่เฉลี่ยที่ได้ยิน ($f_{\text{avg}}$)</span>
+                <strong id="beat-favg-out">442.0 Hz</strong>
+              </div>
+              <div class="readout-pill">
+                <span>การรับรู้ของหูมนุษย์</span>
+                <strong id="beat-status-out">ได้ยินจังหวะดัง-ค่อยชัดเจน</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5.3.4 ปรากฏการณ์ดอปเพลอร์ -->
+        <section id="sec-doppler" class="sub-section">
+          <h3 class="sub-title">5.3.4 ปรากฏการณ์ดอปเพลอร์ (Doppler Effect) และคลื่นกระแทกเบื้องต้น</h3>
+          <p>
+            <strong>ปรากฏการณ์ดอปเพลอร์</strong> คือปรากฏการณ์ที่ผู้ฟังได้ยินเสียงที่มี
+            <strong>ความถี่เปลี่ยนไปจากความถี่จริงของแหล่งกำเนิด</strong>
+            (แม้แหล่งกำเนิดเสียงจะสั่นด้วยความถี่เดิมก็ตาม) เมื่อมีการเคลื่อนที่สัมพัทธ์ระหว่างแหล่งกำเนิดเสียงกับผู้ฟัง
+            ดังนี้:
+          </p>
+          <ul>
+            <li><strong>กรณีแหล่งกำเนิดเสียงเคลื่อนที่ ($\overset{\rightharpoonup}{v}_s \ne
+                \overset{\rightharpoonup}{0}$) โดยผู้ฟังอยู่นิ่ง ($\overset{\rightharpoonup}{v}_o =
+                \overset{\rightharpoonup}{0}$) (รูป 5.15):</strong> ด้านหน้าของแหล่งกำเนิดเสียง
+              สันคลื่นจะถูกบีบอัดเข้ามาชิดกันกว่าเดิม ทำให้ <strong>ความยาวคลื่น $\lambda$ สั้นลง</strong>
+              แต่ความเร็วเสียงในอากาศเท่าเดิม ส่งผลให้ความถี่ที่ผู้ฟังได้ยิน <strong>สูงขึ้น (เสียงแหลมขึ้น)</strong>
+              ส่วนด้านหลัง สันคลื่นอยู่ห่างกันมากขึ้น ทำให้ <strong>ความยาวคลื่น $\lambda$ ยาวขึ้น</strong>
+              ความถี่ที่ได้ยินจึง <strong>ต่ำลง (เสียงทุ้มลง)</strong></li>
+            <li><strong>กรณีผู้ฟังเคลื่อนที่ ($\overset{\rightharpoonup}{v}_o \ne \overset{\rightharpoonup}{0}$)
+                โดยแหล่งกำเนิดเสียงอยู่นิ่ง ($\overset{\rightharpoonup}{v}_s = \overset{\rightharpoonup}{0}$) (รูป
+                5.16):</strong> หน้าคลื่นในอากาศยังคงเป็นวงกลมร่วมศูนย์กลาง ($\lambda$ เท่าเดิม)
+              แต่เมื่อผู้ฟังเคลื่อนที่เข้าหาแหล่งกำเนิด จะพบสันคลื่นถัดกันได้เร็วขึ้น (จำนวนสันคลื่นต่อวินาทีมากขึ้น)
+              จึงได้ยิน <strong>เสียงสูงขึ้น</strong> และเมื่อเคลื่อนที่ออกห่างจะพบสันคลื่นช้าลง จึงได้ยิน
+              <strong>เสียงต่ำลง</strong>
+            </li>
+            <li><strong>กรณีทั้งแหล่งกำเนิดและผู้ฟังเคลื่อนที่:</strong> จะเกิดผลรวมของการเปลี่ยนแปลงความถี่ทั้งสองส่วน
+              <em>ยกเว้น</em> กรณีที่ทั้งคู่เคลื่อนที่ไปในทิศทางเดียวกันด้วยความเร็วเท่ากัน
+              ($\overset{\rightharpoonup}{v}_s = \overset{\rightharpoonup}{v}_o$)
+              ความถี่ที่ได้ยินจะเท่ากับความถี่จริงไม่เปลี่ยนแปลง
+            </li>
+          </ul>
+
+          <div class="formula-block">
+            <div class="formula-box">
+              <span class="formula-label">สมการปรากฏการณ์ดอปเพลอร์และเลขมัค (คลื่นกระแทกเมื่อ
+                $|\overset{\rightharpoonup}{v}_s| &gt; |\overset{\rightharpoonup}{v}|$)</span>
+              $$f' = f \left(\frac{|\overset{\rightharpoonup}{v}| \pm
+              |\overset{\rightharpoonup}{v}_o|}{|\overset{\rightharpoonup}{v}| \mp
+              |\overset{\rightharpoonup}{v}_s|}\right), \qquad \lambda_{\text{หน้า}} =
+              \frac{|\overset{\rightharpoonup}{v}| - |\overset{\rightharpoonup}{v}_s|}{f}, \qquad \lambda_{\text{หลัง}}
+              = \frac{|\overset{\rightharpoonup}{v}| + |\overset{\rightharpoonup}{v}_s|}{f}$$
+              $$\text{เลขมัค (Mach Number): } \text{Ma} =
+              \frac{|\overset{\rightharpoonup}{v}_s|}{|\overset{\rightharpoonup}{v}|} = \frac{1}{\sin\theta}$$
+            </div>
+            <div class="formula-breakdown">
+              <div class="formula-breakdown-title">หลักการใช้เครื่องหมายและความหมายของตัวแปร
+                (ทุกปริมาณความเร็วอ้างอิงเวกเตอร์)</div>
+              <table class="var-table">
+                <thead>
+                  <tr>
+                    <th>สัญลักษณ์</th>
+                    <th>ความหมายทางกายภาพ</th>
+                    <th>หน่วย SI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>$f'$</td>
+                    <td>ความถี่ปรากฏของเสียงที่ผู้ฟังได้ยิน</td>
+                    <td>เฮิรตซ์ ($\text{Hz}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$f$</td>
+                    <td>ความถี่จริงของแหล่งกำเนิดเสียง</td>
+                    <td>เฮิรตซ์ ($\text{Hz}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\overset{\rightharpoonup}{v}$</td>
+                    <td>ความเร็วของคลื่นเสียงในอากาศ (เทียบกับตัวกลางอากาศ)</td>
+                    <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\overset{\rightharpoonup}{v}_o$</td>
+                    <td>ความเร็วของผู้ฟัง/ผู้สังเกต (ตัวเศษใช้ $+$ เมื่อเคลื่อนที่ <em>เข้าหา</em> แหล่งกำเนิด, ใช้ $-$
+                      เมื่อ <em>ออกห่าง</em>)</td>
+                    <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\overset{\rightharpoonup}{v}_s$</td>
+                    <td>ความเร็วของแหล่งกำเนิดเสียง (ตัวส่วนใช้ $-$ เมื่อเคลื่อนที่ <em>เข้าหา</em> ผู้ฟัง, ใช้ $+$
+                      เมื่อ <em>ออกห่าง</em>)</td>
+                    <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\lambda_{\text{หน้า}}, \lambda_{\text{หลัง}}$</td>
+                    <td>ความยาวคลื่นเสียงด้านหน้าและด้านหลังของแหล่งกำเนิดที่เคลื่อนที่</td>
+                    <td>เมตร ($\text{m}$)</td>
+                  </tr>
+                  <tr>
+                    <td>$\text{Ma}, \theta$</td>
+                    <td>เลขมัค และครึ่งหนึ่งของมุมยอดกรวยคลื่นกระแทก (Shock Wave / โซนิกบูม เมื่อ
+                      $|\overset{\rightharpoonup}{v}_s| &gt; |\overset{\rightharpoonup}{v}|$)</td>
+                    <td>ไม่มีหน่วย / องศา ($^\circ$)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <figure class="figure-box">
+            <img src="./assets/images/doppler-applications.svg"
+              alt="แผนภาพปรากฏการณ์ดอปเพลอร์ โซนาร์ อัลตราซาวนด์ และค้างคาว" />
+            <figcaption class="figure-caption">ภาพที่ 7: (ก) ปรากฏการณ์ดอปเพลอร์ (รูป 5.15) (ข)
+              โซนาร์หาความลึกทะเลและฝูงปลา (รูป 5.17) และ (ค) อัลตราซาวนด์ทางการแพทย์ (รูป 5.18) กับค้างคาว</figcaption>
+          </figure>
+
+          <!-- Canvas Simulator 3: Doppler Effect -->
+          <div id="sim-doppler" class="sim-card" aria-label="แบบจำลองปรากฏการณ์ดอปเพลอร์">
+            <div class="sim-header">
+              <div>
+                <span class="sim-badge">Interactive Canvas Simulator 3</span>
+                <h3 style="margin: 0.35rem 0 0;">แบบจำลองปรากฏการณ์ดอปเพลอร์และคลื่นกระแทก (Doppler Effect Visualizer)
+                </h3>
+              </div>
+              <div class="sim-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="dopp-pause-btn">⏸ หยุดภาพ</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="dopp-audio-btn">🔊
+                  เปิดเสียงไซเรนจำลอง</button>
+                <button type="button" class="btn btn-outline btn-sm" id="dopp-reset-btn">🔄 เริ่มวิ่งรถใหม่</button>
+              </div>
+            </div>
+            <p style="font-size: 0.92rem; margin-bottom: 0.85rem;">
+              ปรับอัตราเร็วของรถพยาบาล ($|\overset{\rightharpoonup}{v}_s|$) ความเร็วการจำลองภาพ หรือกดหยุดภาพ
+              เพื่อสังเกตการบีบอัดของหน้าคลื่นด้านหน้าและการขยายตัวด้านหลัง รวมถึงการเกิด <strong>คลื่นกระแทก (Sonic
+                Boom)</strong> เมื่อ $\text{Ma} &gt; 1$
+            </p>
+            <div class="canvas-frame">
+              <canvas id="doppler-canvas" class="sim-canvas" width="840" height="300"></canvas>
+            </div>
+            <div class="controls-grid">
+              <div class="control-group">
+                <label class="control-label" for="dopp-vs">
+                  <span>อัตราเร็วรถพยาบาล ($|\overset{\rightharpoonup}{v}_s|$)</span>
+                  <span class="control-val" id="dopp-vs-val">102 m/s (0.30 Mach)</span>
+                </label>
+                <input type="range" id="dopp-vs" min="0" max="476" step="17" value="102" />
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="dopp-f">
+                  <span>ความถี่จริงของไซเรน ($f$)</span>
+                  <span class="control-val" id="dopp-f-val">600 Hz</span>
+                </label>
+                <input type="range" id="dopp-f" min="300" max="900" step="20" value="600" />
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="dopp-sim-speed">
+                  <span>ความเร็วการจำลองภาพ</span>
+                  <span class="control-val" id="dopp-sim-speed-val">1.0x</span>
+                </label>
+                <input type="range" id="dopp-sim-speed" min="0.2" max="2.0" step="0.1" value="1.0" />
+              </div>
+            </div>
+            <div class="sim-readout">
+              <div class="readout-pill">
+                <span>ความถี่ด้านหน้ารถ (เข้าหา)</span>
+                <strong id="dopp-front-out">857 Hz (เสียงแหลม)</strong>
+              </div>
+              <div class="readout-pill">
+                <span>ความถี่ด้านหลังรถ (ออกห่าง)</span>
+                <strong id="dopp-back-out">462 Hz (เสียงทุ้ม)</strong>
+              </div>
+              <div class="readout-pill">
+                <span>เลขมัค ($\text{Ma} = |\overset{\rightharpoonup}{v}_s|/|\overset{\rightharpoonup}{v}|$)</span>
+                <strong id="dopp-mach-out">0.30 (ต่ำกว่าเสียง)</strong>
+              </div>
+              <div class="readout-pill">
+                <span>อัตราส่วน $\lambda_{\text{หน้า}} / \lambda_{\text{หลัง}}$</span>
+                <strong id="dopp-ratio-out">0.70 / 1.30</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- ตรวจสอบความเข้าใจ 5.3 -->
+          <div class="callout">
+            <div class="callout-title">✅ ตรวจสอบความเข้าใจ 5.3 (หนังสือเรียน สสวท. หน้า 176)</div>
+            <details class="answer-box">
+              <summary>1. ขณะอยู่ในสนามกีฬาแล้วตะโกนเชียร์ พบว่าได้ยินเสียงตัวเองอีกครั้ง เกิดจากปรากฏการณ์ใดของเสียง
+              </summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> เกิดจาก <strong>การได้ยินเสียงสะท้อนกลับ (Echo)</strong>
+                เนื่องจากอัฒจันทร์อยู่ห่างออกไปทำให้เสียงสะท้อนกลับมาถึงหูใช้เวลามากกว่า $0.1\text{ s}$
+                จึงได้ยินเสียงซ้ำอีกครั้ง
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>2. เมื่อเล่นเครื่องดนตรีประเภทเป่า เช่น แตร การเป่าลมเข้าไปในแตร เหตุใดเสียงจึงดัง</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> เกิดจาก <strong>การสั่นพ้องของเสียง</strong>
+                โดยลมที่เป่าเข้าไปกระตุ้นให้ลำอากาศภายในแตรสั่นด้วยความถี่ธรรมชาติที่ตรงกับความถี่ที่เป่า
+                ทำให้แอมพลิจูดการสั่นมากที่สุดจึงเกิดเสียงดังชัดเจน
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>3. รถดับเพลิงที่เปิดไซเรนวิ่งผ่านเรา ขณะรถวิ่งเข้าหา และเมื่อรถวิ่งผ่านเราไปแล้ว
+                เราจะได้ยินเสียงเป็นอย่างไร และเรียกว่าปรากฏการณ์ใด</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> ขณะรถวิ่งเข้าหาจะได้ยินเสียง <strong>แหลมขึ้น (ความถี่สูงขึ้น)</strong>
+                และเมื่อรถวิ่งผ่านออกห่างไปแล้วจะได้ยินเสียง <strong>ทุ้มลง (ความถี่ต่ำลง)</strong> เรียกว่า
+                <strong>ปรากฏการณ์ดอปเพลอร์ (Doppler Effect)</strong>
+              </div>
+            </details>
+            <details class="answer-box">
+              <summary>4. ขณะปรับเทียบเสียงสายกีตาร์แล้วได้ยินเสียงดัง-ค่อยสลับกันเป็นจังหวะ เสียงแสดงพฤติกรรมใด
+                และเรียกว่าปรากฏการณ์ใด</summary>
+              <div class="answer-content">
+                <strong>แนวคำตอบ:</strong> แสดงพฤติกรรม <strong>การรวมกันของคลื่นเสียง (การแทรกสอด)</strong>
+                ของคลื่นเสียงที่มีความถี่ต่างกันเล็กน้อย และเรียกปรากฏการณ์นี้ว่า <strong>บีตของเสียง (Beats)</strong>
+              </div>
+            </details>
+          </div>
+        </section>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 4: 5.4 ประโยชน์ของเสียงในด้านต่าง ๆ
+           =============================================================== -->
+      <article id="module-4" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทเรียนที่ 5.4</span>
+            <h2 style="margin: 0.35rem 0 0;">5.4 ประโยชน์ของเสียงในด้านต่าง ๆ (Applications of Sound)</h2>
+          </div>
+        </div>
+
+        <p>
+          นอกจากใช้เสียงในการสื่อสารและดนตรีในช่วงความถี่ $20 - 20,000\text{ Hz}$ และระดับเสียง $0 - 120\text{ dB}$ แล้ว
+          ความรู้เรื่องพฤติกรรมของเสียงและคลื่นความถี่สูง (อัลตราซาวนด์) ยังถูกประยุกต์ใช้อย่างกว้างขวางใน 4 ด้านหลัก
+          ได้แก่
+        </p>
+
+        <div class="two-col">
+          <div class="info-tile">
+            <h4>🏥 1. ด้านการแพทย์ (คลื่นอัลตราซาวนด์)</h4>
+            <ul>
+              <li><strong>การตรวจวินิจฉัยและตรวจครรภ์ (รูป 5.18 ก):</strong> ส่งคลื่นอัลตราซาวนด์เข้าไปในร่างกาย
+                แล้วรับสัญญาณสะท้อนจากเนื้อเยื่อและอวัยวะเป้าหมายมาแปลผลเป็นภาพขึ้นจอ
+                โดยมีความปลอดภัยสูงกว่าการใช้รังสีเอกซ์ <em>หมายเหตุ:</em>
+                คลื่นอัลตราซาวนด์ไม่เหมาะกับการตรวจกระดูกและปอด เพราะเนื้อเยื่อแข็งและอากาศในปอดจะดูดกลืนคลื่น
+                ทำให้สะท้อนกลับออกมาไม่ชัดเจน</li>
+              <li><strong>การสลายนิ่วในไต (รูป 5.18 ข):</strong> ใช้พลังงานคลื่นเสียงความถี่สูงยิงโฟกัสไปยังก้อนนิ่ว
+                (แคลเซียมหรือแร่ธาตุในไต) ให้แตกสลายเป็นชิ้นเล็ก ๆ และขับออกทางปัสสาวะโดยไม่ต้องผ่าตัด</li>
+              <li><strong>Doppler Ultrasound:</strong>
+                ใช้ปรากฏการณ์ดอปเพลอร์ของคลื่นอัลตราซาวนด์วัดอัตราเร็วการไหลเวียนของเลือดในหลอดเลือดและการเต้นของหัวใจทารก
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-tile">
+            <h4>🚢 2. ด้านการเดินเรือและการประมง (โซนาร์ &amp; ธรรมชาติ)</h4>
+            <ul>
+              <li><strong>เครื่องโซนาร์ (SONAR — Sound Navigation and Ranging, รูป 5.17):</strong>
+                ปล่อยคลื่นเสียงความถี่สูงลงใต้น้ำแล้วจับเวลาการสะท้อนกลับ เพื่อคำนวณความลึกของท้องทะเล ประมาณขนาด
+                รูปร่าง ระยะห่างของสิ่งกีดขวางใต้น้ำ และค้นหาฝูงปลา</li>
+              <li><strong>การหาเหยื่อของสัตว์ (Echolocation):</strong>
+                ค้างคาวที่ออกหากินกลางคืนและโลมาใต้น้ำปล่อยคลื่นอัลตราซาวนด์ไปกระทบเหยื่อ ต้นไม้ หรือผนังถ้ำ
+                แล้วรับคลื่นสะท้อนกลับเพื่อระบุตำแหน่งและระยะห่างได้อย่างแม่นยำ</li>
+            </ul>
+          </div>
+
+          <div class="info-tile">
+            <h4>🏭 3. ด้านวิศวกรรมและอุตสาหกรรม</h4>
+            <ul>
+              <li><strong>การตรวจสอบโดยไม่ทำลาย (Ultrasonic NDT):</strong> ตรวจหารอยร้าว โพรงอากาศ
+                หรือจุดบกพร่องภายในเนื้อโลหะ รอยเชื่อม และโครงสร้างคอนกรีต รวมถึงการสำรวจชั้นหินทางธรณีวิทยา</li>
+              <li><strong>การทำความสะอาดด้วยคลื่นเหนือเสียง (Ultrasonic Cleaning):</strong>
+                ใช้คลื่นความถี่สูงสั่นในของเหลวล้างคราบสิ่งสกปรกในซอกลึกของเครื่องมือแพทย์ แผงวงจร และอัญมณี</li>
+              <li><strong>การเชื่อมพลาสติกและโลหะบาง:</strong>
+                ใช้พลังงานจากการสั่นความถี่สูงทำให้เกิดความร้อนเฉพาะจุดเชื่อมติดกันอย่างรวดเร็ว</li>
+            </ul>
+          </div>
+
+          <div class="info-tile">
+            <h4>🎼 4. ด้านดนตรีและสถาปัตยกรรม (อะคูสติก)</h4>
+            <ul>
+              <li><strong>สถาปัตยกรรมอะคูสติก (Acoustic Engineering):</strong> ออกแบบหอประชุม โรงภาพยนตร์
+                และห้องอัดเสียงโดยคำนวณการสะท้อน การกังวาน และการแทรกสอด เลือกใช้วัสดุบุผนังที่มีรูพรุน พื้นไล่ระดับ
+                ฝ้าเพดานเป็นหลืบ ผ้าม่าน และพรม เพื่อให้ผู้ฟังได้ยินเสียงชัดเจนทุกตำแหน่ง</li>
+              <li><strong>ดนตรีและเครื่องดนตรี:</strong> อาศัยหลักการสั่นพ้องของลำอากาศในท่อเครื่องเป่า
+                และอาศัยปรากฏการณ์บีตในการเทียบเสียงสายเครื่องดนตรีให้ตรงตามมาตรฐาน</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="formula-block">
+          <div class="formula-box">
+            <span class="formula-label">สมการคำนวณความลึกทะเลและระยะวัตถุด้วยโซนาร์ (SONAR)</span>
+            $$d = \frac{|\overset{\rightharpoonup}{v}_{\text{น้ำ}}| \cdot \Delta t}{2}$$
+          </div>
+          <div class="formula-breakdown">
+            <div class="formula-breakdown-title">ความหมายของตัวแปรและหน่วย SI</div>
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$d$</td>
+                  <td>ความลึกของท้องทะเลหรือระยะห่างถึงฝูงปลา/วัตถุใต้น้ำ</td>
+                  <td>เมตร ($\text{m}$)</td>
+                </tr>
+                <tr>
+                  <td>$\overset{\rightharpoonup}{v}_{\text{น้ำ}}$</td>
+                  <td>ความเร็วของคลื่นเสียงในน้ำทะเล (ประมาณ $1,500\text{ m/s}$)</td>
+                  <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                </tr>
+                <tr>
+                  <td>$\Delta t$</td>
+                  <td>เวลาตั้งแต่เครื่องโซนาร์ส่งคลื่นออกไปจนรับคลื่นสะท้อนกลับมา</td>
+                  <td>วินาที ($\text{s}$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ตรวจสอบความเข้าใจ 5.4 -->
+        <div class="callout">
+          <div class="callout-title">✅ ตรวจสอบความเข้าใจ 5.4 (หนังสือเรียน สสวท. หน้า 178)</div>
+          <details class="answer-box">
+            <summary>ประโยชน์ของคลื่นเสียงในด้านอื่น ๆ ที่เกี่ยวข้องกับชีวิตประจำวันมีอะไรอีกบ้าง อธิบาย</summary>
+            <div class="answer-content">
+              <strong>แนวคำตอบ:</strong>
+              <ul style="margin-bottom: 0;">
+                <li><strong>ด้านการสำรวจทรัพยากรและธรณีวิทยา:</strong> ใช้คลื่นเสียงสำรวจลักษณะโครงสร้างชั้นหินใต้ดิน
+                  แหล่งน้ำมัน และก๊าซธรรมชาติ</li>
+                <li><strong>ด้านอุตสาหกรรมและวิศวกรรม:</strong>
+                  ใช้อัลตราซาวนด์ตรวจหารอยร้าวในชิ้นส่วนโลหะและรางรถไฟโดยไม่ทำลายชิ้นงาน
+                  และใช้ล้างทำความสะอาดอุปกรณ์ละเอียด</li>
+                <li><strong>ด้านเทคโนโลยีชีวิตประจำวัน:</strong> เซนเซอร์ถอยจอดรถยนต์ (Ultrasonic Parking Sensor)
+                  ใช้วัดระยะสิ่งกีดขวางด้วยการสะท้อนคลื่นเสียง และเครื่องวัดระยะทางแบบอัลตราโซนิกในงานก่อสร้าง</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 5: สรุปเนื้อหาบทเรียน และเฉลยแบบฝึกหัดท้ายบทที่ 5
+           =============================================================== -->
+      <article id="module-5" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">บทสรุปและแบบฝึกหัด</span>
+            <h2 style="margin: 0.35rem 0 0;">5.5 สรุปเนื้อหาบทเรียนและแบบฝึกหัดท้ายบทที่ 5</h2>
+          </div>
+        </div>
+
+        <div class="callout callout-knowledge">
+          <div class="callout-title">📌 สรุปสาระสำคัญประจำบทที่ 5 (หนังสือเรียน สสวท. หน้า 179)</div>
+          <ol style="margin-bottom: 0;">
+            <li>คลื่นเสียงเป็นคลื่นกลที่แสดงพฤติกรรม <strong>การสะท้อน การหักเห การเลี้ยวเบน
+                และการรวมกันของคลื่น</strong> ได้</li>
+            <li><strong>การสะท้อนของเสียง</strong>
+              เกิดขึ้นเมื่อเสียงกระทบสิ่งกีดขวางแล้วเคลื่อนที่สะท้อนกลับมาในตัวกลางเดิม ($\theta_i = \theta_r$)</li>
+            <li><strong>การหักเหของเสียง</strong> เกิดขึ้นเมื่อเสียงเดินทางผ่านอากาศที่มีอุณหภูมิต่างกัน
+              ทำให้อัตราเร็วเสียงเปลี่ยนไปจึงเปลี่ยนทิศทาง</li>
+            <li><strong>การเลี้ยวเบนของเสียง</strong> เกิดขึ้นเมื่อเสียงเดินทางพบสิ่งกีดขวางหรือช่องเปิด
+              เสียงสามารถอ้อมขอบวัตถุไปยังด้านหลังได้</li>
+            <li><strong>การรวมกันของคลื่นเสียง</strong> เมื่อคลื่นเสียง 2 คลื่นขึ้นไปมาพบกัน
+              การรวมแบบเสริมจะดังมากกว่าปกติ และการรวมแบบหักล้างจะค่อยกว่าปกติ</li>
+            <li><strong>ความเข้มเสียง ($I$)</strong> คือ กำลังเสียงที่ตกตั้งฉากลงบน 1 หน่วยพื้นที่ หน่วย $\text{W/m}^2$
+            </li>
+            <li><strong>ระดับเสียง ($\beta$)</strong> คือ ค่าที่บอกความดังของเสียง หน่วย $\text{dB}$
+              สัมพันธ์แบบลอการิทึมกับความเข้มเสียง</li>
+            <li><strong>ความถี่ของคลื่นเสียง</strong> ใช้บอกเสียงสูง-เสียงต่ำ ช่วงที่มนุษย์ได้ยินอยู่ระหว่าง $20 -
+              20,000\text{ Hz}$</li>
+            <li><strong>ความถี่และระดับเสียง</strong> มีผลร่วมกันต่อการได้ยิน
+              เกี่ยวข้องกับขีดเริ่มของการได้ยินและขีดเริ่มของการเจ็บปวด</li>
+            <li><strong>เสียงสะท้อนกลับ (Echo)</strong> เกิดเมื่อเสียงสะท้อนใช้เวลาเดินทางรวมมากกว่า $1/10\text{ s}$
+              ทำให้ได้ยินเสียงนั้นซ้ำอีกครั้งหนึ่ง</li>
+            <li><strong>บีต (Beats)</strong> เกิดจากการรวมคลื่นเสียง 2 ขบวนที่มีความถี่ต่างกันเล็กน้อย
+              ทำให้ได้ยินจังหวะเสียงดังสลับค่อย</li>
+            <li><strong>การสั่นพ้อง (Resonance)</strong>
+              เกิดเมื่อลำอากาศในท่อถูกกระตุ้นด้วยความถี่เท่ากับความถี่ธรรมชาติของลำอากาศในท่อนั้น
+              ทำให้เกิดเสียงดังที่สุด</li>
+            <li><strong>ปรากฏการณ์ดอปเพลอร์ (Doppler Effect)</strong>
+              คือปรากฏการณ์ที่ผู้ฟังได้ยินเสียงที่มีความถี่เปลี่ยนไปเนื่องจากแหล่งกำเนิดเสียงหรือผู้ฟังเคลื่อนที่สัมพันธ์กัน
+            </li>
+          </ol>
+        </div>
+
+        <h3>แบบฝึกหัดท้ายบทที่ 5 (หนังสือเรียน สสวท. หน้า 180–181 ครบทั้ง 18 ข้อ)</h3>
+        <p>คลิกที่แต่ละข้อเพื่อตรวจสอบแนวคิดและคำตอบที่ถูกต้องตามหนังสือเรียน</p>
+
+        <details class="answer-box">
+          <summary>ข้อ 1. จากแผนภาพแสดงระดับเสียง (หน้า 180): 1.1 ระดับเสียงของการจราจร สำนักงาน ห้องสมุด มีค่าเท่าไร
+            และ 1.2 แหล่งกำเนิดใดควรสวมเครื่องป้องกันเสียง</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong><br />
+            1.1 จากรูปแสดงสเกลระดับเสียงหน้า 180: ค่าเฉลี่ยการจราจรบนท้องถนนประมาณ <strong>$80\text{ dB}$</strong>,
+            สำนักงานประมาณ <strong>$60\text{ dB}$</strong> (หรือ 50–60 dB ตามตาราง 5.1) และห้องสมุดประมาณ
+            <strong>$40\text{ dB}$</strong><br />
+            1.2 เสียงจาก <strong>เครื่องบินทะยานขึ้นฟ้าจากพื้นระดับ 25 เมตร ($\approx 140\text{ dB}$)</strong> และ
+            <strong>เครื่องเจาะถนน ($\approx 110-120\text{ dB}$)</strong> ซึ่งมีระดับเสียงเกินเกณฑ์ปลอดภัย ($&gt;
+            85\text{ dB}$) ควรสวมเครื่องป้องกันเสียง
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 2. ยกตัวอย่างสิ่งมีชีวิตอย่างน้อย 2 ชนิดที่ใช้พฤติกรรมเสียงในการดำรงชีวิต และใช้อย่างไร</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong>
+            <ul style="margin-bottom: 0;">
+              <li><strong>ค้างคาว:</strong> ใช้พฤติกรรม <strong>การสะท้อนของเสียง (Echolocation)</strong>
+                โดยส่งคลื่นอัลตราซาวนด์ออกไปแล้วรับคลื่นสะท้อนกลับจากแมลงหรือสิ่งกีดขวาง เพื่อระบุตำแหน่ง ทิศทาง
+                และขนาดของเหยื่อในเวลากลางคืน</li>
+              <li><strong>โลมา:</strong> ส่งคลื่นเสียงความถี่สูงใต้น้ำเพื่ออาศัยการสะท้อนกลับในการนำทางและล่าเหยื่อ
+                รวมถึงสื่อสารกับโลมาตัวอื่น</li>
+              <li><strong>ช้าง:</strong> ส่งคลื่นใต้เสียง (อินฟราซาวนด์) สื่อสารข้ามระยะไกลหลายกิโลเมตร</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 3. การได้ยินเสียงของคนปกติ ขึ้นอยู่กับสิ่งใดของเสียง อย่างไร</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> ขึ้นอยู่กับ 2 ปัจจัยร่วมกัน ได้แก่ <strong>1) ระดับเสียง (ความเข้มเสียง)</strong>
+            ซึ่งต้องสูงกว่าขีดเริ่มของการได้ยินและไม่เกินขีดเริ่มของความเจ็บปวด (โดยความเข้มเสียงมากจะได้ยินเสียงดังมาก)
+            และ <strong>2) ความถี่ของเสียง</strong> ซึ่งต้องอยู่ในช่วงความถี่ที่หูคนปกติรับรู้ได้คือ $20 - 20,000\text{
+            Hz}$ (เสียงความถี่สูงเป็นเสียงแหลม ความถี่ต่ำเป็นเสียงทุ้ม)
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 4. เมื่อเทียบสายขิม 2 ตัว ที่เสียงตัวโน้ตเดียวกัน แล้วได้ยินเสียง ดัง-ค่อย
+            สลับกันเป็นจังหวะเนื่องมาจากสาเหตุใด</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> เกิดจาก <strong>ปรากฏการณ์บีตของเสียง (Beats)</strong>
+            ซึ่งมีสาเหตุมาจากสายขิมทั้งสองยังมีความถี่แตกต่างกันเล็กน้อย
+            เมื่อคลื่นเสียงทั้งสองขบวนมารวมกันจึงเกิดการแทรกสอดแบบเสริม (เสียงดัง) สลับกับการแทรกสอดแบบหักล้าง
+            (เสียงค่อย) เป็นจังหวะด้วยความถี่บีต $f_B = |f_1 - f_2|$
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 5. เมื่อเราร้องเพลงในห้องน้ำแล้วได้ยินเสียงตัวเองก้องกังวาน มากกว่าการร้องเพลงในที่โล่งแจ้ง
+            เนื่องจากสาเหตุใด</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> เกิดจาก <strong>การสะท้อนของเสียงและการกังวาน (Reverberation)</strong>
+            เพราะผนังห้องน้ำเป็นพื้นผิวเรียบแข็ง (กระเบื้อง) และห้องมีขนาดเล็ก
+            เสียงที่สะท้อนกลับมาจากผนังจึงเดินทางมาถึงหูภายในเวลาน้อยกว่า $0.1\text{ s}$
+            และซ้อนทับต่อเนื่องกับเสียงที่ร้องออกไป ทำให้รู้สึกกังวานมากกว่าในที่โล่งแจ้งซึ่งแทบไม่มีผนังสะท้อน
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 6. หอประชุมที่มีการติดตั้งลำโพง 2 ตัวด้านหน้าเวทีและส่งเสียงเหมือนกัน
+            ผู้ที่นั่งแถวหน้าได้ยินเสียงดังแตกต่างกัน เกิดจากพฤติกรรมใดของเสียง</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> เกิดจากพฤติกรรม <strong>การรวมกันของคลื่นเสียง (การแทรกสอดของคลื่นเสียง)</strong>
+            จากลำโพงทั้ง 2 ตัว โดยตำแหน่งที่คลื่นเสียงรวมกันแบบเสริมจะได้ยินเสียงดังมาก
+            ส่วนตำแหน่งที่คลื่นเสียงรวมกันแบบหักล้างจะได้ยินเสียงค่อย
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 7.
+            การเล่นดนตรีแก้วซึ่งใส่น้ำในระดับต่างกันเมื่อถูขอบแก้วทำให้เกิดเสียงดังขึ้นเป็นปรากฏการณ์ใดของเสียง
+          </summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> เป็นปรากฏการณ์ <strong>การสั่นพ้องของเสียง (Resonance)</strong>
+            การถูขอบแก้วทำให้แก้วและลำอากาศในแก้วสั่นด้วยความถี่ธรรมชาติซึ่งขึ้นอยู่กับระดับน้ำในแก้ว
+            เมื่อความถี่การกระตุ้นตรงกับความถี่ธรรมชาติจึงเกิดเสียงดังกังวานชัดเจน
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 8. การฝึกสุนัขโดยใช้นกหวีดสำหรับฝึกสุนัขเป่าให้สุนัขทำตามคำสั่ง
+            เหตุใดสุนัขจึงได้ยินเสียงนกหวีดในขณะที่คนไม่ได้ยิน</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> เนื่องจากนกหวีดฝึกสุนัขผลิตเสียงที่มีความถี่สูงกว่า $20,000\text{ Hz}$
+            (คลื่นเหนือเสียง / อัลตราซาวนด์) ซึ่งเกินช่วงการรับรู้ของมนุษย์ ($20 - 20,000\text{ Hz}$)
+            แต่ยังอยู่ในช่วงความถี่ที่สุนัขสามารถได้ยินได้ ($15 - 50,000\text{ Hz}$)
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 9. คนกลุ่มหนึ่งยืนรอข้ามถนน ขณะนั้นมีรถยนต์เร่งความเร็วแล่นผ่าน โดยบีบแตรเสียงยาว
+            คนที่ยืนรอจะได้ยินเสียงแตรรถมีความถี่เปลี่ยนไปอย่างไร</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> ขณะรถวิ่งเข้าหาจะได้ยินเสียงแตรมี <strong>ความถี่สูงขึ้น (เสียงแหลมขึ้น)</strong>
+            กว่าปกติ และเมื่อรถแล่นผ่านออกห่างไปแล้วจะได้ยินเสียงแตรมี <strong>ความถี่ต่ำลง (เสียงทุ้มลง)</strong>
+            กว่าปกติ ตามปรากฏการณ์ดอปเพลอร์
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 10. สืบค้นแหล่งกำเนิดเสียงใดนอกเหนือที่ระบุในตาราง 5.1 ที่มีระดับเสียงเป็นอันตรายต่อหูมนุษย์
+          </summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> ตัวอย่างแหล่งกำเนิดเสียงที่มีระดับเสียงเกิน $85 - 120\text{ dB}$ เช่น
+            เสียงประทัด/ดอกไม้ไฟ ($140-150\text{ dB}$), เสียงปืน ($140-170\text{ dB}$),
+            เสียงลำโพงในคอนเสิร์ตหรือสถานบันเทิง ($105-120\text{ dB}$), เสียงเครื่องเป่าใบไม้หรือเลื่อยยนต์
+            ($100-115\text{ dB}$), เสียงฟ้าร้องใกล้ตัว ($120\text{ dB}$)
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 11. จากตาราง 5.2 กฎหมายแรงงาน: 11.1
+            จะต้องลดระยะเวลาการทำงานลงครึ่งหนึ่งเมื่อระดับเสียงเปลี่ยนแปลงอย่างไร และ 11.2 งานเปิดเสียงเพลง 121 dB
+            อยู่ได้นานเท่าใด</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong><br />
+            11.1 จากตาราง 5.2 (ตั้งแต่ $82\text{ dBA}$ ขึ้นไป) จะต้องลดระยะเวลาการทำงานลงครึ่งหนึ่งของเวลาเดิม
+            <strong>เมื่อระดับเสียงเพิ่มขึ้นทุก ๆ $3\text{ dBA}$</strong> (เช่น 85→88 dBA ลดจาก 8 ชม. เป็น 4 ชม.)<br />
+            11.2 ที่ $118\text{ dBA}$ อยู่ได้นาน $14.06\text{ วินาที}$ เมื่อระดับเสียงเพิ่มอีก $3\text{ dB}$ เป็น
+            $121\text{ dB}$ เวลาที่รับเสียงได้จึงลดลงครึ่งหนึ่งเหลือ $\frac{14.06}{2} = \mathbf{7.03\text{ วินาที}}$
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 12. ถ้าเราจำเป็นต้องอยู่ในพื้นที่ที่มีระดับเสียงมากเป็นเวลานาน
+            เรามีวิธีใดที่จะป้องกันเสียงดังไม่ให้เป็นอันตรายต่อหู</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> ใช้อุปกรณ์ป้องกันอันตรายจากเสียง เช่น <strong>ที่อุดหู (Earplugs)</strong> หรือ
+            <strong>ที่ครอบหู (Earmuffs)</strong>,
+            จำกัดระยะเวลาการทำงานและสลับเวลาพักในบริเวณเงียบตามมาตรฐานกฎหมายแรงงาน,
+            และติดตั้งฉากกั้นหรือวัสดุดูดกลืนเสียงบริเวณแหล่งกำเนิดเสียง
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 13. จากรูป 5.8 ความถี่ของสิ่งมีชีวิต: 13.1
+            สิ่งมีชีวิตชนิดใดที่อาจไม่ได้ยินเสียงที่ตัวเองผลิตในบางช่วงความถี่ และ 13.2
+            คนอาจไม่ได้ยินเสียงของสิ่งมีชีวิตใดได้บ้าง</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong><br />
+            13.1 <strong>หนู</strong> (ผลิตเสียงช่วง $7,000 - 100,000\text{ Hz}$ แต่หูของหนูรับรู้ได้เฉพาะช่วง $100 -
+            15,000\text{ Hz}$ จึงไม่ได้ยินเสียงความถี่ $15,000 - 100,000\text{ Hz}$ ที่ตัวเองผลิต)<br />
+            13.2 คนอาจไม่ได้ยินเสียงในช่วงความถี่สูงกว่า $20,000\text{ Hz}$ จาก <strong>โลมา ค้างคาว และหนู</strong>
+            (เนื่องจากโลมาผลิต $7,000 - 120,000\text{ Hz}$, ค้างคาวผลิต $10,000 - 120,000\text{ Hz}$ และหนูผลิต $7,000 -
+            100,000\text{ Hz}$)
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 14. จากรูป 5.9 กราฟระดับเสียงและความถี่: 14.1 ที่ 20 dB ได้ยินช่วงความถี่ใด, 14.2 ได้ยินตลอดช่วง
+            20–20,000 Hz ที่ระดับเสียงใด, 14.3 ที่ 700 Hz ขีดเริ่มได้ยินและเจ็บปวดมีค่าเท่าใด</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong><br />
+            14.1 ที่ระดับเสียง $20\text{ dB}$ มนุษย์ที่หูปกติจะได้ยินเสียงในช่วงความถี่ประมาณ <strong>$200 -
+              13,000\text{ Hz}$</strong> (อ่านจากแนวตัด $20\text{ dB}$ กับกราฟขีดเริ่มการได้ยิน)<br />
+            14.2 เพื่อให้ได้ยินครบตลอดช่วงความถี่ $20 - 20,000\text{ Hz}$ ต้องมีระดับเสียงตั้งแต่ประมาณ <strong>$75 -
+              80\text{ dB}$ ขึ้นไป</strong> (เนื่องจากที่ $20\text{ Hz}$ ขีดเริ่มการได้ยินอยู่ที่ประมาณ $70-75\text{
+            dB}$)<br />
+            14.3 ที่ความถี่ $700\text{ Hz}$ ขีดเริ่มของการได้ยินมีระดับเสียงประมาณ <strong>$0 - 5\text{ dB}$</strong>
+            และขีดเริ่มของความเจ็บปวดมีระดับเสียงประมาณ <strong>$120 - 125\text{ dB}$</strong>
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 15. เสียงสะท้อนกลับมีข้อดี-ข้อเสียอย่างไรบ้าง</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong><br />
+            <strong>ข้อดี:</strong> ใช้ประโยชน์ในเครื่องโซนาร์วัดความลึกทะเลและหาฝูงปลา,
+            ใช้อัลตราซาวนด์ตรวจวินิจฉัยทางการแพทย์, ใช้ตรวจรอยร้าวในชิ้นงานวิศวกรรม,
+            และสัตว์อย่างค้างคาว-โลมาใช้หาเหยื่อ<br />
+            <strong>ข้อเสีย:</strong> หากเกิดขึ้นมากในห้องประชุม หอประชุม หรือโรงภาพยนตร์
+            จะทำให้เสียงซ้อนทับปะปนกันจนฟังคำพูดไม่รู้เรื่อง เสียอรรถรสในการฟัง
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 16. สถานที่แห่งใดที่ไม่ต้องการให้เกิดเสียงสะท้อนกลับ</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> ห้องประชุม หอประชุม โรงภาพยนตร์ โรงละคร ห้องเรียน ห้องบันทึกเสียง
+            และห้องส่งกระจายเสียงวิทยุ-โทรทัศน์
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 17. ถ้าต้องการออกแบบห้องอัดเสียง ควรคำนึงถึงการสะท้อนของเสียงหรือไม่ อย่างไร</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> <strong>ควรคำนึงถึงอย่างมาก</strong>
+            ต้องออกแบบเพื่อลดการสะท้อนของเสียงให้เหลือน้อยที่สุด โดยบุผนังด้วยวัสดุอ่อนนุ่มที่มีรูพรุนหรือแผ่นซับเสียง
+            (Acoustic Foam), ปูพรมที่พื้น, ติดผ้าม่านหนา, และอาจทำผิวผนังเป็นลอนหรือมุมเอียงเพื่อกระจายและดูดกลืนเสียง
+            ไม่ให้เสียงสะท้อนเข้าไมโครโฟน
+          </div>
+        </details>
+
+        <details class="answer-box">
+          <summary>ข้อ 18. ในขณะปรับเทียบเสียงเครื่องดนตรี
+            จะสังเกตอย่างไรว่าเสียงจากเครื่องดนตรีมีความถี่ตรงกับความถี่มาตรฐานจากหลอดเทียบเสียง</summary>
+          <div class="answer-content">
+            <strong>แนวคำตอบ:</strong> สังเกตจาก <strong>ปรากฏการณ์บีตของเสียง</strong>
+            เมื่อฟังเสียงจากเครื่องดนตรีพร้อมกับหลอดเทียบเสียง
+            หากยังมีเสียงดัง-ค่อยสลับกันเป็นจังหวะแสดงว่าความถี่ยังไม่เท่ากัน ให้ปรับความตึงสายจนกระทั่ง
+            <strong>จังหวะบีตช้าลงและหายไปกลายเป็นเสียงดังสม่ำเสมอต่อเนื่อง</strong> ($f_B = 0$)
+            แสดงว่ามีความถี่ตรงกับความถี่มาตรฐานแล้ว
+          </div>
+        </details>
+      </article>
+
+      <!-- ===============================================================
+           MODULE 6: แบบทดสอบวัดความรู้ท้ายบทเรียน (2 ชุด × 10 ข้อ)
+           =============================================================== -->
+      <article id="module-quiz" class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-pill">การวัดและประเมินผล</span>
+            <h2 style="margin: 0.35rem 0 0;">แบบทดสอบวัดความรู้ท้ายบทเรียน (20 ข้อ)</h2>
+          </div>
+        </div>
+        <p>
+          เลือกชุดแบบทดสอบที่ต้องการ ระบบจะแสดงคำถาม <strong>ทีละ 1 ข้อต่อหน้าจอ</strong>
+          เมื่อกดส่งคำตอบจะแสดงเฉลยพร้อมคำอธิบายวิธีคิดอย่างละเอียดทันที และแสดงสรุปผลคะแนนเมื่อทำครบทั้ง 10 ข้อ
+        </p>
+
+        <div class="quiz-shell" id="quiz-container">
+          <div class="quiz-tabs" role="tablist" aria-label="เลือกชุดแบบทดสอบ">
+            <button type="button" class="quiz-tab-btn active" id="tab-quiz-1" role="tab" aria-selected="true">
+              ชุดที่ 1: มโนทัศน์และพฤติกรรมของเสียง
+              <small>10 ข้อ • การสะท้อน การหักเห การเลี้ยวเบน การได้ยิน และประโยชน์ของเสียง</small>
+            </button>
+            <button type="button" class="quiz-tab-btn" id="tab-quiz-2" role="tab" aria-selected="false">
+              ชุดที่ 2: การวิเคราะห์และการคำนวณเชิงฟิสิกส์
+              <small>10 ข้อ • อัตราเร็วเสียง ความเข้ม-ระดับเสียง Echo การสั่นพ้อง บีต และดอปเพลอร์</small>
+            </button>
+          </div>
+
+          <div id="quiz-stage">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-credit">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
+        <div class="footer-meta">สื่อการเรียนรู้รายวิชาวิทยาศาสตร์กายภาพ 2 ชั้นมัธยมศึกษาปีที่ 5 • บทที่ 5 เรื่อง
+          พฤติกรรมของเสียง</div>
+      </div>
+      <div class="footer-meta">
+        อ้างอิงเนื้อหาจากหนังสือเรียนรายวิชาพื้นฐานวิทยาศาสตร์ วิทยาศาสตร์กายภาพ เล่ม 2 (สสวท.)
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="กลับขึ้นด้านบน">↑</button>
+</body>
+
+</html>
