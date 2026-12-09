@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="100%" height="100%" style="font-family: 'Prompt', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background-color: #ffffff;">
+  <defs>
+    <linearGradient id="anodeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="cathodeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <radialGradient id="liIonGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </radialGradient>
+    <marker id="arrLi" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#ca8a04" />
+    </marker>
+    <marker id="arrElect" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+    <filter id="batShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <!-- Title -->
+  <text x="470" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">หลักการทำงานของแบตเตอรี่ทุติยภูมิ: ลิเทียมไอออน (Lithium-ion Battery)</text>
+  <text x="470" y="52" text-anchor="middle" font-size="13" fill="#64748b">กระบวนการคายประจุ (Discharge: จ่ายไฟ) และการประจุไฟฟ้าซ้ำ (Charge: อัดไฟ)</text>
+
+  <!-- External Circuit (Discharge mode shown) -->
+  <g transform="translate(150, 70)">
+    <!-- Circuit wire from Anode to Cathode -->
+    <path d="M 90 80 L 90 20 L 320 20" stroke="#2563eb" stroke-width="3" fill="none"/>
+    <path d="M 320 20 L 550 20 L 550 80" stroke="#2563eb" stroke-width="3" fill="none"/>
+
+    <!-- Load (Motor / Smartphone / Bulb) -->
+    <rect x="280" y="5" width="80" height="30" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="320" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">อุปกรณ์ / โหลด</text>
+
+    <!-- Electron Flow Indicator -->
+    <line x1="160" y1="20" x2="230" y2="20" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrElect)"/>
+    <text x="195" y="14" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#2563eb">กระแสอิเล็กตรอน e⁻</text>
+    
+    <text x="450" y="14" text-anchor="middle" font-size="10" fill="#64748b">(คายประจุ: e⁻ วิ่งจากลบไปบวก)</text>
+  </g>
+
+  <!-- Battery Cell Structure -->
+  <g transform="translate(150, 150)" filter="url(#batShadow)">
+    <!-- Outer Battery Case -->
+    <rect x="0" y="0" width="640" height="230" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+
+    <!-- Anode (-) Graphite layer -->
+    <rect x="30" y="25" width="130" height="180" rx="6" fill="url(#anodeGrad)"/>
+    <text x="95" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">ขั้วลบ (Anode)</text>
+    <text x="95" y="75" text-anchor="middle" font-size="11.5" font-weight="600" fill="#e2e8f0">แกรไฟต์ (Graphite)</text>
+    <text x="95" y="95" text-anchor="middle" font-size="10.5" fill="#cbd5e1">โครงสร้างชั้นคาร์บอน</text>
+
+    <!-- Cu Current Collector -->
+    <rect x="10" y="50" width="20" height="130" rx="2" fill="#f97316"/>
+    <text x="20" y="120" text-anchor="middle" transform="rotate(-90 20 120)" font-size="9" font-weight="bold" fill="#ffffff">ทองแดง (Cu)</text>
+
+    <!-- Electrolyte Liquid Zone -->
+    <rect x="160" y="25" width="320" height="180" fill="#f0f9ff" opacity="0.7"/>
+    <text x="320" y="50" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">สารละลายอิเล็กโทรไลต์ (Electrolyte Solution)</text>
+    <text x="320" y="66" text-anchor="middle" font-size="10" fill="#0284c7">นำพา Li⁺ แต่ไม่นำพาอิเล็กตรอน</text>
+
+    <!-- Separator in the center -->
+    <line x1="320" y1="25" x2="320" y2="205" stroke="#f59e0b" stroke-width="6" stroke-dasharray="6 4"/>
+    <text x="320" y="220" text-anchor="middle" font-size="11" font-weight="700" fill="#d97706">แผ่นกั้นรูพรุน (Separator)</text>
+
+    <!-- Li+ Ion Movement -->
+    <!-- Discharge arrow: from Anode to Cathode -->
+    <g transform="translate(0, 10)">
+      <line x1="180" y1="100" x2="270" y2="100" stroke="#ca8a04" stroke-width="3" marker-end="url(#arrLi)"/>
+      <line x1="360" y1="100" x2="450" y2="100" stroke="#ca8a04" stroke-width="3" marker-end="url(#arrLi)"/>
+      <text x="320" y="95" text-anchor="middle" font-size="11" font-weight="bold" fill="#a16207">Li⁺ เคลื่อนที่ (คายประจุ)</text>
+      
+      <!-- Li+ Circles -->
+      <circle cx="210" cy="120" r="12" fill="url(#liIonGrad)"/>
+      <text x="210" y="124" text-anchor="middle" font-size="9" font-weight="bold" fill="#78350f">Li⁺</text>
+
+      <circle cx="420" cy="120" r="12" fill="url(#liIonGrad)"/>
+      <text x="420" y="124" text-anchor="middle" font-size="9" font-weight="bold" fill="#78350f">Li⁺</text>
+    </g>
+
+    <!-- Cathode (+) Metal Oxide layer -->
+    <rect x="480" y="25" width="130" height="180" rx="6" fill="url(#cathodeGrad)"/>
+    <text x="545" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">ขั้วบวก (Cathode)</text>
+    <text x="545" y="75" text-anchor="middle" font-size="11.5" font-weight="600" fill="#e0f2fe">ลิเทียมเมทัลออกไซด์</text>
+    <text x="545" y="95" text-anchor="middle" font-size="10.5" fill="#bae6fd">(เช่น LiCoO₂ / LiFePO₄)</text>
+
+    <!-- Al Current Collector -->
+    <rect x="610" y="50" width="20" height="130" rx="2" fill="#94a3b8"/>
+    <text x="620" y="120" text-anchor="middle" transform="rotate(-90 620 120)" font-size="9" font-weight="bold" fill="#ffffff">อะลูมิเนียม (Al)</text>
+  </g>
+
+  <!-- Explanation Cards at the bottom -->
+  <g transform="translate(100, 400)">
+    <rect x="0" y="0" width="360" height="75" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+    <text x="15" y="24" font-size="12.5" font-weight="700" fill="#15803d">1. ขณะคายประจุ (Discharging - ใช้งาน):</text>
+    <text x="15" y="44" font-size="11" fill="#166534">• Li⁺ หลุดออกจากแกรไฟต์ขั้วลบ วิ่งผ่านสารละลายไปฝังตัวที่ขั้วบวก</text>
+    <text x="15" y="62" font-size="11" fill="#166534">• e⁻ วิ่งผ่านวงจรภายนอกไปจ่ายพลังงานให้อุปกรณ์</text>
+
+    <rect x="380" y="0" width="360" height="75" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="15" y="24" transform="translate(380,0)" font-size="12.5" font-weight="700" fill="#1d4ed8">2. ขณะประจุไฟซ้ำ (Charging - ชาร์จไฟ):</text>
+    <text x="15" y="44" transform="translate(380,0)" font-size="11" fill="#1e40af">• ต่อแหล่งจ่ายไฟภายนอก บังคับให้ Li⁺ หลุดจากขั้วบวกกลับไปแทรกในแกรไฟต์ขั้วลบ</text>
+    <text x="15" y="62" transform="translate(380,0)" font-size="11" fill="#1e40af">• สะสมพลังงานเคมีไว้พร้อมนำกลับมาใช้ใหม่ซ้ำๆ ได้</text>
+  </g>
+</svg>

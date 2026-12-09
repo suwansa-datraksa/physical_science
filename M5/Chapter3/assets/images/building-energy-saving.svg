@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="100%" height="100%" style="font-family: 'Prompt', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background-color: #ffffff;">
+  <defs>
+    <linearGradient id="roofGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="wallGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="sunHeat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <filter id="buildShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-opacity="0.1"/>
+    </filter>
+    <marker id="arrSun" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#ea580c" />
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="470" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">เทคโนโลยีพลังงานและการอนุรักษ์พลังงานในอาคารและที่พักอาศัย</text>
+  <text x="470" y="52" text-anchor="middle" font-size="13" fill="#64748b">การป้องกันและลดการถ่ายโอนความร้อนผ่านการออกแบบเชิงสถาปัตยกรรมและวัสดุฉนวน</text>
+
+  <!-- Sun Rays on Left Top -->
+  <g transform="translate(60, 70)">
+    <circle cx="40" cy="40" r="30" fill="url(#sunHeat)"/>
+    <text x="40" y="45" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">แสงแดด</text>
+    
+    <!-- Heat Waves -->
+    <path d="M 75 55 L 145 105" stroke="#ea580c" stroke-width="3" stroke-dasharray="5 3" marker-end="url(#arrSun)"/>
+    <path d="M 55 75 L 125 145" stroke="#ea580c" stroke-width="3" stroke-dasharray="5 3" marker-end="url(#arrSun)"/>
+    <text x="130" y="85" font-size="11" font-weight="600" fill="#c2410c">รังสีความร้อน (Heat Radiation)</text>
+  </g>
+
+  <!-- Building Cross Section -->
+  <g transform="translate(200, 90)" filter="url(#buildShadow)">
+    <!-- Roof Structure -->
+    <polygon points="120,40 380,40 460,110 40,110" fill="url(#roofGrad)"/>
+    
+    <!-- Solar Rooftop panels on roof -->
+    <rect x="160" y="55" width="160" height="25" rx="3" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="240" y="72" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#ffffff">โซลาร์รูฟท็อป (Solar Rooftop)</text>
+
+    <!-- Aluminum Reflective Foil & Fiberglass Insulation under roof -->
+    <rect x="70" y="112" width="360" height="8" fill="#cbd5e1" stroke="#94a3b8"/>
+    <rect x="70" y="122" width="360" height="18" fill="#fde047" stroke="#ca8a04"/>
+    <text x="250" y="135" text-anchor="middle" font-size="10" font-weight="bold" fill="#854d0e">ฉนวนใยแก้ว (Fiberglass) + อะลูมิเนียมฟอยล์สะท้อนความร้อน</text>
+
+    <!-- Ceiling line -->
+    <line x1="70" y1="145" x2="430" y2="145" stroke="#64748b" stroke-width="2"/>
+
+    <!-- Left Wall (Double-wall cavity or Aerated concrete) -->
+    <g transform="translate(70, 145)">
+      <!-- Outer Wall Leaf -->
+      <rect x="0" y="0" width="16" height="200" fill="#cbd5e1" stroke="#94a3b8"/>
+      <!-- Air Cavity / Insulation -->
+      <rect x="16" y="0" width="12" height="200" fill="#e0f2fe"/>
+      <!-- Inner Wall Leaf -->
+      <rect x="28" y="0" width="16" height="200" fill="#94a3b8" stroke="#64748b"/>
+    </g>
+
+    <!-- Right Wall with Window -->
+    <g transform="translate(386, 145)">
+      <!-- Upper wall -->
+      <rect x="0" y="0" width="44" height="40" fill="#cbd5e1" stroke="#94a3b8"/>
+      
+      <!-- Green Tinted Glass / Low-E Glass Window -->
+      <rect x="8" y="40" width="28" height="90" fill="#86efac" opacity="0.8" stroke="#16a34a" stroke-width="2"/>
+      <line x1="22" y1="40" x2="22" y2="130" stroke="#16a34a" stroke-width="1.5"/>
+      <text x="22" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#14532d">กระจกตัดแสง</text>
+
+      <!-- Lower wall -->
+      <rect x="0" y="130" width="44" height="70" fill="#cbd5e1" stroke="#94a3b8"/>
+    </g>
+
+    <!-- Floor Slab -->
+    <rect x="50" y="345" width="400" height="18" rx="2" fill="#64748b"/>
+
+    <!-- Living Space (Interior) -->
+    <rect x="114" y="145" width="272" height="200" fill="#f8fafc"/>
+    <text x="250" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">พื้นที่อยู่อาศัย (เย็นสบาย ประหยัดไฟ)</text>
+
+    <!-- Inverter Air Conditioner Icon on wall -->
+    <g transform="translate(130, 175)">
+      <rect x="0" y="0" width="70" height="26" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+      <text x="35" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#0284c7">แอร์ Inverter</text>
+      <text x="35" y="23" text-anchor="middle" font-size="7.5" fill="#16a34a">ฉลากเบอร์ 5</text>
+      <!-- Cold air flow -->
+      <path d="M 20 28 Q 15 45 25 55" stroke="#38bdf8" stroke-width="2" fill="none" stroke-dasharray="3 2"/>
+      <path d="M 50 28 Q 55 45 45 55" stroke="#38bdf8" stroke-width="2" fill="none" stroke-dasharray="3 2"/>
+    </g>
+
+    <!-- LED Light bulb on ceiling -->
+    <g transform="translate(245, 145)">
+      <line x1="5" y1="0" x2="5" y2="12" stroke="#475569" stroke-width="1.5"/>
+      <circle cx="5" cy="18" r="8" fill="#fef08a" stroke="#ca8a04"/>
+      <text x="20" y="22" font-size="8.5" font-weight="bold" fill="#a16207">หลอด LED</text>
+    </g>
+  </g>
+
+  <!-- Explanatory Callouts on Right & Left -->
+  <g transform="translate(700, 100)">
+    <rect x="0" y="0" width="215" height="65" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+    <text x="12" y="20" font-size="11.5" font-weight="700" fill="#b45309">1. หลังคาและฝ้าเพดาน</text>
+    <text x="12" y="38" font-size="10" fill="#78350f">• อะลูมิเนียมฟอยล์สะท้อนความร้อน</text>
+    <text x="12" y="52" font-size="10" fill="#78350f">• ฉนวนใยแก้วหน่วงการถ่ายโอนความร้อน</text>
+  </g>
+
+  <g transform="translate(700, 185)">
+    <rect x="0" y="0" width="215" height="70" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+    <text x="12" y="20" font-size="11.5" font-weight="700" fill="#15803d">2. กระจกและช่องแสง</text>
+    <text x="12" y="38" font-size="10" fill="#14532d">• กระจกเขียวตัดแสงดูดซับความร้อน</text>
+    <text x="12" y="52" font-size="10" fill="#14532d">• กระจก 2 ชั้น (Double Glazing)</text>
+    <text x="12" y="64" font-size="9" fill="#14532d">  เคลือบ Low-E สะท้อนรังสีอินฟราเรด</text>
+  </g>
+
+  <g transform="translate(700, 275)">
+    <rect x="0" y="0" width="215" height="65" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+    <text x="12" y="20" font-size="11.5" font-weight="700" fill="#0369a1">3. ผนังกันความร้อน</text>
+    <text x="12" y="38" font-size="10" fill="#0c4a6e">• คอนกรีตมวลเบา นำความร้อนต่ำ</text>
+    <text x="12" y="52" font-size="10" fill="#0c4a6e">• ผนังสองชั้นมีช่องอากาศคั่นเป็นฉนวน</text>
+  </g>
+
+  <g transform="translate(700, 360)">
+    <rect x="0" y="0" width="215" height="65" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+    <text x="12" y="20" font-size="11.5" font-weight="700" fill="#1e293b">4. เครื่องใช้ไฟฟ้าประหยัดพลังงาน</text>
+    <text x="12" y="38" font-size="10" fill="#334155">• หลอดไฟ LED ประหยัดไฟ &gt; 50%</text>
+    <text x="12" y="52" font-size="10" fill="#334155">• ระบบ Inverter ปรับรอบมอเตอร์ตามโหลด</text>
+  </g>
+</svg>

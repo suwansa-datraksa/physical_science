@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%" style="font-family: 'Prompt', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background-color: #ffffff;">
+  <defs>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <filter id="boxShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="1" dy="2" stdDeviation="3" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0284c7" />
+    </marker>
+    <marker id="arrOrange" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#ea580c" />
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="480" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">การเปรียบเทียบระบบการติดตั้งเซลล์สุริยะ 3 รูปแบบหลัก</text>
+  <text x="480" y="52" text-anchor="middle" font-size="13" fill="#64748b">On-Grid (ออนกริด) • Off-Grid (ออฟกริด / อิสระ) • Hybrid (ไฮบริด / ผสม)</text>
+
+  <!-- Column 1: On-Grid -->
+  <g transform="translate(30, 75)" filter="url(#boxShadow)">
+    <rect x="0" y="0" width="280" height="385" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="280" height="42" rx="10 10 0 0" fill="#0284c7"/>
+    <text x="140" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1. ระบบ On-Grid (ต่อสายส่ง)</text>
+    
+    <!-- PV Panel Icon -->
+    <rect x="95" y="60" width="90" height="45" rx="4" fill="url(#panelGrad)"/>
+    <line x1="125" y1="60" x2="125" y2="105" stroke="#ffffff" stroke-width="1"/>
+    <line x1="155" y1="60" x2="155" y2="105" stroke="#ffffff" stroke-width="1"/>
+    <line x1="95" y1="82" x2="185" y2="82" stroke="#ffffff" stroke-width="1"/>
+    <text x="140" y="118" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0369a1">แผงโซลาร์เซลล์ (DC)</text>
+
+    <!-- Arrow Down -->
+    <line x1="140" y1="125" x2="140" y2="148" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+    <!-- Inverter -->
+    <rect x="90" y="152" width="100" height="38" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="140" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#0284c7">On-Grid Inverter</text>
+    <text x="140" y="184" text-anchor="middle" font-size="10" fill="#64748b">(แปลง DC เป็น AC)</text>
+
+    <!-- Arrow Down -->
+    <line x1="140" y1="194" x2="140" y2="216" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+
+    <!-- Distribution Board & Meter -->
+    <rect x="65" y="220" width="150" height="42" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="140" y="238" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">ตู้ควบคุมไฟบ้าน (MDB)</text>
+    <text x="140" y="254" text-anchor="middle" font-size="10" fill="#64748b">+ มิเตอร์ไฟ 2 ทาง</text>
+
+    <!-- 2 Branches: Home appliances & Grid -->
+    <line x1="100" y1="262" x2="60" y2="295" stroke="#16a34a" stroke-width="2" marker-end="url(#arrGreen)"/>
+    <rect x="25" y="300" width="95" height="32" rx="4" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="72" y="320" text-anchor="middle" font-size="11" font-weight="600" fill="#15803d">เครื่องใช้ไฟฟ้า (AC)</text>
+
+    <line x1="180" y1="262" x2="215" y2="295" stroke="#ea580c" stroke-width="2" marker-end="url(#arrOrange)"/>
+    <rect x="160" y="300" width="95" height="32" rx="4" fill="#ffedd5" stroke="#ea580c"/>
+    <text x="207" y="320" text-anchor="middle" font-size="11" font-weight="600" fill="#c2410c">สายส่งการไฟฟ้า</text>
+
+    <!-- Notes -->
+    <text x="15" y="355" font-size="10.5" fill="#334155">• ประหยัดค่าไฟกลางวันได้มากสุด</text>
+    <text x="15" y="372" font-size="10.5" fill="#334155">• ไม่มีแบตเตอรี่ (ไฟดับระบบจะตัด)</text>
+  </g>
+
+  <!-- Column 2: Off-Grid -->
+  <g transform="translate(340, 75)" filter="url(#boxShadow)">
+    <rect x="0" y="0" width="280" height="385" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="280" height="42" rx="10 10 0 0" fill="#16a34a"/>
+    <text x="140" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2. ระบบ Off-Grid (อิสระ)</text>
+
+    <!-- PV Panel Icon -->
+    <rect x="95" y="60" width="90" height="45" rx="4" fill="url(#panelGrad)"/>
+    <line x1="125" y1="60" x2="125" y2="105" stroke="#ffffff" stroke-width="1"/>
+    <line x1="155" y1="60" x2="155" y2="105" stroke="#ffffff" stroke-width="1"/>
+    <line x1="95" y1="82" x2="185" y2="82" stroke="#ffffff" stroke-width="1"/>
+    <text x="140" y="118" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0369a1">แผงโซลาร์เซลล์ (DC)</text>
+
+    <!-- Arrow Down -->
+    <line x1="140" y1="125" x2="140" y2="142" stroke="#16a34a" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+    <!-- Charge Controller -->
+    <rect x="75" y="145" width="130" height="32" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="140" y="165" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">เครื่องควบคุมการประจุ</text>
+
+    <!-- Arrow Down to Battery -->
+    <line x1="140" y1="177" x2="140" y2="198" stroke="#16a34a" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+    <!-- Battery -->
+    <rect x="80" y="202" width="120" height="34" rx="5" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+    <text x="140" y="223" text-anchor="middle" font-size="11.5" font-weight="700" fill="#854d0e">แบตเตอรี่กักเก็บ (DC)</text>
+
+    <!-- Arrow Down to Inverter -->
+    <line x1="140" y1="236" x2="140" y2="256" stroke="#16a34a" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+    <!-- Off-Grid Inverter -->
+    <rect x="85" y="260" width="110" height="32" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="140" y="280" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">Off-Grid Inverter</text>
+
+    <!-- Arrow Down to Appliances -->
+    <line x1="140" y1="292" x2="140" y2="310" stroke="#16a34a" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+    <!-- Appliances -->
+    <rect x="80" y="312" width="120" height="28" rx="4" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="140" y="330" text-anchor="middle" font-size="11" font-weight="600" fill="#15803d">เครื่องใช้ไฟฟ้า (AC)</text>
+
+    <!-- Notes -->
+    <text x="15" y="355" font-size="10.5" fill="#334155">• เหมาะกับพื้นที่ห่างไกล ไม่มีสายส่ง</text>
+    <text x="15" y="372" font-size="10.5" fill="#334155">• ใช้ไฟกลางคืนได้จากแบตเตอรี่</text>
+  </g>
+
+  <!-- Column 3: Hybrid -->
+  <g transform="translate(650, 75)" filter="url(#boxShadow)">
+    <rect x="0" y="0" width="280" height="385" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="280" height="42" rx="10 10 0 0" fill="#d97706"/>
+    <text x="140" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3. ระบบ Hybrid (ผสมผสาน)</text>
+
+    <!-- PV Panel Icon -->
+    <rect x="95" y="60" width="90" height="45" rx="4" fill="url(#panelGrad)"/>
+    <line x1="125" y1="60" x2="125" y2="105" stroke="#ffffff" stroke-width="1"/>
+    <line x1="155" y1="60" x2="155" y2="105" stroke="#ffffff" stroke-width="1"/>
+    <line x1="95" y1="82" x2="185" y2="82" stroke="#ffffff" stroke-width="1"/>
+    <text x="140" y="118" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0369a1">แผงโซลาร์เซลล์ (DC)</text>
+
+    <!-- Arrow Down -->
+    <line x1="140" y1="125" x2="140" y2="145" stroke="#d97706" stroke-width="2" marker-end="url(#arrOrange)"/>
+
+    <!-- Hybrid Inverter (All-in-one) -->
+    <rect x="70" y="148" width="140" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="140" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">Hybrid Inverter</text>
+    <text x="140" y="184" text-anchor="middle" font-size="9.5" fill="#78350f">(รวมชาร์จเจอร์ + คอนเวอร์เตอร์อัจฉริยะ)</text>
+
+    <!-- 3 bi-directional arrows: Battery, Load, Grid -->
+    <!-- Left: Battery -->
+    <line x1="90" y1="192" x2="55" y2="235" stroke="#ca8a04" stroke-width="2" marker-end="url(#arrOrange)"/>
+    <rect x="15" y="240" width="90" height="38" rx="4" fill="#fef08a" stroke="#ca8a04"/>
+    <text x="60" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="#854d0e">แบตเตอรี่</text>
+    <text x="60" y="271" text-anchor="middle" font-size="9.5" fill="#854d0e">สำรองไฟกลางคืน</text>
+
+    <!-- Center: Load -->
+    <line x1="140" y1="192" x2="140" y2="285" stroke="#16a34a" stroke-width="2" marker-end="url(#arrGreen)"/>
+    <rect x="90" y="290" width="100" height="38" rx="4" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="140" y="307" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">เครื่องใช้ไฟฟ้า</text>
+    <text x="140" y="321" text-anchor="middle" font-size="9.5" fill="#15803d">มีไฟใช้ตลอด 24 ชม.</text>
+
+    <!-- Right: Grid -->
+    <line x1="190" y1="192" x2="225" y2="235" stroke="#0284c7" stroke-width="2" marker-end="url(#arrBlue)"/>
+    <rect x="175" y="240" width="90" height="38" rx="4" fill="#e0f2fe" stroke="#0284c7"/>
+    <text x="220" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369a1">สายส่งการไฟฟ้า</text>
+    <text x="220" y="271" text-anchor="middle" font-size="9.5" fill="#0369a1">จ่ายเสริม/ขายคืน</text>
+
+    <!-- Notes -->
+    <text x="15" y="355" font-size="10.5" fill="#334155">• ยืดหยุ่นสูงสุด ไฟดับยังมีไฟใช้</text>
+    <text x="15" y="372" font-size="10.5" fill="#334155">• ต้นทุนการติดตั้งและแบตเตอรี่สูง</text>
+  </g>
+</svg>
