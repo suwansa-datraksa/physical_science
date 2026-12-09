@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>บทที่ 4 ปรากฏการณ์ของคลื่นกล | วิทยาศาสตร์กายภาพ ม.5 เล่ม 2</title>
+
+  <!-- Google Fonts: Sarabun & Prompt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700;800&family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- KaTeX for Physics Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="header-nav">
+    <div class="header-container">
+      <div class="logo-group">
+        <div class="logo-badge">ฟส</div>
+        <div class="logo-text">
+          <h1>ปรากฏการณ์ของคลื่นกล</h1>
+          <p>วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 บทที่ 4</p>
+        </div>
+      </div>
+
+      <button class="mobile-nav-toggle" aria-label="เปิดเมนู">☰</button>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#intro">บทนำ</a></li>
+          <li><a href="#module-4-1">4.1 คลื่นกล</a></li>
+          <li><a href="#module-4-2">4.2 พฤติกรรมคลื่น</a></li>
+          <li><a href="#module-4-3">4.3 การสั่นพ้อง</a></li>
+          <li><a href="#module-summary">สรุปบทเรียน</a></li>
+          <li><a href="#module-quizzes" class="nav-quiz-btn">แบบทดสอบ 20 ข้อ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO BANNER
+       ========================================================================== -->
+  <section class="hero-section" id="intro">
+    <div class="hero-content">
+      <div class="hero-pill">
+        <span>📖 สาระฟิสิกส์ • กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</span>
+      </div>
+      <h1 class="hero-title">บทที่ 4 ปรากฏการณ์ของคลื่นกล</h1>
+      <p class="hero-subtitle">
+        เรียนรู้กลไกการถ่ายโอนพลังงานผ่านตัวกลาง ส่วนประกอบของคลื่น พฤติกรรมทั้ง 4 ของคลื่นกล (การสะท้อน การหักเห การเลี้ยวเบน การรวมคลื่น) ตลอดจนความถี่ธรรมชาติและการสั่นพ้องในธรรมชาติและงานวิศวกรรม
+      </p>
+      <div class="hero-quick-actions">
+        <a href="#sim-wave-anatomy" class="btn btn-primary">🧪 แบบจำลองคลื่นกล</a>
+        <a href="#sim-wave-reflection" class="btn btn-outline">↩️ การสะท้อน</a>
+        <a href="#sim-wave-refraction" class="btn btn-outline">↗️ การหักเห</a>
+        <a href="#sim-wave-diffraction" class="btn btn-outline">🌊 การเลี้ยวเบน</a>
+        <a href="#sim-superposition" class="btn btn-secondary">⚡ การรวมคลื่น</a>
+        <a href="#sim-resonance" class="btn btn-outline">🔔 การสั่นพ้อง</a>
+        <a href="#module-quizzes" class="btn btn-outline">📝 ทดสอบความรู้ท้ายบท</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MAIN CONTENT CONTAINER
+       ========================================================================== -->
+  <main class="main-wrapper">
+
+    <!-- LEARNING OBJECTIVES & ESSENTIAL QUESTIONS -->
+    <div class="learning-objectives-card">
+      <div class="card-title-badge">🎯 แผนผังการเรียนรู้ประจำบท</div>
+      <h2>จุดประสงค์การเรียนรู้และคำถามสำคัญ</h2>
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+        <strong>คำถามสำคัญ:</strong> ปรากฏการณ์คลื่นมีอะไรบ้าง เกิดขึ้นเมื่อไร และคลื่นแสดงพฤติกรรมอย่างไรเมื่อพบสิ่งกีดขวางหรือรอยต่อตัวกลาง?
+      </p>
+
+      <div class="objectives-grid">
+        <div class="objective-item">
+          <h4>📌 4.1 คลื่นกล (Mechanical Waves)</h4>
+          <ul>
+            <li>อธิบายความหมายและส่วนประกอบของคลื่นกลได้</li>
+            <li>จำแนกประเภทคลื่นตามยาวและคลื่นตามขวางได้ถูกต้อง</li>
+            <li>คำนวณความสัมพันธ์ระหว่างอัตราเร็ว ความถี่ และความยาวคลื่น</li>
+          </ul>
+        </div>
+        <div class="objective-item">
+          <h4>🌊 4.2 พฤติกรรมของคลื่น (Wave Behaviors)</h4>
+          <ul>
+            <li>สังเกตและอธิบายการสะท้อนของคลื่นและกฎการสะท้อน</li>
+            <li>สังเกตและอธิบายการหักเหของคลื่นเมื่อผ่านรอยต่อตัวกลาง</li>
+            <li>อธิบายการเลี้ยวเบนของคลื่นผ่านขอบและช่องเปิดตามหลักฮอยเกนส์</li>
+            <li>อธิบายการรวมคลื่นแบบเสริมและแบบหักล้างตามหลักการซ้อนทับ</li>
+          </ul>
+        </div>
+        <div class="objective-item">
+          <h4>🔔 4.3 ความถี่ธรรมชาติและการสั่นพ้อง</h4>
+          <ul>
+            <li>อธิบายความหมายและปัจจัยที่มีผลต่อความถี่ธรรมชาติ</li>
+            <li>อธิบายเงื่อนไขการเกิดการสั่นพ้องและผลของแอมพลิจูด</li>
+            <li>ยกตัวอย่างการสั่นพ้องในชีวิตประจำวันและผลกระทบทางวิศวกรรม</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         MODULE 4.1: คลื่นกล (MECHANICAL WAVES)
+         ====================================================================== -->
+    <section class="module-section" id="module-4-1">
+      <div class="module-header">
+        <div class="module-tag">บทเรียนที่ 4.1</div>
+        <h2>4.1 คลื่นกล (Mechanical Waves)</h2>
+        <p class="module-desc">การถ่ายโอนพลังงานผ่านตัวกลาง ส่วนประกอบของคลื่น และการจำแนกประเภทของคลื่นกล</p>
+      </div>
+
+      <div class="content-card">
+        <h3>1. นิยามและธรรมชาติของคลื่นกล</h3>
+        <p>
+          <strong>คลื่น (Wave)</strong> คือ ปรากฏการณ์ธรรมชาติในการส่งผ่านหรือถ่ายโอนพลังงานจากที่หนึ่งไปยังอีกที่หนึ่ง โดยที่อนุภาคของตัวกลางไม่ได้เคลื่อนที่ตามคลื่นไปด้วยอย่างถาวร แต่จะสั่นกวัดแกว่งรอบตำแหน่งสมดุลเดิม ตัวอย่างเช่น คลื่นน้ำทะเลที่ซัดเข้าหาชายฝั่งสามารถส่งผ่านพลังงานจนทำให้คนที่เล่นน้ำทะเลล้มลงได้
+        </p>
+        <p>
+          <strong>คลื่นกล (Mechanical Wave)</strong> เป็นคลื่นที่<strong>ต้องอาศัยสสารหรือตัวกลาง</strong>ในการส่งผ่านพลังงาน เช่น คลื่นผิวน้ำ (อาศัยน้ำเป็นตัวกลาง) คลื่นบนเส้นเชือก (อาศัยเส้นเชือกเป็นตัวกลาง) คลื่นในขดลวดสปริง และคลื่นเสียงในอากาศ หากอยู่ในสภาพสุญญากาศที่ปราศจากตัวกลาง คลื่นกลจะไม่สามารถถ่ายโอนพลังงานผ่านไปได้
+        </p>
+
+        <div class="callout callout-info">
+          <div class="callout-icon">💡</div>
+          <div class="callout-content">
+            <strong>สาระสำคัญทางฟิสิกส์:</strong>
+            เมื่อคลื่นเคลื่อนที่ผ่านตัวกลาง สิ่งที่เดินทางไปพร้อมกับคลื่นคือ <em>"พลังงาน"</em> ไม่ใช่อนุภาคของตัวกลาง อนุภาคเพียงแต่สั่นขึ้น-ลง หรือสั่นกลับไปกลับมารอบตำแหน่งสมดุลเท่านั้น
+          </div>
+        </div>
+
+        <h4>4.1.1 ส่วนประกอบของคลื่น (Wave Anatomy)</h4>
+        <p>
+          เมื่อมีคลื่นเดินทางเข้ามาในตัวกลาง อนุภาคของตัวกลางจะสั่นโดยเคลื่อนที่ออกจากตำแหน่งสมดุล เกิดเป็นรูปร่างคลื่นที่มีส่วนประกอบสำคัญดังนี้:
+        </p>
+
+        <!-- Wave Anatomy Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/wave-anatomy.svg" alt="ส่วนประกอบของคลื่นกล (Wave Anatomy)">
+          <div class="diagram-caption">รูปที่ 4.1 ส่วนประกอบสำคัญของคลื่นกล: สันคลื่น ท้องคลื่น แอมพลิจูด และความยาวคลื่น</div>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature-box">
+            <h4>1. สันคลื่น (Crest)</h4>
+            <p>ตำแหน่งสูงสุดของคลื่น ขณะอนุภาคเคลื่อนที่ขึ้นไปได้สูงสุดจากตำแหน่งสมดุล (การกระจัดสูงสุดในทิศบวก)</p>
+          </div>
+          <div class="feature-box">
+            <h4>2. ท้องคลื่น (Trough)</h4>
+            <p>ตำแหน่งต่ำสุดของคลื่น ขณะอนุภาคเคลื่อนที่ลงมาได้ต่ำสุดจากตำแหน่งสมดุล (การกระจัดสูงสุดในทิศลบ)</p>
+          </div>
+          <div class="feature-box">
+            <h4>3. แอมพลิจูด (Amplitude; $A$)</h4>
+            <p>ขนาดของการกระจัดสูงสุดจากตำแหน่งสมดุล แอมพลิจูดบอกถึง<strong>พลังงานของคลื่น</strong> ยิ่งแอมพลิจูดมาก พลังงานคลื่นยิ่งสูง</p>
+          </div>
+          <div class="feature-box">
+            <h4>4. ความยาวคลื่น (Wavelength; $\lambda$)</h4>
+            <p>ความยาวของคลื่น 1 ลูก วัดระยะห่างระหว่างจุดที่มีเฟสตรงกัน เช่น จากสันคลื่นถึงสันคลื่นถัดไป หรือท้องคลื่นถึงท้องคลื่นถัดไป</p>
+          </div>
+          <div class="feature-box">
+            <h4>5. คาบ (Period; $T$)</h4>
+            <p>ช่วงเวลาที่คลื่น 1 ลูกเคลื่อนที่ผ่านจุดใดจุดหนึ่ง หรือเวลาที่อนุภาคสั่นครบ 1 รอบ มีหน่วยเป็นวินาที ($\text{s}$)</p>
+          </div>
+          <div class="feature-box">
+            <h4>6. ความถี่ (Frequency; $f$)</h4>
+            <p>จำนวนลูกคลื่นที่ผ่านจุดหนึ่งใน 1 วินาที หรือจำนวนรอบที่อนุภาคสั่นใน 1 วินาที มีหน่วยเป็นรอบต่อวินาที หรือ เฮิรตซ์ ($\text{Hz}$)</p>
+          </div>
+        </div>
+
+        <!-- FORMULA BOX 1: Wave Speed -->
+        <div class="formula-box">
+          <div class="formula-badge">สมการฟิสิกส์สำคัญ</div>
+          <div class="formula-display">
+            $$\overset{\rightharpoonup}{v} = f \lambda \quad \text{หรือ} \quad \overset{\rightharpoonup}{v} = \frac{\lambda}{T}$$
+          </div>
+          <p style="text-align: center; color: var(--text-muted); font-size: 0.92rem;">
+            ความสัมพันธ์ระหว่างอัตราเร็วคลื่น ความถี่ ความยาวคลื่น และคาบ
+          </p>
+
+          <div class="var-table-container">
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์ตัวแปร</th>
+                  <th>ความหมายทางฟิสิกส์ (Physical Quantity)</th>
+                  <th>หน่วยสากล (SI Unit)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$$\overset{\rightharpoonup}{v}$$</td>
+                  <td>ความเร็วของคลื่น (Wave velocity) หรือ อัตราเร็วในการส่งผ่านพลังงานคลื่น</td>
+                  <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                </tr>
+                <tr>
+                  <td>$$f$$</td>
+                  <td>ความถี่ของคลื่น (Frequency) หรือ จำนวนลูกคลื่นต่อ 1 วินาที</td>
+                  <td>เฮิรตซ์ ($\text{Hz}$) หรือ รอบต่อวินาที ($\text{s}^{-1}$)</td>
+                </tr>
+                <tr>
+                  <td>$$\lambda$$</td>
+                  <td>ความยาวคลื่น (Wavelength) ระยะทางที่คลื่นเคลื่อนที่ได้ใน 1 คาบ</td>
+                  <td>เมตร ($\text{m}$)</td>
+                </tr>
+                <tr>
+                  <td>$$T$$</td>
+                  <td>คาบของคลื่น (Period) เวลาที่คลื่นเคลื่อนที่ผ่านไป 1 ลูกคลื่น โดยที่ $T = \frac{1}{f}$</td>
+                  <td>วินาที ($\text{s}$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Phase of Waves -->
+        <h4>เฟสของคลื่น (Phase of Wave)</h4>
+        <p>
+          <strong>เฟส (Phase)</strong> หมายถึง ตำแหน่งและทิศทางการเคลื่อนที่ของอนุภาคบนคลื่น โดยคิดเทียบกับมุมของการเคลื่อนที่แบบวงกลมหรือไซน์ ($0^\circ$ ถึง $360^\circ$ หรือ $0$ ถึง $2\pi\text{ rad}$) ต่อ 1 ลูกคลื่น
+        </p>
+        <ul style="padding-left: 1.5rem; margin-bottom: 1rem; color: var(--text-muted);">
+          <li><strong>เฟสตรงกัน (In-Phase):</strong> จุดที่มีการกระจัดเท่ากันและมีทิศทางการเคลื่อนที่ไปทางเดียวกัน อยู่ห่างกันเป็นระยะ $1\lambda, 2\lambda, 3\lambda, \dots$ (ต่างเฟสกัน $360^\circ$ หรือ $2\pi\text{ rad}$) เช่น สันคลื่นกับสันคลื่นถัดไป</li>
+          <li><strong>เฟสตรงข้ามกัน (Opposite Phase):</strong> จุดที่มีการกระจัดเท่ากันแต่มีทิศทางการเคลื่อนที่ตรงกันข้าม อยู่ห่างกันเป็นระยะ $\frac{\lambda}{2}, \frac{3\lambda}{2}, \frac{5\lambda}{2}, \dots$ (ต่างเฟสกัน $180^\circ$ หรือ $\pi\text{ rad}$) เช่น สันคลื่นกับท้องคลื่นที่ติดกัน</li>
+        </ul>
+
+        <h4>4.1.2 ประเภทของคลื่นกล</h4>
+        <p>
+          เมื่อพิจารณาทิศทางการสั่นของอนุภาคตัวกลางเทียบกับทิศการเคลื่อนที่ของคลื่น สามารถแบ่งคลื่นกลออกเป็น 2 ประเภทหลัก ได้แก่:
+        </p>
+
+        <!-- Transverse vs Longitudinal Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/transverse-vs-longitudinal.svg" alt="เปรียบเทียบคลื่นตามขวางและคลื่นตามยาว">
+          <div class="diagram-caption">รูปที่ 4.2 เปรียบเทียบคลื่นตามขวาง (การสั่นตั้งฉากกับแนวคลื่น) และคลื่นตามยาว (การสั่นขนานกับแนวคลื่น)</div>
+        </div>
+
+        <div class="comparison-table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>เกณฑ์เปรียบเทียบ</th>
+                <th>คลื่นตามขวาง (Transverse Wave)</th>
+                <th>คลื่นตามยาว (Longitudinal Wave)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ทิศการสั่นของอนุภาค</strong></td>
+                <td>สั่นในแนว<strong>ตั้งฉาก</strong>กับทิศทางการแผ่ของคลื่น ($\overset{\rightharpoonup}{y} \perp \overset{\rightharpoonup}{v}$)</td>
+                <td>สั่นในแนว<strong>ขนาน</strong>กับทิศทางการแผ่ของคลื่น ($\overset{\rightharpoonup}{x} \parallel \overset{\rightharpoonup}{v}$)</td>
+              </tr>
+              <tr>
+                <td><strong>ลักษณะที่ปรากฏ</strong></td>
+                <td>ปรากฏเป็น <strong>สันคลื่น (Crest)</strong> และ <strong>ท้องคลื่น (Trough)</strong></td>
+                <td>ปรากฏเป็น <strong>บริเวณอัด (Compression)</strong> และ <strong>บริเวณขยาย (Rarefaction)</strong></td>
+              </tr>
+              <tr>
+                <td><strong>ความยาวคลื่น ($\lambda$)</strong></td>
+                <td>วัดจากสันคลื่นถึงสันคลื่น หรือท้องคลื่นถึงท้องคลื่นถัดไป</td>
+                <td>วัดจากกึ่งกลางส่วนอัดถึงส่วนอัดถัดไป หรือกึ่งกลางส่วนขยายถึงส่วนขยายถัดไป</td>
+              </tr>
+              <tr>
+                <td><strong>ตัวอย่างในธรรมชาติ</strong></td>
+                <td>คลื่นบนเส้นเชือก, คลื่นผิวน้ำ, คลื่นสปริงสะบัดขึ้นลง, คลื่นทุติยภูมิ (S-wave) ของแผ่นดินไหว</td>
+                <td>คลื่นเสียงในอากาศ, คลื่นในขดลวดสปริงที่ถูกอัดเข้า-ออก, คลื่นปฐมภูมิ (P-wave) ของแผ่นดินไหว</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Pulse wave vs Continuous wave -->
+        <h4>การจำแนกตามความต่อเนื่องของการเกิดคลื่น</h4>
+        <p>
+          นอกจากทิศทางการสั่นแล้ว ยังสามารถแบ่งคลื่นตามลักษณะการรบกวนตัวกลางได้เป็น:
+        </p>
+        <ul style="padding-left: 1.5rem; margin-bottom: 1rem; color: var(--text-muted);">
+          <li><strong>คลื่นดล (Pulse Wave):</strong> คลื่นที่เกิดจากการรบกวนตัวกลางเพียงครั้งเดียว หรือไม่กี่ครั้ง เช่น การสะบัดปลายเชือก 1 ครั้ง เกิดลูกคลื่นเพียง 1 หรือ 2 ลูกเคลื่อนที่ไปในตัวกลาง</li>
+          <li><strong>คลื่นต่อเนื่อง (Continuous / Periodic Wave):</strong> คลื่นที่เกิดจากการรบกวนตัวกลางอย่างต่อเนื่องเป็นจังหวะสม่ำเสมอ เช่น แหล่งกำเนิดสั่นอย่างต่อเนื่อง ทำให้เกิดลูกคลื่นต่อเนื่องเรียงกันไปเป็นขบวน</li>
+        </ul>
+
+        <!-- CHECK UNDERSTANDING 4.1 -->
+        <div class="callout callout-success">
+          <div class="callout-icon">📝</div>
+          <div class="callout-content">
+            <strong>ตรวจสอบความเข้าใจ 4.1 (จากหนังสือเรียน สสวท.):</strong>
+            <p><strong>ข้อ 1:</strong> เราสามารถสังเกตพบส่วนอัดและส่วนขยายได้จากคลื่นกลประเภทใด?<br>
+            <span style="color: var(--primary);">➔ <em>แนวคำตอบ:</em> สังเกตพบได้จาก <strong>คลื่นตามยาว (Longitudinal wave)</strong> เช่น คลื่นเสียง คลื่นสปริงอัดขยาย</span></p>
+            <p><strong>ข้อ 2:</strong> เราสามารถสังเกตพบสันคลื่นและท้องคลื่นได้จากคลื่นกลประเภทใด?<br>
+            <span style="color: var(--primary);">➔ <em>แนวคำตอบ:</em> สังเกตพบได้จาก <strong>คลื่นตามขวาง (Transverse wave)</strong> เช่น คลื่นในเส้นเชือก คลื่นผิวน้ำ</span></p>
+            <p><strong>ข้อ 3:</strong> ในคลื่นตามยาวและคลื่นตามขวาง อนุภาคตัวกลางจะเคลื่อนที่ไปพร้อมกับคลื่นหรือไม่ อย่างไร?<br>
+            <span style="color: var(--primary);">➔ <em>แนวคำตอบ:</em> <strong>ไม่เคลื่อนที่ไปพร้อมกับคลื่น</strong> อนุภาคตัวกลางเพียงแต่สั่นกลับไปกลับมารอบตำแหน่งสมดุล โดยคลื่นตามขวางสั่นตั้งฉากกับคลื่น ส่วนคลื่นตามยาวสั่นขนานกับแนวคลื่น</span></p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- INTERACTIVE SIMULATOR 1: Wave Anatomy & Types -->
+      <div class="simulator-container" id="sim-wave-anatomy">
+        <div class="simulator-header">
+          <div class="simulator-title-group">
+            <h3>🧪 การทดลองจำลองที่ 1: ส่วนประกอบและประเภทของคลื่นกล</h3>
+            <span class="simulator-badge">Interactive Canvas Lab</span>
+          </div>
+          <div class="btn-group">
+            <button id="mode-transverse-btn" class="btn btn-sm btn-primary">คลื่นตามขวาง (Transverse)</button>
+            <button id="mode-longitudinal-btn" class="btn btn-sm btn-outline">คลื่นตามยาว (Longitudinal)</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrapper">
+          <canvas id="canvas-wave-anatomy"></canvas>
+        </div>
+
+        <div class="sim-controls-panel">
+          <div class="controls-row">
+            <div class="control-item">
+              <label>ความถี่ ($f$): <span id="anatomy-freq-val" class="val-badge">0.50 Hz</span></label>
+              <input type="range" id="anatomy-freq" min="0.2" max="2.0" step="0.05" value="0.50">
+            </div>
+            <div class="control-item">
+              <label>แอมพลิจูด ($A$): <span id="anatomy-amp-val" class="val-badge">45 cm</span></label>
+              <input type="range" id="anatomy-amp" min="20" max="80" step="5" value="45">
+            </div>
+            <div class="control-item">
+              <label>อัตราเร็วคลื่น ($v$): <span id="anatomy-speed-val" class="val-badge">60 cm/s</span></label>
+              <input type="range" id="anatomy-speed" min="30" max="180" step="5" value="60">
+            </div>
+            <div class="control-item">
+              <label>ความเร็วการจำลอง (Slow-Mo): <span id="anatomy-rate-val" class="val-badge">0.35x (ช้าชัดเจน)</span></label>
+              <input type="range" id="anatomy-rate" min="0.10" max="1.00" step="0.05" value="0.35">
+            </div>
+          </div>
+
+          <div class="controls-row" style="justify-content: space-between; align-items: center;">
+            <div class="btn-group">
+              <button id="anatomy-play-btn" class="btn btn-sm btn-primary">⏸ หยุดชั่วคราว</button>
+              <button id="anatomy-reset-btn" class="btn btn-sm btn-outline">↺ รีเซ็ตเวลา</button>
+              <button id="rate-ultra-slow-btn" class="btn btn-sm btn-outline">🐢 ช้ามาก (0.2x)</button>
+              <button id="rate-slow-btn" class="btn btn-sm btn-primary">🚶 ช้าพอดี (0.35x)</button>
+              <button id="rate-normal-btn" class="btn btn-sm btn-outline">⚡ ปกติ (1.0x)</button>
+              <label style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; cursor: pointer; margin-left: 0.5rem;">
+                <input type="checkbox" id="anatomy-show-labels" checked> แสดงป้ายกำกับส่วนประกอบ
+              </label>
+            </div>
+            <div class="sim-status-bar">
+              <span class="status-pill">ความยาวคลื่น ($\lambda$): <strong id="anatomy-lambda-val">120.0 cm</strong></span>
+              <span class="status-pill">คาบ ($T$): <strong id="anatomy-period-val">2.00 s</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MODULE 4.2: พฤติกรรมของคลื่น (WAVE BEHAVIORS)
+         ====================================================================== -->
+    <section class="module-section" id="module-4-2">
+      <div class="module-header">
+        <div class="module-tag">บทเรียนที่ 4.2</div>
+        <h2>4.2 พฤติกรรมของคลื่น (Wave Behaviors)</h2>
+        <p class="module-desc">เจาะลึก 4 พฤติกรรมสำคัญ: การสะท้อน การหักเห การเลี้ยวเบน และการรวมคลื่น</p>
+      </div>
+
+      <!-- 4.2.1 การสะท้อนของคลื่น -->
+      <div class="content-card">
+        <h3>1. การสะท้อนของคลื่น (Reflection)</h3>
+        <p>
+          เมื่อคลื่นเคลื่อนที่ไปกระทบสิ่งกีดขวางหรือรอยต่อของตัวกลาง แล้วคลื่นส่วนหนึ่งหรือทั้งหมดเคลื่อนที่กลับมาในตัวกลางเดิม เรียกว่า <strong>การสะท้อนของคลื่น (Reflection)</strong> โดยเรียกคลื่นที่วิ่งเข้ากระทบว่า <em>คลื่นตกกระทบ (Incident wave)</em> และคลื่นที่เคลื่อนที่ย้อนกลับออกมาว่า <em>คลื่นสะท้อน (Reflected wave)</em>
+        </p>
+
+        <!-- Wave Reflection Surface Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/wave-reflection-surface.svg" alt="การสะท้อนของคลื่นและกฎการสะท้อน">
+          <div class="diagram-caption">รูปที่ 4.3 กฎการสะท้อนของคลื่นผิวน้ำ: มุมตกกระทบเท่ากับมุมสะท้อน ($\theta_i = \theta_r$)</div>
+        </div>
+
+        <div class="callout callout-info">
+          <div class="callout-icon">📐</div>
+          <div class="callout-content">
+            <strong>กฎการสะท้อนของคลื่น (Law of Reflection):</strong>
+            <ol style="margin-top: 0.35rem; padding-left: 1.25rem;">
+              <li>รังสีตกกระทบ เส้นแนวฉาก และรังสีสะท้อน อยู่ในระนาบเดียวกัน</li>
+              <li>มุมตกกระทบ ($\theta_i$) เท่ากับมุมสะท้อน ($\theta_r$) เสมอ โดยวัดเทียบกับเส้นแนวฉาก (Normal line)</li>
+            </ol>
+          </div>
+        </div>
+
+        <h4>การสะท้อนของคลื่นในเส้นเชือก: ปลายตรึงแน่น vs ปลายอิสระ</h4>
+        <p>
+          พฤติกรรมการสะท้อนของคลื่นในเส้นเชือกจะขึ้นอยู่กับลักษณะของจุดปลายเชือกอย่างมีนัยสำคัญ:
+        </p>
+
+        <!-- Wave Reflection Rope Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/wave-reflection-rope.svg" alt="การสะท้อนของคลื่นในเส้นเชือกปลายตรึงแน่นและปลายอิสระ">
+          <div class="diagram-caption">รูปที่ 4.4 การสะท้อนของคลื่นในเส้นเชือก: ปลายตรึงแน่นกลับเฟส 180° เทียบกับปลายอิสระที่เฟสเดิม</div>
+        </div>
+
+        <div class="comparison-table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>เงื่อนไขปลายเชือก</th>
+                <th>ปลายตรึงแน่น (Fixed End)</th>
+                <th>ปลายอิสระ (Free End)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ลักษณะทางกายภาพ</strong></td>
+                <td>ปลายเชือกผูกแน่นติดกับเสาหรือผนัง ไม่สามารถเคลื่อนที่ได้</td>
+                <td>ปลายเชือกผูกติดกับห่วงเบาที่เลื่อนขึ้น-ลงบนเสาได้อย่างอิสระ</td>
+              </tr>
+              <tr>
+                <td><strong>การเปลี่ยนแปลงเฟส</strong></td>
+                <td><strong>กลับเฟส 180° ($\pi\text{ rad}$)</strong> (เฟสตรงข้าม)</td>
+                <td><strong>เฟสคงเดิม 0°</strong> (ไม่เปลี่ยนเฟส)</td>
+              </tr>
+              <tr>
+                <td><strong>รูปคลื่นสะท้อน</strong></td>
+                <td>สันคลื่นสะท้อนเป็น <strong>ท้องคลื่น</strong> (กลับทิศการกระจัด)</td>
+                <td>สันคลื่นสะท้อนเป็น <strong>สันคลื่น</strong> ตามเดิม</td>
+              </tr>
+              <tr>
+                <td><strong>หลักการฟิสิกส์</strong></td>
+                <td>เชือกดึงผนังขึ้น ผนังจึงออกแรงปฏิกิริยาดึงเชือกลง (กฎข้อ 3 ของนิวตัน)</td>
+                <td>ห่วงเลื่อนขึ้นลงได้อิสระ ไม่เกิดแรงปฏิกิริยาดึงกลับทิศ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Additional notes: Water tank light & dark bands -->
+        <div class="callout callout-warning">
+          <div class="callout-icon">🔍</div>
+          <div class="callout-content">
+            <strong>ความรู้เพิ่มเติมจากการทดลองถาดคลื่น (Ripple Tank):</strong>
+            ผิวน้ำส่วนที่โค้งนูนขึ้น (สันคลื่น) จะทำหน้าที่เสมือน <em>"เลนส์นูน"</em> รวมแสง ทำให้เกิดแถบสว่างบนฉากใต้ถาดคลื่น ส่วนผิวน้ำที่โค้งเว้าลง (ท้องคลื่น) จะทำหน้าที่เสมือน <em>"เลนส์เว้า"</em> กระจายแสง ทำให้เกิดแถบมืด
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE SIMULATOR: WAVE REFLECTION -->
+      <div class="simulator-container" id="sim-wave-reflection">
+        <div class="simulator-header">
+          <div class="simulator-title-group">
+            <h3>↩️ การทดลองจำลอง: การสะท้อนของคลื่น (Wave Reflection Lab)</h3>
+            <span class="simulator-badge">Interactive Physics Simulation</span>
+          </div>
+          <div class="btn-group">
+            <button id="refl-mode-rope-fixed" class="btn btn-sm btn-primary">เชือกปลายตรึงแน่น (กลับเฟส 180°)</button>
+            <button id="refl-mode-rope-free" class="btn btn-sm btn-outline">เชือกปลายอิสระ (เฟสเดิม 0°)</button>
+            <button id="refl-mode-surface" class="btn btn-sm btn-outline">คลื่นผิวน้ำ 2D (กฎการสะท้อน)</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrapper">
+          <canvas id="canvas-wave-reflection"></canvas>
+        </div>
+
+        <div class="sim-controls-panel">
+          <div class="controls-row" id="refl-rope-controls">
+            <div class="control-item">
+              <label>รูปแบบคลื่น: <span class="val-badge" id="refl-wave-type-val">คลื่นดล 1 ลูก (Pulse)</span></label>
+              <div class="btn-group" style="margin-top: 0.25rem;">
+                <button id="refl-type-pulse" class="btn btn-sm btn-primary">คลื่นดล 1 ลูก (Pulse)</button>
+                <button id="refl-type-continuous" class="btn btn-sm btn-outline">คลื่นต่อเนื่อง (Continuous)</button>
+              </div>
+            </div>
+            <div class="control-item">
+              <label>แอมพลิจูด ($A$): <span id="refl-amp-val" class="val-badge">50 px</span></label>
+              <input type="range" id="refl-amp" min="20" max="75" step="5" value="50">
+            </div>
+            <div class="control-item">
+              <label>อัตราเร็วจำลอง: <span id="refl-speed-val" class="val-badge">0.4x (สโลว์โมชัน)</span></label>
+              <input type="range" id="refl-speed" min="0.15" max="1.0" step="0.05" value="0.4">
+            </div>
+          </div>
+
+          <div class="controls-row" id="refl-surface-controls" style="display: none;">
+            <div class="control-item">
+              <label>มุมตกกระทบ ($\theta_i$): <span id="refl-angle-val" class="val-badge">40°</span></label>
+              <input type="range" id="refl-angle" min="0" max="70" step="1" value="40">
+            </div>
+            <div class="control-item">
+              <label>ความยาวคลื่น ($\lambda$): <span id="refl-lambda-val" class="val-badge">35 px</span></label>
+              <input type="range" id="refl-lambda" min="20" max="60" step="2" value="35">
+            </div>
+          </div>
+
+          <div class="controls-row" style="justify-content: space-between; align-items: center;">
+            <div class="btn-group">
+              <button id="refl-play-btn" class="btn btn-sm btn-primary">⏸ หยุดชั่วคราว</button>
+              <button id="refl-reset-btn" class="btn btn-sm btn-outline">↺ ปล่อยคลื่นใหม่</button>
+            </div>
+            <div class="sim-status-bar" style="flex: 1; max-width: 600px;">
+              <span id="refl-status-text" style="font-weight: 600;">สถานะ: คลื่นตกกระทบกำลังวิ่งเข้าหาปลายตรึงแน่น</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4.2.2 การหักเหของคลื่น -->
+      <div class="content-card">
+        <h3>2. การหักเหของคลื่น (Refraction)</h3>
+        <p>
+          เมื่อคลื่นเคลื่อนที่จากตัวกลางหนึ่งไปยังอีกตัวกลางหนึ่งที่มีสมบัติต่างกัน (เช่น คลื่นน้ำเคลื่อนที่จากบริเวณน้ำลึกเข้าสู่บริเวณน้ำตื้น) อัตราเร็วคลื่นและความยาวคลื่นจะเปลี่ยนไป แต่<strong>ความถี่ของคลื่น ($f$) จะคงที่เสมอ</strong>เนื่องจากขึ้นอยู่กับแหล่งกำเนิดคลื่นเดิม การเปลี่ยนแปลงอัตราเร็วนี้อาจทำให้ทิศทางการเคลื่อนที่ของคลื่นเบนไปจากแนวเดิม เรียกว่า <strong>การหักเหของคลื่น (Refraction)</strong>
+        </p>
+
+        <!-- Wave Refraction Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/wave-refraction.svg" alt="การหักเหของคลื่นน้ำลึกสู่น้ำตื้น">
+          <div class="diagram-caption">รูปที่ 4.5 การหักเหของคลื่นผิวน้ำ: จากบริเวณน้ำลึกสู่น้ำตื้น อัตราเร็วและความยาวคลื่นลดลง หน้าคลื่นเบนเข้าหาเส้นแนวฉาก</div>
+        </div>
+
+        <!-- FORMULA BOX 2: Snell's Law -->
+        <div class="formula-box">
+          <div class="formula-badge">กฎของสเนลล์ (Snell's Law)</div>
+          <div class="formula-display">
+            $$\frac{\sin\theta_1}{\sin\theta_2} = \frac{\overset{\rightharpoonup}{v}_1}{\overset{\rightharpoonup}{v}_2} = \frac{\lambda_1}{\lambda_2} = \text{ค่าคงที่} \quad (f = \text{คงเดิม})$$
+          </div>
+
+          <div class="var-table-container">
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>ตัวแปร</th>
+                  <th>ความหมาย</th>
+                  <th>หน่วย</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$$\theta_1$$</td>
+                  <td>มุมตกกระทบ (วัดระหว่างรังสีตกกระทบกับเส้นแนวฉาก หรือหน้าคลื่นตกกระทบกับรอยต่อ)</td>
+                  <td>องศา (°) หรือ เรเดียน</td>
+                </tr>
+                <tr>
+                  <td>$$\theta_2$$</td>
+                  <td>มุมหักเห (วัดระหว่างรังสีหักเหกับเส้นแนวฉาก หรือหน้าคลื่นหักเหกับรอยต่อ)</td>
+                  <td>องศา (°) หรือ เรเดียน</td>
+                </tr>
+                <tr>
+                  <td>$$\overset{\rightharpoonup}{v}_1, \overset{\rightharpoonup}{v}_2$$</td>
+                  <td>อัตราเร็วคลื่นในตัวกลางที่ 1 (น้ำลึก) และตัวกลางที่ 2 (น้ำตื้น) ตามลำดับ</td>
+                  <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                </tr>
+                <tr>
+                  <td>$$\lambda_1, \lambda_2$$</td>
+                  <td>ความยาวคลื่นในตัวกลางที่ 1 และตัวกลางที่ 2 ตามลำดับ</td>
+                  <td>เมตร ($\text{m}$)</td>
+                </tr>
+                <tr>
+                  <td>$$f$$</td>
+                  <td>ความถี่ของคลื่น ($f_1 = f_2$ เท่ากันทั้งสองตัวกลาง)</td>
+                  <td>เฮิรตซ์ ($\text{Hz}$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="comparison-table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>คุณลักษณะคลื่น</th>
+                <th>บริเวณน้ำลึก (Deep Water)</th>
+                <th>บริเวณน้ำตื้น (Shallow Water)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ความลึกน้ำ ($d$)</strong></td>
+                <td>ลึกกว่า ($d_1 > d_2$)</td>
+                <td>ตื้นกว่า ($d_2 < d_1$)</td>
+              </tr>
+              <tr>
+                <td><strong>อัตราเร็วคลื่น ($v$)</strong></td>
+                <td><strong>มากกว่า</strong> ($v_1 > v_2$)</td>
+                <td><strong>น้อยกว่า</strong> ($v_2 < v_1$)</td>
+              </tr>
+              <tr>
+                <td><strong>ความยาวคลื่น ($\lambda$)</strong></td>
+                <td><strong>ยาวกว่า</strong> ($\lambda_1 > \lambda_2$)</td>
+                <td><strong>สั้นกว่า</strong> ($\lambda_2 < \lambda_1$) สันคลื่นอยู่ชิดกัน</td>
+              </tr>
+              <tr>
+                <td><strong>มุมเทียบเส้นแนวฉาก ($\theta$)</strong></td>
+                <td>มุมโตกว่า ($\theta_1 > \theta_2$)</td>
+                <td>มุมเล็กกว่า เบนเข้าหาเส้นแนวฉาก ($\theta_2 < \theta_1$)</td>
+              </tr>
+              <tr>
+                <td><strong>ความถี่ ($f$)</strong></td>
+                <td>คงที่ ($f_1 = f$)</td>
+                <td>คงที่เท่าเดิม ($f_2 = f$)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-info">
+          <div class="callout-icon">🌊</div>
+          <div class="callout-content">
+            <strong>กรณีพิเศษของการหักเห:</strong>
+            <ul style="margin-top: 0.25rem; padding-left: 1.25rem;">
+              <li><strong>เมื่อคลื่นตกกระทบตั้งฉากกับรอยต่อ ($\theta_1 = 0^\circ$):</strong> ทิศทางการเคลื่อนที่ของคลื่น<strong>จะไม่เปลี่ยนแปลง</strong> (ยังคงเคลื่อนที่ตรงไปตามเดิม) แต่ความยาวคลื่นและอัตราเร็วจะยังคงลดลงเมื่อเข้าสู่น้ำตื้น</li>
+              <li><strong>ปรากฏการณ์คลื่นน้ำทะเลเข้าหาชายฝั่ง:</strong> เมื่อคลื่นจากทะเลลึกเคลื่อนที่เข้าหาชายฝั่งซึ่งค่อย ๆ ตื้นขึ้น หน้าคลื่นส่วนที่ถึงน้ำตื้นก่อนจะช้าลง ทำให้เกิดการหักเหเบนทิศทางจนสันคลื่นเรียงตัวขนานกับแนวชายหาดเสมอ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE SIMULATOR: WAVE REFRACTION -->
+      <div class="simulator-container" id="sim-wave-refraction">
+        <div class="simulator-header">
+          <div class="simulator-title-group">
+            <h3>↗️ การทดลองจำลอง: การหักเหของคลื่นและกฎของสเนลล์ (Wave Refraction Lab)</h3>
+            <span class="simulator-badge">Snell's Law 2D Simulation</span>
+          </div>
+          <div class="btn-group">
+            <button id="refr-preset-deep-shallow" class="btn btn-sm btn-primary">น้ำลึก $\rightarrow$ น้ำตื้น ($v_1 > v_2$)</button>
+            <button id="refr-preset-shallow-deep" class="btn btn-sm btn-outline">น้ำตื้น $\rightarrow$ น้ำลึก ($v_1 < v_2$)</button>
+            <button id="refr-preset-normal" class="btn btn-sm btn-outline">ตกกระทบตั้งฉาก ($\theta_1 = 0^\circ$)</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrapper">
+          <canvas id="canvas-wave-refraction"></canvas>
+        </div>
+
+        <div class="sim-controls-panel">
+          <div class="controls-row">
+            <div class="control-item">
+              <label>มุมตกกระทบ ($\theta_1$): <span id="refr-theta1-val" class="val-badge">45.0°</span></label>
+              <input type="range" id="refr-theta1" min="0" max="75" step="1" value="45">
+            </div>
+            <div class="control-item">
+              <label>อัตราเร็วตัวกลาง 1 ($v_1$): <span id="refr-v1-val" class="val-badge">120 cm/s</span></label>
+              <input type="range" id="refr-v1" min="60" max="180" step="5" value="120">
+            </div>
+            <div class="control-item">
+              <label>อัตราเร็วตัวกลาง 2 ($v_2$): <span id="refr-v2-val" class="val-badge">65 cm/s</span></label>
+              <input type="range" id="refr-v2" min="40" max="180" step="5" value="65">
+            </div>
+            <div class="control-item">
+              <label>สโลว์โมชัน: <span id="refr-rate-val" class="val-badge">0.4x</span></label>
+              <input type="range" id="refr-rate" min="0.15" max="1.0" step="0.05" value="0.4">
+            </div>
+          </div>
+
+          <div class="controls-row" style="justify-content: space-between; align-items: center;">
+            <div class="btn-group">
+              <button id="refr-play-btn" class="btn btn-sm btn-primary">⏸ หยุดชั่วคราว</button>
+              <button id="refr-reset-btn" class="btn btn-sm btn-outline">↺ รีเซ็ตคลื่น</button>
+            </div>
+            <div class="sim-status-bar" style="flex: 1; max-width: 650px;">
+              <span id="refr-status-text" style="font-weight: 600;">มุมหักเห $\theta_2 \approx 22.5^\circ$ | หน้าคลื่นเบนเข้าหาเส้นแนวฉาก</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4.2.3 การเลี้ยวเบนของคลื่น -->
+      <div class="content-card">
+        <h3>3. การเลี้ยวเบนของคลื่น (Diffraction)</h3>
+        <p>
+          เมื่อคลื่นเคลื่อนที่ไปพบสิ่งกีดขวาง ขอบของสิ่งกีดขวาง หรือช่องเปิด คลื่นส่วนหนึ่งสามารถ<strong>แผ่กระจายอ้อมไปยังด้านหลังสิ่งกีดขวาง</strong>ได้โดยไม่ต้องเคลื่อนที่เป็นเส้นตรงอย่างเดียว เรียกว่า <strong>การเลี้ยวเบน (Diffraction)</strong> ของคลื่น เช่น คลื่นน้ำเลี้ยวเบนอ้อมเสาสะพาน โขดหิน หรือช่องประตูระบายน้ำ
+        </p>
+
+        <!-- Wave Diffraction Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/wave-diffraction.svg" alt="การเลี้ยวเบนของคลื่นผ่านขอบสิ่งกีดขวางและช่องแคบ">
+          <div class="diagram-caption">รูปที่ 4.6 การเลี้ยวเบนของคลื่นผ่านช่องเปิด: เปรียบเทียบช่องแคบ $d \le \lambda$ (เลี้ยวเบนโค้งสมบูรณ์) และช่องกว้าง $d > \lambda$</div>
+        </div>
+
+        <h4>หลักของฮอยเกนส์ (Huygens' Principle)</h4>
+        <p>
+          นักวิทยาศาสตร์ชาวดัตช์ <em>คริสตียาน ฮอยเกนส์ (Christiaan Huygens)</em> ได้เสนอหลักการอธิบายการแผ่ของหน้าคลื่นไว้ว่า:
+        </p>
+        <div class="callout callout-info">
+          <div class="callout-icon">📜</div>
+          <div class="callout-content">
+            <strong>หลักของฮอยเกนส์:</strong>
+            <em>"ทุก ๆ จุดบนหน้าคลื่น ถือเป็นแหล่งกำเนิดคลื่นใหม่ที่สร้างคลื่นรูปวงกลม (Wavelets) แผ่ออกไปข้างหน้าด้วยอัตราเร็วเท่าเดิม และผิวสัมผัสร่วมของหน้าคลื่นใหม่เหล่านี้ก็คือหน้าคลื่นถัดไป"</em>
+          </div>
+        </div>
+
+        <h4>ผลของความกว้างช่องเปิด ($d$) เทียบกับความยาวคลื่น ($\lambda$)</h4>
+        <div class="feature-grid">
+          <div class="feature-box">
+            <h4>1. ช่องแคบ $d \le \lambda$ (เลี้ยวเบนเด่นชัด)</h4>
+            <p>เมื่อความกว้างช่องแคบน้อยกว่าหรือเท่ากับความยาวคลื่น ช่องเปิดจะทำหน้าที่เสมือนเป็น<strong>แหล่งกำเนิดคลื่นจุดตัวเดียว</strong> คลื่นที่ทะลุผ่านช่องเปิดออกมาจะแผ่กระจายเป็นหน้าคลื่นรูปวงกลมอย่างสมบูรณ์</p>
+          </div>
+          <div class="feature-box">
+            <h4>2. ช่องกว้าง $d > \lambda$ (เลี้ยวเบนน้อย)</h4>
+            <p>เมื่อช่องเปิดกว้างกว่าความยาวคลื่น คลื่นส่วนใหญ่บริเวณกึ่งกลางจะยังคงเคลื่อนที่ผ่านเป็น<strong>คลื่นหน้าตรงตามเดิม</strong> และเกิดการเลี้ยวเบนโค้งมนเฉพาะบริเวณริมขอบของช่องเปิดเท่านั้น</p>
+          </div>
+        </div>
+
+        <div class="callout callout-warning">
+          <div class="callout-icon">💡</div>
+          <div class="callout-content">
+            <strong>เกร็ดน่ารู้: คุณสมบัติการเลี้ยวเบนของคลื่น</strong><br>
+            ในระหว่างการเลี้ยวเบน คลื่นยังคงเคลื่อนที่ในตัวกลางเดิม ดังนั้น <strong>อัตราเร็ว ($v$), ความถี่ ($f$) และความยาวคลื่น ($\lambda$) จึงมีค่าคงเดิม ไม่เปลี่ยนแปลง</strong> สิ่งที่เปลี่ยนไปมีเพียงรูปร่างของหน้าคลื่นและทิศทางการแผ่พลังงานเท่านั้น
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE SIMULATOR: WAVE DIFFRACTION -->
+      <div class="simulator-container" id="sim-wave-diffraction">
+        <div class="simulator-header">
+          <div class="simulator-title-group">
+            <h3>🌊 การทดลองจำลอง: การเลี้ยวเบนของคลื่น (Wave Diffraction Lab)</h3>
+            <span class="simulator-badge">Huygens' Principle 2D Simulation</span>
+          </div>
+          <div class="btn-group">
+            <button id="diff-mode-slit" class="btn btn-sm btn-primary">ช่องเปิดเดี่ยว (Single Slit)</button>
+            <button id="diff-mode-edge" class="btn btn-sm btn-outline">ขอบสิ่งกีดขวาง (Obstacle Edge)</button>
+            <button id="diff-preset-narrow" class="btn btn-sm btn-outline">⚡ ตั้งค่า $d \le \lambda$ (เลี้ยวเบนสมบูรณ์)</button>
+            <button id="diff-preset-wide" class="btn btn-sm btn-outline">⚠️ ตั้งค่า $d > \lambda$ (เลี้ยวเบนน้อย)</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrapper">
+          <canvas id="canvas-wave-diffraction"></canvas>
+        </div>
+
+        <div class="sim-controls-panel">
+          <div class="controls-row">
+            <div class="control-item">
+              <label>ความกว้างช่องเปิด ($d$): <span id="diff-width-val" class="val-badge">30 px</span></label>
+              <input type="range" id="diff-width" min="15" max="160" step="5" value="30">
+            </div>
+            <div class="control-item">
+              <label>ความยาวคลื่น ($\lambda$): <span id="diff-lambda-val" class="val-badge">35 px</span></label>
+              <input type="range" id="diff-lambda" min="20" max="65" step="2" value="35">
+            </div>
+            <div class="control-item">
+              <label>ความเร็วจำลอง: <span id="diff-speed-val" class="val-badge">0.4x</span></label>
+              <input type="range" id="diff-speed" min="0.15" max="1.0" step="0.05" value="0.4">
+            </div>
+          </div>
+
+          <div class="controls-row" style="justify-content: space-between; align-items: center;">
+            <div class="btn-group">
+              <button id="diff-play-btn" class="btn btn-sm btn-primary">⏸ หยุดชั่วคราว</button>
+              <button id="diff-reset-btn" class="btn btn-sm btn-outline">↺ รีเซ็ตเวลา</button>
+            </div>
+            <div class="sim-status-bar" style="flex: 1; max-width: 650px;">
+              <span id="diff-status-badge" style="font-weight: 700; color: #16a34a;">✨ $d \le \lambda$: ช่องเปิดทำหน้าที่เสมือนแหล่งกำเนิดคลื่นจุด เลี้ยวเบนเป็นวงกลมสมบูรณ์</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4.2.4 การรวมคลื่นและการแทรกสอด -->
+      <div class="content-card">
+        <h3>4. การรวมคลื่นและการแทรกสอด (Superposition & Interference)</h3>
+        <p>
+          เมื่อมีคลื่นตั้งแต่สองขบวนขึ้นไปเคลื่อนที่มาพบกันในตัวกลางเดียวกัน คลื่นจะเกิดการซ้อนทับกัน เรียกว่า <strong>การรวมคลื่น (Superposition)</strong> โดยเป็นไปตาม <strong>หลักการซ้อนทับ (Superposition Principle)</strong>:
+        </p>
+        <div class="callout callout-info">
+          <div class="callout-icon">➕</div>
+          <div class="callout-content">
+            <strong>หลักการซ้อนทับของคลื่น (Principle of Superposition):</strong>
+            <em>"ขณะที่คลื่นสองขบวนเคลื่อนที่มาซ้อนทับกัน การกระจัดลัพธ์ของอนุภาคตัวกลาง ณ จุดใด ๆ จะเท่ากับผลบวกทางพีชคณิตของการกระจัดของแต่ละคลื่นที่มากระทำ ณ จุดนั้น"</em>
+            $$\overset{\rightharpoonup}{y}_{\text{รวม}} = \overset{\rightharpoonup}{y}_1 + \overset{\rightharpoonup}{y}_2$$
+          </div>
+        </div>
+
+        <!-- Superposition Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/wave-superposition.svg" alt="การรวมคลื่นแบบเสริมและแบบหักล้าง">
+          <div class="diagram-caption">รูปที่ 4.7 การรวมคลื่น: การรวมแบบเสริม (การกระจัดทิศเดียวกัน) และการรวมแบบหักล้าง (การกระจัดทิศตรงข้าม)</div>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature-box" style="border-left: 4px solid var(--primary);">
+            <h4>1. การรวมคลื่นแบบเสริม (Constructive Interference)</h4>
+            <p>เกิดเมื่อคลื่นทั้งสองมีการกระจัดในทิศทางเดียวกัน เช่น <strong>สันคลื่นพบกับสันคลื่น</strong> หรือ <strong>ท้องคลื่นพบกับท้องคลื่น</strong> แอมพลิจูดรวมขณะซ้อนทับจะเพิ่มขึ้น ($A_{\text{รวม}} = A_1 + A_2$)</p>
+          </div>
+          <div class="feature-box" style="border-left: 4px solid var(--danger);">
+            <h4>2. การรวมคลื่นแบบหักล้าง (Destructive Interference)</h4>
+            <p>เกิดเมื่อคลื่นทั้งสองมีการกระจัดในทิศทางตรงกันข้าม เช่น <strong>สันคลื่นพบกับท้องคลื่น</strong> แอมพลิจูดรวมจะลดลง หากแอมพลิจูดเท่ากันตัวกลางจะราบเรียบชั่วขณะ ($A_{\text{รวม}} = |A_1 - A_2| = 0$)</p>
+          </div>
+        </div>
+
+        <p>
+          <strong>ความเป็นอิสระของคลื่น (Wave Independence):</strong> หลังจากคลื่นทั้งสองเคลื่อนที่ผ่านพ้นกันไปแล้ว คลื่นแต่ละขบวนจะ<strong>กลับคืนรูปร่าง ขนาด แอมพลิจูด ความยาวคลื่น และเคลื่อนที่ต่อไปในทิศทางเดิม</strong>เสมือนไม่เคยพบกันมาก่อน
+        </p>
+
+        <!-- Interference concepts: Nodes and Antinodes -->
+        <h4>แนวปฏิบัพ (Antinodes) และแนวบัพ (Nodes)</h4>
+        <p>
+          เมื่อคลื่นต่อเนื่อง 2 ขบวนจากแหล่งกำเนิดอาพันธ์ (ความถี่และเฟสตรงกันสม่ำเสมอ) แทรกสอดกัน จะเกิดลวดลายการแทรกสอดคงที่ในตัวกลาง:
+        </p>
+        <ul style="padding-left: 1.5rem; margin-bottom: 1rem; color: var(--text-muted);">
+          <li><strong>แนวปฏิบัพ (Antinode; $A$):</strong> แนวที่คลื่นรวมตัวกันแบบเสริม อนุภาคตัวกลางสั่นด้วยแอมพลิจูดสูงสุด</li>
+          <li><strong>แนวบัพ (Node; $N$):</strong> แนวที่คลื่นรวมตัวกันแบบหักล้าง อนุภาคตัวกลางหยุดนิ่งหรือสั่นด้วยแอมพลิจูดต่ำสุด</li>
+        </ul>
+      </div>
+
+      <!-- INTERACTIVE SIMULATOR 2: Wave Superposition -->
+      <div class="simulator-container" id="sim-superposition">
+        <div class="simulator-header">
+          <div class="simulator-title-group">
+            <h3>⚡ การทดลองจำลองที่ 2: การรวมคลื่นและการแทรกสอด (Superposition)</h3>
+            <span class="simulator-badge">Physics Wave Interference</span>
+          </div>
+          <div class="btn-group">
+            <button id="super-constructive-btn" class="btn btn-sm btn-primary">การรวมแบบเสริม (+ +)</button>
+            <button id="super-destructive-btn" class="btn btn-sm btn-outline">การรวมแบบหักล้าง (+ -)</button>
+            <button id="super-continuous-btn" class="btn btn-sm btn-outline">คลื่นนิ่งต่อเนื่อง (Standing Wave)</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrapper">
+          <canvas id="canvas-wave-superposition"></canvas>
+        </div>
+
+        <div class="sim-controls-panel">
+          <div class="controls-row" style="justify-content: space-between; align-items: center;">
+            <div class="btn-group">
+              <button id="super-play-btn" class="btn btn-sm btn-primary">⏸ หยุดชั่วคราว</button>
+              <button id="super-reset-btn" class="btn btn-sm btn-outline">↺ เริ่มขบวนใหม่</button>
+            </div>
+            <div class="sim-status-bar" style="flex: 1; max-width: 650px;">
+              <span id="super-status-badge" style="font-weight: 600;">สถานะ: กำลังจำลองการเคลื่อนที่</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MODULE 4.3: ความถี่ธรรมชาติและการสั่นพ้อง
+         ====================================================================== -->
+    <section class="module-section" id="module-4-3">
+      <div class="module-header">
+        <div class="module-tag">บทเรียนที่ 4.3</div>
+        <h2>4.3 ความถี่ธรรมชาติและการสั่นพ้อง (Natural Frequency & Resonance)</h2>
+        <p class="module-desc">กลไกความถี่ธรรมชาติ การถ่ายโอนพลังงานสูงสุด และการสั่นพ้องในธรรมชาติและงานวิศวกรรม</p>
+      </div>
+
+      <!-- 4.3.1 ความถี่ธรรมชาติ -->
+      <div class="content-card">
+        <h3>1. ความถี่ธรรมชาติ (Natural Frequency)</h3>
+        <p>
+          เมื่อวัตถุหรือระบบทางกายภาพถูกกระตุ้นหรือรบกวนให้ออกจากตำแหน่งสมดุลเพียงครั้งเดียว แล้ว<strong>ปล่อยให้แกว่งหรือสั่นอย่างอิสระ</strong> วัตถุจะแกว่งกวัดด้วยความถี่เฉพาะตัวค่าหนึ่งเสมอ เรียกว่า <strong>ความถี่ธรรมชาติ (Natural Frequency; $f_0$)</strong>
+        </p>
+
+        <!-- FORMULA BOX 3: Simple Pendulum Natural Frequency -->
+        <div class="formula-box">
+          <div class="formula-badge">ความถี่ธรรมชาติของลูกตุ้มอย่างง่าย (Simple Pendulum)</div>
+          <div class="formula-display">
+            $$f_0 = \frac{1}{2\pi} \sqrt{\frac{g}{L}} \quad \text{และ} \quad T_0 = 2\pi \sqrt{\frac{L}{g}}$$
+          </div>
+
+          <div class="var-table-container">
+            <table class="var-table">
+              <thead>
+                <tr>
+                  <th>ตัวแปร</th>
+                  <th>ความหมายทางฟิสิกส์</th>
+                  <th>หน่วย</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$$f_0$$</td>
+                  <td>ความถี่ธรรมชาติของลูกตุ้ม (จำนวนรอบการแกว่งใน 1 วินาที)</td>
+                  <td>เฮิรตซ์ ($\text{Hz}$)</td>
+                </tr>
+                <tr>
+                  <td>$$T_0$$</td>
+                  <td>คาบธรรมชาติของลูกตุ้ม (เวลาในการแกว่งครบ 1 รอบ)</td>
+                  <td>วินาที ($\text{s}$)</td>
+                </tr>
+                <tr>
+                  <td>$$L$$</td>
+                  <td>ความยาวของเชือกที่แขวนจากจุดแขวนถึงกึ่งกลางมวลลูกตุ้ม</td>
+                  <td>เมตร ($\text{m}$)</td>
+                </tr>
+                <tr>
+                  <td>$$g$$</td>
+                  <td>ความเร่งเนื่องจากแรงโน้มถ่วงของโลก ($\approx 9.8\text{ m/s}^2$)</td>
+                  <td>เมตรต่อวินาทีกำลังสอง ($\text{m/s}^2$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="callout callout-warning">
+          <div class="callout-icon">🧪</div>
+          <div class="callout-content">
+            <strong>ผลสรุปสำคัญจากกิจกรรม 4.6 (การทดลองแกว่งลูกตุ้ม):</strong>
+            <ul style="margin-top: 0.25rem; padding-left: 1.25rem;">
+              <li><strong>ผลของความยาวเชือก ($L$):</strong> เมื่อเชือกยาวขึ้น ($L$ มาก) ลูกตุ้มจะแกว่งช้าลง ส่งผลให้ <strong>ความถี่ธรรมชาติ ($f_0$) ลดลง</strong> (คาบ $T$ นานขึ้น)</li>
+              <li><strong>ผลของมวลลูกตุ้ม ($m$):</strong> เมื่อเปลี่ยนจำนวนนอต (เพิ่มมวลลูกตุ้ม) โดยใช้เชือกยาวเท่าเดิม พบว่า <strong>ความถี่ในการแกว่งเท่าเดิม ไม่เปลี่ยนแปลง</strong> แสดงว่าความถี่ธรรมชาติของลูกตุ้ม<em>ไม่ขึ้นกับมวลของลูกตุ้ม</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <h4>ปัจจัยที่มีผลต่อความถี่ธรรมชาติของวัตถุอื่น ๆ</h4>
+        <p>สำหรับวัตถุชนิดอื่น ๆ ความถี่ธรรมชาติจะขึ้นอยู่กับรูปร่าง รูปทรง ขนาด และคุณสมบัติของเนื้อสาร เช่น:</p>
+        <ul style="padding-left: 1.5rem; margin-bottom: 1rem; color: var(--text-muted);">
+          <li><strong>สายกีตาร์ / เครื่องดนตรีประเภทสาย:</strong> ขึ้นอยู่กับความยาวสาย ความตึงของสาย (Tension) และมวลต่อหน่วยความยาว (สายเส้นใหญ่ความถี่ต่ำ สายตึงความถี่สูง)</li>
+          <li><strong>ส้อมเสียง (Tuning Fork) / แท่งโลหะ:</strong> ขึ้นอยู่กับความยาวและความหนาของกิ่งส้อมเสียง รวมถึงความยืดหยุ่นของเนื้อโลหะ</li>
+          <li><strong>อาคารและสะพาน:</strong> ขึ้นอยู่กับความสูง รูปทรงเรขาคณิต ความแข็งแกร่งของเสา และมวลรวมของโครงสร้าง</li>
+        </ul>
+      </div>
+
+      <!-- 4.3.2 การสั่นพ้อง -->
+      <div class="content-card">
+        <h3>2. การสั่นพ้อง (Resonance)</h3>
+        <p>
+          <strong>การสั่นพ้อง (Resonance)</strong> คือ ปรากฏการณ์ที่เกิดขึ้นเมื่อมี<strong>แรงภายนอกมากระตุ้นวัตถุเป็นจังหวะ โดยความถี่ของแรงกระตุ้น ($f_{\text{drive}}$) ตรงกับหรือใกล้เคียงกับความถี่ธรรมชาติ ($f_0$) ของวัตถุนั้นพอดี</strong> ส่งผลให้วัตถุรับและสะสมพลังงานได้มากที่สุด ทำให้วัตถุนั้น<strong>สั่นหรือแกว่งด้วยแอมพลิจูดที่เพิ่มขึ้นอย่างมหาศาล</strong>
+        </p>
+
+        <!-- Barton's Pendulum Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/pendulum-resonance.svg" alt="การทดลองชุดลูกตุ้มของบาร์ตันและการสั่นพ้อง">
+          <div class="diagram-caption">รูปที่ 4.8 การสั่นพ้องของชุดลูกตุ้ม: ลูกตุ้ม D ที่มีความยาวเชือกเท่ากับลูกตุ้มต้นกำเนิด B จะแกว่งด้วยแอมพลิจูดสูงสุด</div>
+        </div>
+
+        <div class="callout callout-info">
+          <div class="callout-icon">🎯</div>
+          <div class="callout-content">
+            <strong>เงื่อนไขสำคัญของการเกิดการสั่นพ้อง:</strong>
+            $$f_{\text{แรงกระตุ้น}} \approx f_{\text{ธรรมชาติของวัตถุ}}$$
+            เมื่อความถี่ตรงกัน การถ่ายโอนพลังงานระหว่างแหล่งกำเนิดกับวัตถุจะเกิดขึ้นอย่างมีประสิทธิภาพสูงสุด ทำให้แอมพลิจูดพุ่งขึ้นสู่จุดสูงสุด (Resonant peak)
+          </div>
+        </div>
+
+        <h4>ตัวอย่างการสั่นพ้องในชีวิตประจำวัน</h4>
+        <div class="feature-grid">
+          <div class="feature-box">
+            <h4>1. การไกวชิงช้า</h4>
+            <p>คนผลักชิงช้าต้องออกแรงผลักเป็นจังหวะที่มีความถี่เท่ากับความถี่การแกว่งของชิงช้า เพื่อให้เกิดการสั่นพ้องและชิงช้าแกว่งได้สูงขึ้นเรื่อย ๆ โดยออกแรงน้อยที่สุด</p>
+          </div>
+          <div class="feature-box">
+            <h4>2. สปริงบอร์ดกระโดดน้ำ</h4>
+            <p>นักกีฬากระโดดน้ำจะกระโดดย่ำปลายสปริงบอร์ดด้วยจังหวะที่ตรงกับความถี่ธรรมชาติของแผ่นบอร์ด เพื่อให้บอร์ดส่งแรงดีดตัวนักกีฬาขึ้นไปได้สูงที่สุด</p>
+          </div>
+          <div class="feature-box">
+            <h4>3. เตาไมโครเวฟ</h4>
+            <p>คลื่นไมโครเวฟความถี่ประมาณ $2.45\text{ GHz}$ ถูกปล่อยออกมาตรงกับความถี่ธรรมชาติในการหมุนของโมเลกุลน้ำในอาหาร ทำให้โมเลกุลน้ำสั่นพ้องและเกิดความร้อนอย่างรวดเร็ว</p>
+          </div>
+          <div class="feature-box">
+            <h4>4. การปรับจูนคลื่นวิทยุ</h4>
+            <p>การหมุนลูกบิดวิทยุเป็นการปรับความถี่ธรรมชาติของวงจรไฟฟ้าภายในเครื่องรับให้ตรงกับความถี่ของสถานีวิทยุที่ต้องการ เพื่อให้วงจรรับสัญญาณนั้นได้ชัดเจนที่สุด</p>
+          </div>
+        </div>
+
+        <!-- Resonance Disasters & Engineering -->
+        <h4>ผลกระทบและภัยพิบัติจากการสั่นพ้องในงานวิศวกรรม</h4>
+        <p>
+          แม้ว่าการสั่นพ้องจะมีประโยชน์ในหลายด้าน แต่หากเกิดขึ้นกับโครงสร้างทางวิศวกรรมขนาดใหญ่โดยไม่ได้ควบคุม อาจก่อให้เกิดความเสียหายร้ายแรงถึงชีวิตได้:
+        </p>
+
+        <!-- Tacoma Narrows Bridge Diagram -->
+        <div class="diagram-box">
+          <img src="./assets/images/tacoma-resonance.svg" alt="การพังทลายของสะพานทาโคมาเนื่องจากการสั่นพ้อง">
+          <div class="diagram-caption">รูปที่ 4.9 การพังทลายของสะพานทาโคมาแนโรวส์ (ค.ศ. 1940) จากการสั่นพ้องบิดตัวที่เกิดจากกระแสลม</div>
+        </div>
+
+        <div class="comparison-table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>กรณีศึกษาทางวิศวกรรม</th>
+                <th>สาเหตุทางฟิสิกส์</th>
+                <th>ผลกระทบและแนวทางป้องกัน</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>สะพานทาโคมาแนโรวส์ (ค.ศ. 1940)</strong></td>
+                <td>กระแสลมพัดปะทะขอบสะพานทำให้เกิดกระแสลมวน (Vortex Shedding) ที่มีความถี่ตรงกับความถี่ธรรมชาติของการบิดตัวของสะพาน</td>
+                <td>สะพานแกว่งบิดตัวรุนแรงจนโครงสร้างเหล็กฉีกขาดและพังถล่ม ปัจจุบันออกแบบรูปทรงให้อากาศพลศาสตร์ไหลผ่านได้ดี</td>
+              </tr>
+              <tr>
+                <td><strong>การเดินแถวของกองทหารข้ามสะพาน</strong></td>
+                <td>การย่ำเท้าพร้อมเพรียงกันของทหารหลายร้อยนายสร้างแรงกระทำเป็นคาบที่อาจตรงกับความถี่ธรรมชาติของสะพาน</td>
+                <td>อาจทำให้สะพานแกว่งจนพังลงมาได้ จึงมีกฎระเบียบสากลให้ทหาร<strong>เดินก้าวอิสระ (Break Step)</strong> เมื่อเดินข้ามสะพาน</td>
+              </tr>
+              <tr>
+                <td><strong>แผ่นดินไหวกับอาคารสูง</strong></td>
+                <td>คลื่นไหวสะเทือนของแผ่นดินไหวมีความถี่ตรงกับความถี่ธรรมชาติในการโยกตัวของอาคารที่มีความสูงระดับหนึ่ง</td>
+                <td>อาคารหลังนั้นจะโยกไกวรุนแรงและพังถล่ม วิศวกรจึงติดตั้ง<strong>ลูกตุ้มหน่วงแรงสั่นสะเทือน (Tuned Mass Damper)</strong> เช่น บนตึกไทเป 101</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE SIMULATOR 3: Resonance Simulator -->
+      <div class="simulator-container" id="sim-resonance">
+        <div class="simulator-header">
+          <div class="simulator-title-group">
+            <h3>🔔 การทดลองจำลองที่ 3: การสั่นพ้องของชุดลูกตุ้ม (Resonance Simulator)</h3>
+            <span class="simulator-badge">Barton's Coupled Pendulums</span>
+          </div>
+          <div class="btn-group">
+            <button id="res-auto-match-btn" class="btn btn-sm btn-primary">🎯 ปรับความถี่ตรงเป้า (0.64 Hz)</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrapper">
+          <canvas id="canvas-resonance"></canvas>
+        </div>
+
+        <div class="sim-controls-panel">
+          <div class="controls-row">
+            <div class="control-item" style="max-width: 380px;">
+              <label>ความถี่ของแรงกระตุ้น ($f_{\text{drive}}$): <span id="res-drive-freq-val" class="val-badge">0.64 Hz</span></label>
+              <input type="range" id="res-drive-freq" min="0.30" max="1.10" step="0.01" value="0.64">
+            </div>
+            <div class="btn-group" style="margin-top: 1.25rem;">
+              <button id="res-play-btn" class="btn btn-sm btn-primary">⏸ หยุดชั่วคราว</button>
+              <button id="res-reset-btn" class="btn btn-sm btn-outline">↺ รีเซ็ตเวลา</button>
+            </div>
+          </div>
+
+          <div class="sim-status-bar">
+            <div id="res-status-text">
+              สังเกตว่าเมื่อความถี่กระตุ้นตรงกับ $f_0 = 0.64\text{ Hz}$ ลูกตุ้ม D ที่มีความยาวเท่ากับ B จะแกว่งด้วยแอมพลิจูดสูงสุด (Resonance)
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MODULE 4.4: สรุปเนื้อหาบทเรียน (CHAPTER SUMMARY)
+         ====================================================================== -->
+    <section class="module-section" id="module-summary">
+      <div class="module-header">
+        <div class="module-tag">บทสรุป & ทบทวน</div>
+        <h2>สรุปเนื้อหาบทที่ 4 ปรากฏการณ์ของคลื่นกล</h2>
+        <p class="module-desc">รวบรวมสาระสำคัญ ตารางเปรียบเทียบพฤติกรรมคลื่น และสมการฟิสิกส์ทั้งหมดพร้อมหน่วย SI</p>
+      </div>
+
+      <div class="content-card">
+        <h3>1. ตารางเปรียบเทียบพฤติกรรมทั้ง 4 ของคลื่นกล</h3>
+        <div class="comparison-table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>พฤติกรรมของคลื่น</th>
+                <th>เงื่อนไขการเกิด</th>
+                <th>การเปลี่ยนแปลงของปริมาณฟิสิกส์</th>
+                <th>ตัวอย่างในชีวิตประจำวัน</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. การสะท้อน (Reflection)</strong></td>
+                <td>คลื่นเคลื่อนที่ไปกระทบสิ่งกีดขวางแล้วกลับมาในตัวกลางเดิม</td>
+                <td>
+                  • $v, f, \lambda$ คงเดิม<br>
+                  • $\theta_i = \theta_r$ (มุมตกกระทบ = มุมสะท้อน)<br>
+                  • ปลายตรึงแน่นกลับเฟส 180° / ปลายอิสระเฟสเดิม
+                </td>
+                <td>เสียงสะท้อนกลับ (Echo), คลื่นน้ำสะท้อนเขื่อนกั้นน้ำ</td>
+              </tr>
+              <tr>
+                <td><strong>2. การหักเห (Refraction)</strong></td>
+                <td>คลื่นเคลื่อนที่ผ่านรอยต่อระหว่าง 2 ตัวกลางที่มีสมบัติต่างกัน</td>
+                <td>
+                  • <strong>$f$ คงที่เสมอ</strong> (เท่ากับแหล่งกำเนิด)<br>
+                  • $v$ และ $\lambda$ เปลี่ยนแปลงตามตัวกลาง<br>
+                  • น้ำตื้น: $v$ ช้าลง, $\lambda$ สั้นลง, เบนเข้าหาเส้นแนวฉาก
+                </td>
+                <td>คลื่นทะเลเบนเข้าหาชายหาด, การมองเห็นก้นสระน้ำตื้นกว่าจริง</td>
+              </tr>
+              <tr>
+                <td><strong>3. การเลี้ยวเบน (Diffraction)</strong></td>
+                <td>คลื่นเคลื่อนที่ผ่านขอบสิ่งกีดขวางหรือช่องเปิด (Slit)</td>
+                <td>
+                  • $v, f, \lambda$ ในตัวกลางคงเดิม<br>
+                  • ช่องแคบ $d \le \lambda$ เลี้ยวเบนเป็นวงกลมสมบูรณ์<br>
+                  • ช่องกว้าง $d > \lambda$ เลี้ยวเบนเฉพาะตรงขอบ
+                </td>
+                <td>คลื่นน้ำผ่านประตูระบายน้ำ, การได้ยินเสียงคนพูดคุยแม้อยู่คนละมุมตึก</td>
+              </tr>
+              <tr>
+                <td><strong>4. การรวมคลื่น (Superposition)</strong></td>
+                <td>คลื่นตั้งแต่สองขบวนเคลื่อนที่มาซ้อนทับกันในตัวกลางเดียวกัน</td>
+                <td>
+                  • รวมแบบเสริม: สันพบสัน หรือ ท้องพบท้อง ($A$ เพิ่มขึ้น)<br>
+                  • รวมแบบหักล้าง: สันพบท้อง ($A$ ลดลงหรือเป็น 0)<br>
+                  • ผ่านกันแล้วคืนรูปและทิศทางเดิมอย่างอิสระ
+                </td>
+                <td>จุดที่มีน้ำนิ่งสลับน้ำกระเพื่อมแรง, ลวดลายคลื่นนิ่งในเส้นเชือก</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>2. สรุปสมการฟิสิกส์สำคัญประจำบทเรียน</h3>
+        <div class="var-table-container">
+          <table class="var-table">
+            <thead>
+              <tr>
+                <th>หัวข้อ</th>
+                <th>สมการฟิสิกส์</th>
+                <th>นิยามตัวแปรและหน่วย SI</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>อัตราเร็วคลื่นกล</strong></td>
+                <td>$$\overset{\rightharpoonup}{v} = f \lambda = \frac{\lambda}{T}$$</td>
+                <td>$\overset{\rightharpoonup}{v}$ ความเร็วคลื่น ($\text{m/s}$), $f$ ความถี่ ($\text{Hz}$), $\lambda$ ความยาวคลื่น ($\text{m}$), $T$ คาบ ($\text{s}$)</td>
+              </tr>
+              <tr>
+                <td><strong>กฎการสะท้อน</strong></td>
+                <td>$$\theta_i = \theta_r$$</td>
+                <td>$\theta_i$ มุมตกกระทบ (°), $\theta_r$ มุมสะท้อน (°) โดยวัดเทียบกับเส้นแนวฉาก</td>
+              </tr>
+              <tr>
+                <td><strong>กฎของสเนลล์ (การหักเห)</strong></td>
+                <td>$$\frac{\sin\theta_1}{\sin\theta_2} = \frac{\overset{\rightharpoonup}{v}_1}{\overset{\rightharpoonup}{v}_2} = \frac{\lambda_1}{\lambda_2}$$</td>
+                <td>$\theta_1, \theta_2$ มุมตกกระทบและมุมหักเห, $\overset{\rightharpoonup}{v}_1, \overset{\rightharpoonup}{v}_2$ อัตราเร็วในตัวกลาง 1 และ 2, $\lambda_1, \lambda_2$ ความยาวคลื่นในตัวกลาง 1 และ 2 ($f_1 = f_2$)</td>
+              </tr>
+              <tr>
+                <td><strong>ความถี่ธรรมชาติลูกตุ้ม</strong></td>
+                <td>$$f_0 = \frac{1}{2\pi}\sqrt{\frac{g}{L}}$$</td>
+                <td>$f_0$ ความถี่ธรรมชาติ ($\text{Hz}$), $g$ ความเร่งโน้มถ่วง ($\text{m/s}^2$), $L$ ความยาวเชือก ($\text{m}$) *ไม่ขึ้นกับมวล*</td>
+              </tr>
+              <tr>
+                <td><strong>เงื่อนไขการสั่นพ้อง</strong></td>
+                <td>$$f_{\text{drive}} \approx f_0$$</td>
+                <td>ความถี่แรงกระตุ้นเท่ากับความถี่ธรรมชาติ วัตถุจะรับพลังงานสูงสุดและสั่นด้วยแอมพลิจูด $A$ สูงสุด</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MODULE 4.5: แบบทดสอบวัดความรู้ท้ายบทเรียน (INTERACTIVE QUIZZES)
+         ====================================================================== -->
+    <section class="module-section" id="module-quizzes">
+      <div class="module-header">
+        <div class="module-tag">ประเมินผลการเรียนรู้</div>
+        <h2>แบบทดสอบวัดผลการเรียนรู้ท้ายบทที่ 4</h2>
+        <p class="module-desc">ข้อสอบมาตรฐาน 2 ชุด รวม 20 ข้อ แสดงข้อละ 1 หน้าจอ พร้อมระบบเฉลยอธิบายละเอียดทีละขั้นตอน</p>
+      </div>
+
+      <div class="quiz-section-wrapper">
+        <div class="quiz-set-selector">
+          <button id="quiz-tab-set1" class="quiz-tab-btn active">ชุดที่ 1: คลื่นกลและพฤติกรรมของคลื่น (10 ข้อ)</button>
+          <button id="quiz-tab-set2" class="quiz-tab-btn">ชุดที่ 2: ความถี่ธรรมชาติและการสั่นพ้อง (10 ข้อ)</button>
+        </div>
+
+        <div class="quiz-progress-bar-container">
+          <div id="quiz-progress-fill" class="quiz-progress-fill"></div>
+        </div>
+
+        <div class="quiz-header-meta">
+          <span id="quiz-question-counter" class="question-counter">ข้อที่ 1 จาก 10</span>
+          <span id="quiz-score-counter" class="score-counter">คะแนนสะสม: 0 / 10</span>
+        </div>
+
+        <!-- Single Question Container Card -->
+        <div id="quiz-question-card" class="question-card">
+          <h3 id="quiz-question-text" class="question-text">คำถามจะปรากฏที่นี่...</h3>
+          <div id="quiz-options-list" class="options-list">
+            <!-- Dynamic option buttons inserted via app.js -->
+          </div>
+
+          <!-- Instant Feedback Box -->
+          <div id="quiz-feedback-box" class="quiz-feedback-box">
+            <span id="quiz-feedback-badge" class="feedback-badge">สถานะคำตอบ</span>
+            <div id="quiz-explanation-text" class="explanation-text">คำอธิบายเฉลยอย่างละเอียด...</div>
+          </div>
+
+          <div class="quiz-actions">
+            <button id="quiz-next-btn" class="btn btn-primary" disabled>ข้อถัดไป ➔</button>
+          </div>
+        </div>
+
+        <!-- Quiz Summary Card (Shown upon completion) -->
+        <div id="quiz-summary-card" class="quiz-summary-card">
+          <div class="summary-score-circle">
+            <div id="summary-score-num" class="score-num">0</div>
+            <div class="score-total">/ 10 คะแนน</div>
+          </div>
+          <h3 class="summary-title">ผลการประเมินความรู้</h3>
+          <p id="summary-score-desc" class="summary-desc">ข้อความประเมินจะแสดงที่นี่...</p>
+
+          <div id="summary-breakdown-list" class="summary-breakdown">
+            <!-- Breakdown items inserted via app.js -->
+          </div>
+
+          <button id="quiz-retake-btn" class="btn btn-primary">↺ ทำแบบทดสอบชุดนี้ใหม่อีกครั้ง</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>วิทยาศาสตร์กายภาพ 2 (ฟิสิกส์) ม.5 เล่ม 2</h3>
+          <p>
+            สื่อการเรียนการสอนแบบมีปฏิสัมพันธ์ (Interactive Learning Platform) บทที่ 4 ปรากฏการณ์ของคลื่นกล ออกแบบตามมาตรฐานหลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน พ.ศ. 2551 (ฉบับปรับปรุง พ.ศ. 2560)
+          </p>
+        </div>
+        <div class="footer-credit-badge">
+          <div class="credit-label">ผู้พัฒนาและเรียบเรียงเนื้อหา</div>
+          <div class="credit-name">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© สงวนลิขสิทธิ์เพื่อการศึกษา • พร้อมเผยแพร่บน GitHub Pages</div>
+        <div>มาตรฐานการแสดงผล: HTML5 Canvas, KaTeX, Responsive Design</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Floating Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="กลับสู่ด้านบน">↑</button>
+
+  <!-- Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
