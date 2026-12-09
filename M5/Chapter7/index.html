@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="สื่อการเรียนรู้เชิงโต้ตอบ เรื่อง คลื่นแม่เหล็กไฟฟ้า วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 บทที่ 7 พร้อมแบบจำลอง 3 มิติ สเปกตรัม สัญญาณแอนะล็อก-ดิจิทัล และแบบทดสอบ 20 ข้อ">
+  <title>บทที่ 7 คลื่นแม่เหล็กไฟฟ้า | วิทยาศาสตร์กายภาพ ม.5 เล่ม 2</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- KaTeX CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="reading-progress-track" aria-hidden="true">
+    <div class="reading-progress-bar" id="readingProgressBar"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <nav class="nav-container" aria-label="เมนูหลักบทเรียน">
+      <a href="#top" class="brand">
+        <span class="brand-badge">7</span>
+        <span class="brand-text">
+          <span class="brand-title">คลื่นแม่เหล็กไฟฟ้า</span>
+          <span class="brand-subtitle">วิทยาศาสตร์กายภาพ ม.5 เล่ม 2</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+        เมนูบทเรียน ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#module-7-1">7.1 ส่วนประกอบ</a></li>
+        <li><a href="#module-7-2">7.2 อุปกรณ์ประยุกต์</a></li>
+        <li><a href="#module-7-3">7.3 การสื่อสาร</a></li>
+        <li><a href="#module-summary">สรุปและแบบฝึกหัด</a></li>
+        <li><a href="#module-quiz" class="nav-quiz-cta">แบบทดสอบ (20 ข้อ)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" id="top">
+    <!-- Hero Overview -->
+    <section class="hero-section">
+      <span class="hero-tag">บทที่ 7 • วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 (สสวท.)</span>
+      <h1 class="hero-title">คลื่นแม่เหล็กไฟฟ้า (Electromagnetic Waves)</h1>
+      <p class="hero-lead">
+        คลื่นแม่เหล็กไฟฟ้าอยู่รอบ ๆ ตัวเรา แสงเป็นคลื่นแม่เหล็กไฟฟ้าที่ช่วยให้เรามองเห็นสิ่งของต่าง ๆ ได้ชัดเจน
+        คลื่นวิทยุช่วยให้เราติดต่อสื่อสารกับคนที่อยู่ห่างไกลได้สะดวกรวดเร็ว ในขณะที่รังสีอัลตราไวโอเลตเป็นคลื่นแม่เหล็กไฟฟ้าที่สามารถทำให้เซลล์ผิวหนังได้รับความเสียหายและอาจนำไปสู่การเจ็บป่วยได้
+      </p>
+
+      <div class="hero-meta-grid">
+        <div class="hero-info-card">
+          <h3>คำถามสำคัญประจำบท</h3>
+          <p style="margin-bottom: 0.5rem;">คลื่นแม่เหล็กไฟฟ้าคืออะไร และนำมาใช้ประโยชน์ได้อย่างไร</p>
+          <p style="margin-bottom: 0; font-size: 0.92rem; color: var(--text-muted);">
+            <strong>ความรู้ก่อนเรียน:</strong> ชนิดของคลื่น พฤติกรรมของคลื่น การถ่ายโอนพลังงาน ประจุไฟฟ้า สนามไฟฟ้า แม่เหล็ก สนามแม่เหล็ก และสเปกตรัมของคลื่นแม่เหล็กไฟฟ้า
+          </p>
+        </div>
+
+        <div class="hero-info-card">
+          <h3>จุดประสงค์การเรียนรู้</h3>
+          <ul>
+            <li><strong>7.1:</strong> อธิบายการเกิดและบอกส่วนประกอบหลักของคลื่นแม่เหล็กไฟฟ้า</li>
+            <li><strong>7.2:</strong> ระบุคลื่นแม่เหล็กไฟฟ้าที่ใช้ในเครื่องควบคุมระยะไกล เครื่อง CT Scan และเครื่อง MRI</li>
+            <li><strong>7.3:</strong> อธิบายการสื่อสารด้วยคลื่นแม่เหล็กไฟฟ้า และเปรียบเทียบสัญญาณแอนะล็อกกับสัญญาณดิจิทัล</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#module-7-1" class="btn btn-primary">เริ่มศึกษาบทเรียน 7.1</a>
+        <a href="#sim-em-wave" class="btn btn-secondary">ทดลองแบบจำลอง 3 มิติ</a>
+        <a href="#module-quiz" class="btn btn-teal">ทำแบบทดสอบท้ายบท (2 ชุด)</a>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- MODULE 7.1 -->
+    <!-- ================================================================== -->
+    <section class="module-section" id="module-7-1">
+      <div class="module-header">
+        <span class="module-kicker">บทเรียนที่ 7.1</span>
+        <h2 class="module-title">ส่วนประกอบของคลื่นแม่เหล็กไฟฟ้า</h2>
+        <p style="margin-bottom: 0;">ทำความเข้าใจการกำเนิดคลื่น การแผ่กระจายในสุญญากาศและตัวกลาง สเปกตรัมคลื่นแม่เหล็กไฟฟ้า และความสัมพันธ์เชิงคณิตศาสตร์ของคลื่น</p>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.1.1</span> การเกิดและการแผ่ของคลื่นแม่เหล็กไฟฟ้า</h3>
+        <p>
+          คลื่นทั่วไป เช่น <strong>คลื่นผิวน้ำ</strong> เกิดจากการที่มีวัตถุตกกระทบผิวน้ำทำให้ส่งผ่านพลังงานผ่านอนุภาคของน้ำ หรือ <strong>คลื่นเสียง</strong> เกิดจากแรงกระทำกับวัตถุให้สั่นแล้วส่งผ่านพลังงานผ่านโมเลกุลของอากาศ ซึ่งทั้งสองชนิดต้องอาศัยตัวกลางในการเคลื่อนที่
+        </p>
+        <p>
+          สำหรับ <strong>คลื่นแม่เหล็กไฟฟ้า (electromagnetic waves)</strong> เกิดจากการรบกวนอนุภาคที่มีประจุไฟฟ้า เช่น การทำให้อิเล็กตรอนเคลื่อนที่กลับไปกลับมา (การเร่งประจุไฟฟ้า) ส่งผลให้เกิดการส่งผ่านพลังงานของการรบกวนไปยังบริเวณรอบ ๆ ในรูปของคลื่นแม่เหล็กไฟฟ้า
+        </p>
+        <p>
+          คลื่นแม่เหล็กไฟฟ้าประกอบด้วย <strong>สนามไฟฟ้า ($\overset{\rightharpoonup}{E}$)</strong> และ <strong>สนามแม่เหล็ก ($\overset{\rightharpoonup}{B}$)</strong> ที่สะสมพลังงานสำหรับการส่งผ่านไปยังบริเวณรอบ ๆ เนื่องจากสนามไฟฟ้าและสนามแม่เหล็กสามารถเหนี่ยวนำและเกิดขึ้นได้แม้ในบริเวณที่ไม่มีสสาร คลื่นแม่เหล็กไฟฟ้าจึง<strong>สามารถเคลื่อนที่และส่งผ่านพลังงานได้โดยไม่ต้องอาศัยตัวกลาง</strong>
+        </p>
+
+        <div class="callout callout-info">
+          <span class="callout-title">คลื่นตามขวาง (Transverse Wave) และกฎมือขวา</span>
+          <p style="margin-bottom: 0.45rem;">
+            สนามไฟฟ้า ($\overset{\rightharpoonup}{E}$) และสนามแม่เหล็ก ($\overset{\rightharpoonup}{B}$) มีทิศทาง<strong>ตั้งฉากกัน ($\overset{\rightharpoonup}{E} \perp \overset{\rightharpoonup}{B}$)</strong> และตั้งฉากกับทิศทางความเร็วของการเคลื่อนที่ของคลื่น ($\overset{\rightharpoonup}{c}$ หรือ $\overset{\rightharpoonup}{v}$) ดังนั้น คลื่นแม่เหล็กไฟฟ้าจึงจัดเป็น<strong>คลื่นตามขวาง</strong> โดยทิศทางการเคลื่อนที่เป็นไปตามกฎมือขวา กล่าวคือ เวกเตอร์ผลคูณเชิงเวกเตอร์ $\overset{\rightharpoonup}{E} \times \overset{\rightharpoonup}{B}$ จะชี้ไปในทิศทางการแผ่ของคลื่น ($\overset{\rightharpoonup}{c}$) เสมอ
+          </p>
+        </div>
+
+        <figure class="figure-box">
+          <img src="./assets/images/em-wave-3d.svg" alt="ภาพจำลองส่วนประกอบหลักของคลื่นแม่เหล็กไฟฟ้า 3 มิติ แสดงสนามไฟฟ้า E สนามแม่เหล็ก B และความเร็ว c ตั้งฉากกัน">
+          <figcaption class="figure-caption">
+            รูปที่ 7.1 ภาพจำลองแสดงส่วนประกอบหลักของคลื่นแม่เหล็กไฟฟ้า (ดัดแปลงจากรูป 7.2 ในหนังสือเรียน): สนามไฟฟ้า $\overset{\rightharpoonup}{E}$ สั่นในระนาบ $xy$ สนามแม่เหล็ก $\overset{\rightharpoonup}{B}$ สั่นในระนาบ $xz$ และเคลื่อนที่ไปในทิศทาง $\overset{\rightharpoonup}{c}$ ตามแกน $+x$ โดย $\overset{\rightharpoonup}{E} \times \overset{\rightharpoonup}{B}$ ชี้ทิศ $\overset{\rightharpoonup}{c}$
+          </figcaption>
+        </figure>
+
+        <h4>อัตราเร็วของคลื่นแม่เหล็กไฟฟ้าในตัวกลางต่าง ๆ</h4>
+        <p>
+          ในบริเวณที่เป็น<strong>สุญญากาศ</strong> คลื่นแม่เหล็กไฟฟ้าทุกความถี่เคลื่อนที่ด้วยอัตราเร็วคงที่ประมาณ $300{,}000$ กิโลเมตรต่อวินาที ($c \approx 3.0 \times 10^8\ \text{m/s}$) แต่เมื่อเคลื่อนที่ผ่านตัวกลางที่มีสสาร เช่น อากาศ น้ำ แก้ว หรือเพชร คลื่นแม่เหล็กไฟฟ้าจะเคลื่อนที่ได้ช้าลง เนื่องจากอันตรกิริยากับอนุภาคในตัวกลาง และยังคงแสดงสมบัติของคลื่น ได้แก่ การสะท้อน การหักเห การเลี้ยวเบน และการรวมคลื่น
+        </p>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>ตัวกลาง (Medium)</th>
+                <th>อัตราเร็วของคลื่นแม่เหล็กไฟฟ้า ($\text{km/s}$)</th>
+                <th>อัตราเร็วในหน่วย SI ($\text{m/s}$)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>สุญญากาศ</strong></td>
+                <td>$300{,}000$</td>
+                <td>$3.00 \times 10^8$</td>
+              </tr>
+              <tr>
+                <td><strong>อากาศ</strong></td>
+                <td>ต่ำกว่า $300{,}000$ เล็กน้อย</td>
+                <td>$\approx 2.997 \times 10^8$</td>
+              </tr>
+              <tr>
+                <td><strong>น้ำ</strong></td>
+                <td>$226{,}000$</td>
+                <td>$2.26 \times 10^8$</td>
+              </tr>
+              <tr>
+                <td><strong>แก้ว</strong></td>
+                <td>$200{,}000$</td>
+                <td>$2.00 \times 10^8$</td>
+              </tr>
+              <tr>
+                <td><strong>เพชร</strong></td>
+                <td>$124{,}000$</td>
+                <td>$1.24 \times 10^8$</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: -0.4rem;">ตารางที่ 7.1 ความเร็วของคลื่นแม่เหล็กไฟฟ้า (แสง) ในตัวกลางต่าง ๆ (อ้างอิงหนังสือเรียน สสวท. หน้า 207)</p>
+
+        <!-- Interactive Simulation 1: 3D/2.5D EM Wave Visualizer -->
+        <div class="sim-panel" id="sim-em-wave">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">แบบจำลองเชิงโต้ตอบ 1 • HTML5 Canvas</span>
+              <h4 class="sim-title">จำลองการเคลื่อนที่ของคลื่นแม่เหล็กไฟฟ้า ($\overset{\rightharpoonup}{E}$, $\overset{\rightharpoonup}{B}$ และ $\overset{\rightharpoonup}{c}$)</h4>
+            </div>
+            <div style="display: flex; gap: 0.5rem;">
+              <button type="button" class="btn btn-primary btn-sm" id="emTogglePlay">หยุดชั่วคราว</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="emResetBtn">รีเซ็ตค่าเริ่มต้น</button>
+            </div>
+          </div>
+
+          <div class="canvas-wrapper">
+            <canvas id="emWaveCanvas" width="900" height="420" aria-label="ภาพจำลอง 3 มิติการเคลื่อนที่ของคลื่นแม่เหล็กไฟฟ้า"></canvas>
+          </div>
+
+          <div class="sim-controls-grid">
+            <div class="control-group">
+              <label for="emFreqSlider">ความถี่สัมพัทธ์ ($f$): <span class="control-val" id="emFreqVal">2.0 Hz (จำลอง)</span></label>
+              <input type="range" id="emFreqSlider" min="0.8" max="4.5" step="0.1" value="2.0">
+            </div>
+            <div class="control-group">
+              <label for="emAmpSlider">แอมพลิจูดของสนาม ($\overset{\rightharpoonup}{E}_0, \overset{\rightharpoonup}{B}_0$): <span class="control-val" id="emAmpVal">100%</span></label>
+              <input type="range" id="emAmpSlider" min="35" max="120" step="5" value="90">
+            </div>
+            <div class="control-group">
+              <label for="emMediumSelect">ตัวกลางที่คลื่นเคลื่อนที่ผ่าน:</label>
+              <select id="emMediumSelect">
+                <option value="vacuum" selected>สุญญากาศ (300,000 km/s)</option>
+                <option value="air">อากาศ (~300,000 km/s)</option>
+                <option value="water">น้ำ (226,000 km/s)</option>
+                <option value="glass">แก้ว (200,000 km/s)</option>
+                <option value="diamond">เพชร (124,000 km/s)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="emAngleSlider">มุมมอง 3 มิติ (Perspective): <span class="control-val" id="emAngleVal">35°</span></label>
+              <input type="range" id="emAngleSlider" min="15" max="60" step="1" value="35">
+            </div>
+          </div>
+
+          <div class="sim-actions-row">
+            <label style="display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.92rem; cursor: pointer;">
+              <input type="checkbox" id="emShowVectors" checked> แสดงลูกศรเวกเตอร์สนาม $\overset{\rightharpoonup}{E}$ และ $\overset{\rightharpoonup}{B}$
+            </label>
+            <label style="display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.92rem; cursor: pointer;">
+              <input type="checkbox" id="emShowPlanes" checked> แสดงแถบพื้นที่ระนาบคลื่น
+            </label>
+          </div>
+
+          <div class="sim-readout-grid">
+            <div class="readout-box">
+              <span class="readout-label">อัตราเร็วในตัวกลาง ($v$)</span>
+              <span class="readout-value" id="emSpeedReadout">300,000 km/s</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ดัชนีหักเห ($n = c/v$)</span>
+              <span class="readout-value" id="emIndexReadout">1.00</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ความยาวคลื่นสัมพัทธ์ ($\lambda$)</span>
+              <span class="readout-value" id="emWavelengthReadout">0.50x</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ทิศทางตามกฎมือขวา</span>
+              <span class="readout-value">$\overset{\rightharpoonup}{E} \times \overset{\rightharpoonup}{B} \parallel \overset{\rightharpoonup}{c}$ (+x)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.1.2</span> สเปกตรัมของคลื่นแม่เหล็กไฟฟ้า (Electromagnetic Spectrum)</h3>
+        <p>
+          คลื่นแม่เหล็กไฟฟ้ามีความถี่ต่อเนื่องกันเป็นช่วงกว้าง โดยมีการแบ่งคลื่นแม่เหล็กไฟฟ้าออกเป็นช่วงความถี่ต่าง ๆ และให้ชื่อเรียกต่างกันตามแหล่งกำเนิดและสมบัติการอันตรกิริยากับสสาร ช่วงความถี่ทุกช่วงเรียกรวมกันว่า <strong>สเปกตรัมของคลื่นแม่เหล็กไฟฟ้า</strong>
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/em-spectrum.svg" alt="สเปกตรัมคลื่นแม่เหล็กไฟฟ้าทั้ง 7 ช่วง พร้อมความยาวคลื่น ความถี่ และวัตถุที่มีขนาดใกล้เคียง">
+          <figcaption class="figure-caption">
+            รูปที่ 7.2 สเปกตรัมคลื่นแม่เหล็กไฟฟ้า เรียงลำดับจากความถี่ต่ำไปสูง: คลื่นวิทยุ $\rightarrow$ ไมโครเวฟ $\rightarrow$ อินฟราเรด $\rightarrow$ แสงที่ตามองเห็น $\rightarrow$ อัลตราไวโอเลต $\rightarrow$ รังสีเอกซ์ $\rightarrow$ รังสีแกมมา
+          </figcaption>
+        </figure>
+
+        <!-- Interactive Simulation 2: EM Spectrum Explorer -->
+        <div class="sim-panel" id="sim-spectrum">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">แบบจำลองเชิงโต้ตอบ 2 • Spectrum Explorer</span>
+              <h4 class="sim-title">สำรวจสเปกตรัมคลื่นแม่เหล็กไฟฟ้าและเปรียบเทียบขนาดวัตถุ</h4>
+            </div>
+          </div>
+
+          <div class="canvas-wrapper">
+            <canvas id="spectrumCanvas" width="900" height="300" aria-label="แบบจำลองสำรวจสเปกตรัมคลื่นแม่เหล็กไฟฟ้า"></canvas>
+          </div>
+
+          <div class="sim-actions-row" id="spectrumBandButtons">
+            <button type="button" class="band-pill active" data-logf="6.5">คลื่นวิทยุ</button>
+            <button type="button" class="band-pill" data-logf="10.0">ไมโครเวฟ</button>
+            <button type="button" class="band-pill" data-logf="13.0">อินฟราเรด (IR)</button>
+            <button type="button" class="band-pill" data-logf="14.7">แสงที่ตามองเห็น</button>
+            <button type="button" class="band-pill" data-logf="16.0">อัลตราไวโอเลต (UV)</button>
+            <button type="button" class="band-pill" data-logf="18.0">รังสีเอกซ์ (X-ray)</button>
+            <button type="button" class="band-pill" data-logf="22.0">รังสีแกมมา (Gamma)</button>
+          </div>
+
+          <div class="sim-controls-grid" style="grid-template-columns: 1fr;">
+            <div class="control-group">
+              <label for="specFreqSlider">
+                ปรับค่าเลขชี้กำลังความถี่ ($\log_{10} f$):
+                <span class="control-val" id="specFreqLabel">10^6.5 Hz (3.16 MHz)</span>
+              </label>
+              <input type="range" id="specFreqSlider" min="5" max="23.5" step="0.1" value="6.5">
+            </div>
+          </div>
+
+          <div class="sim-readout-grid">
+            <div class="readout-box">
+              <span class="readout-label">ช่วงคลื่นแม่เหล็กไฟฟ้า</span>
+              <span class="readout-value" id="specBandName">คลื่นวิทยุ</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ความถี่ ($f$)</span>
+              <span class="readout-value" id="specFreqReadout">3.16 &times; 10<sup>6</sup> Hz</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ความยาวคลื่น ($\lambda = c/f$)</span>
+              <span class="readout-value" id="specWaveReadout">94.9 m</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ขนาดเทียบเคียงวัตถุ</span>
+              <span class="readout-value" id="specScaleReadout">ตึก อาคาร (~10<sup>2</sup> m)</span>
+            </div>
+          </div>
+
+          <div class="spectrum-detail-card" id="specDetailBox">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.1.3</span> ความสัมพันธ์ระหว่างอัตราเร็วแสง ความถี่ และความยาวคลื่น</h3>
+        <p>
+          ในสุญญากาศ คลื่นแม่เหล็กไฟฟ้าทุกช่วงความถี่เดินทางด้วยอัตราเร็วแสงเท่ากันคือ $c$ โดยมีความสัมพันธ์พื้นฐานระหว่างอัตราเร็ว ความถี่ และความยาวคลื่นดังนี้
+        </p>
+
+        <div class="formula-card">
+          <div class="formula-header">สมการความสัมพันธ์ของคลื่นแม่เหล็กไฟฟ้าในสุญญากาศ</div>
+          <div class="formula-display">
+            $$c = f\lambda \quad \text{และในรูปเวกเตอร์ทิศทาง } \overset{\rightharpoonup}{c} \perp \overset{\rightharpoonup}{E}, \ \overset{\rightharpoonup}{c} \perp \overset{\rightharpoonup}{B}$$
+          </div>
+          <div class="var-table-title">คำอธิบายตัวแปรและหน่วย SI:</div>
+          <div class="table-responsive" style="margin-bottom: 0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$c$ (หรือ $\overset{\rightharpoonup}{c}$)</td>
+                  <td>อัตราเร็ว (หรือเวกเตอร์ความเร็ว) ของคลื่นแม่เหล็กไฟฟ้าในสุญญากาศ มีค่าคงตัว $\approx 3.0 \times 10^8$</td>
+                  <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                </tr>
+                <tr>
+                  <td>$f$</td>
+                  <td>ความถี่ของคลื่น (จำนวนรอบของการสั่นของสนาม $\overset{\rightharpoonup}{E}$ และ $\overset{\rightharpoonup}{B}$ ใน 1 วินาที)</td>
+                  <td>เฮิรตซ์ ($\text{Hz}$ หรือ $\text{s}^{-1}$)</td>
+                </tr>
+                <tr>
+                  <td>$\lambda$</td>
+                  <td>ความยาวคลื่น (ระยะห่างระหว่างยอดคลื่นที่อยู่ถัดกัน)</td>
+                  <td>เมตร ($\text{m}$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="formula-card">
+          <div class="formula-header">สมการเมื่อคลื่นเคลื่อนที่ในตัวกลางอื่น และสมการพลังงานของคลื่นแม่เหล็กไฟฟ้า</div>
+          <div class="formula-display">
+            $$v = f\lambda_{\text{medium}} \quad , \quad v = \frac{c}{n} \quad , \quad E_{\text{photon}} = hf = \frac{hc}{\lambda}$$
+          </div>
+          <div class="var-table-title">คำอธิบายตัวแปรและหน่วย SI:</div>
+          <div class="table-responsive" style="margin-bottom: 0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$v$</td>
+                  <td>อัตราเร็วของคลื่นแม่เหล็กไฟฟ้าในตัวกลางชนิดนั้น ๆ (เช่น น้ำ แก้ว เพชร)</td>
+                  <td>เมตรต่อวินาที ($\text{m/s}$)</td>
+                </tr>
+                <tr>
+                  <td>$n$</td>
+                  <td>ดัชนีหักเหของตัวกลาง ($n \ge 1$)</td>
+                  <td>ไม่มีหน่วย (ไร้มิติ)</td>
+                </tr>
+                <tr>
+                  <td>$\lambda_{\text{medium}}$</td>
+                  <td>ความยาวคลื่นขณะเคลื่อนที่ในตัวกลาง (ความถี่ $f$ คงเดิมเมื่อเปลี่ยนตัวกลาง)</td>
+                  <td>เมตร ($\text{m}$)</td>
+                </tr>
+                <tr>
+                  <td>$E_{\text{photon}}$</td>
+                  <td>พลังงานของโฟตอน 1 อนุภาค (แปรผันตรงกับความถี่ $f$)</td>
+                  <td>จูล ($\text{J}$)</td>
+                </tr>
+                <tr>
+                  <td>$h$</td>
+                  <td>ค่าคงตัวของพลังค์ ($6.626 \times 10^{-34}$)</td>
+                  <td>จูล-วินาที ($\text{J}\cdot\text{s}$)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="worked-example">
+          <div class="worked-example-title">ตัวอย่างการคำนวณ: ความยาวคลื่นของสัญญาณ Wi-Fi</div>
+          <p><strong>โจทย์:</strong> เราเตอร์ Wi-Fi ส่งสัญญาณด้วยความถี่ $f = 2.4\ \text{GHz}$ ($2.4 \times 10^9\ \text{Hz}$) ในอากาศ (ประมาณให้ $c = 3.0 \times 10^8\ \text{m/s}$) สัญญาณนี้มีความยาวคลื่นเท่าใด</p>
+          <p style="margin-bottom: 0;">
+            <strong>วิธีทำ:</strong> จากสมการ $c = f\lambda$ จะได้ $\lambda = \frac{c}{f} = \frac{3.0 \times 10^8\ \text{m/s}}{2.4 \times 10^9\ \text{Hz}} = 0.125\ \text{m}$ หรือ $12.5\ \text{cm}$ (อยู่ในช่วงคลื่นวิทยุความถี่สูงยิ่ง/ไมโครเวฟ)
+          </p>
+        </div>
+
+        <!-- Check Your Understanding 7.1 -->
+        <div class="check-box">
+          <h4>ตรวจสอบความเข้าใจ 7.1</h4>
+          <div class="qa-item">
+            <div class="qa-question">1. คลื่นแม่เหล็กไฟฟ้าเกิดขึ้นได้อย่างไร</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              เกิดจากการรบกวนอนุภาคที่มีประจุไฟฟ้า เช่น การทำให้อิเล็กตรอนเคลื่อนที่กลับไปกลับมา (มีความเร่ง) ส่งผลให้เกิดการเปลี่ยนแปลงสนามไฟฟ้าและสนามแม่เหล็กเหนี่ยวนำต่อเนื่องกันไปในปริภูมิรอบ ๆ และส่งผ่านพลังงานออกไปในรูปของคลื่นแม่เหล็กไฟฟ้า
+            </div>
+          </div>
+          <div class="qa-item">
+            <div class="qa-question">2. เพราะเหตุใด คลื่นแม่เหล็กไฟฟ้าจึงสามารถเคลื่อนที่ได้ในสุญญากาศ</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              เพราะคลื่นแม่เหล็กไฟฟ้าประกอบด้วยสนามไฟฟ้า ($\overset{\rightharpoonup}{E}$) และสนามแม่เหล็ก ($\overset{\rightharpoonup}{B}$) ที่สะสมและถ่ายโอนพลังงานซึ่งกันและกันได้แม้ในบริเวณที่ไม่มีสสารหรืออนุภาคตัวกลาง จึงไม่จำเป็นต้องอาศัยตัวกลางในการเคลื่อนที่
+            </div>
+          </div>
+          <div class="qa-item">
+            <div class="qa-question">3. เพราะเหตุใด คลื่นแม่เหล็กไฟฟ้าจึงถูกจัดเป็นคลื่นตามขวาง</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              เพราะทิศทางการสั่นหรือการเปลี่ยนแปลงของสนามไฟฟ้า ($\overset{\rightharpoonup}{E}$) และสนามแม่เหล็ก ($\overset{\rightharpoonup}{B}$) ตั้งฉากกันและตั้งฉากกับทิศทางความเร็วของการเคลื่อนที่ของคลื่น ($\overset{\rightharpoonup}{c}$) เสมอ
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- MODULE 7.2 -->
+    <!-- ================================================================== -->
+    <section class="module-section" id="module-7-2">
+      <div class="module-header">
+        <span class="module-kicker">บทเรียนที่ 7.2</span>
+        <h2 class="module-title">หลักการทำงานของอุปกรณ์ที่ใช้คลื่นแม่เหล็กไฟฟ้า</h2>
+        <p style="margin-bottom: 0;">ประยุกต์ใช้สเปกตรัมคลื่นแม่เหล็กไฟฟ้าแต่ละช่วงในชีวิตประจำวันและทางการแพทย์อย่างปลอดภัยและมีประสิทธิภาพ</p>
+      </div>
+
+      <figure class="figure-box">
+        <img src="./assets/images/medical-devices.svg" alt="แผนภาพหลักการทำงานของเครื่องควบคุมระยะไกล CT Scan และ MRI">
+        <figcaption class="figure-caption">
+          รูปที่ 7.3 สรุปหลักการทำงานของอุปกรณ์ 3 ชนิด ได้แก่ เครื่องควบคุมระยะไกล (อินฟราเรด) เครื่อง CT Scan (รังสีเอกซ์) และเครื่อง MRI (สนามแม่เหล็กและคลื่นวิทยุ)
+        </figcaption>
+      </figure>
+
+      <!-- 7.2.1 Remote Control -->
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.2.1</span> เครื่องควบคุมระยะไกล (Remote Control)</h3>
+        <p>
+          เครื่องควบคุมระยะไกล หรือ รีโมทคอนโทรลเลอร์ (remote controller) เช่น รีโมทโทรทัศน์หรือเครื่องปรับอากาศ เป็นอุปกรณ์ที่ใช้คลื่นแม่เหล็กไฟฟ้าในช่วง <strong>รังสีอินฟราเรด (infrared หรือ IR)</strong> สำหรับส่งรหัสคำสั่งไปยังเครื่องใช้ไฟฟ้า โดยมีส่วนประกอบหลัก 3 ส่วน ได้แก่ <strong>1) ปุ่มคำสั่งต่าง ๆ</strong>, <strong>2) แผงวงจรอิเล็กทรอนิกส์</strong> และ <strong>3) ส่วนส่งสัญญาณ (ไดโอดเปล่งแสงอินฟราเรด)</strong>
+        </p>
+
+        <div class="step-flow">
+          <div class="step-item">
+            <span class="step-badge">ขั้นที่ 1</span>
+            <h5>กดปุ่มคำสั่ง</h5>
+            <p>ผู้ใช้กดปุ่มที่ต้องการบนตัวรีโมท</p>
+          </div>
+          <div class="step-item">
+            <span class="step-badge">ขั้นที่ 2</span>
+            <h5>สร้างรหัสคำสั่ง</h5>
+            <p>แผงวงจรประมวลผลปุ่มเป็นรหัสคำสั่งและแปลงเป็นสัญญาณไฟฟ้า</p>
+          </div>
+          <div class="step-item">
+            <span class="step-badge">ขั้นที่ 3</span>
+            <h5>ส่งรังสีอินฟราเรด</h5>
+            <p>ไดโอดเปล่งแสง (IR LED) ส่งรังสีอินฟราเรดเป็นจังหวะตามรหัส</p>
+          </div>
+          <div class="step-item">
+            <span class="step-badge">ขั้นที่ 4</span>
+            <h5>รับและถอดรหัส</h5>
+            <p>ส่วนรับสัญญาณที่โทรทัศน์แปลงรังสี IR กลับมาเป็นสัญญาณไฟฟ้า</p>
+          </div>
+          <div class="step-item">
+            <span class="step-badge">ขั้นที่ 5</span>
+            <h5>สั่งงานเครื่องใช้ไฟฟ้า</h5>
+            <p>วงจรเครื่องใช้ไฟฟ้าทำงานตามคำสั่งที่กดบนรีโมท</p>
+          </div>
+        </div>
+
+        <div class="cards-grid-2">
+          <div class="callout callout-info" style="margin: 0;">
+            <span class="callout-title">ลองทำดู: สังเกตรังสีอินฟราเรดจากรีโมท</span>
+            <p style="margin-bottom: 0;">
+              ตาเปล่าของมนุษย์ไม่สามารถมองเห็นรังสีอินฟราเรดได้ แต่ตัวรับภาพในกล้องโทรศัพท์เคลื่อนที่มีความไวต่อรังสีอินฟราเรดใกล้เคียงแสงสีแดง เมื่อเปิดกล้องโทรศัพท์ส่องที่หัวไดโอดของรีโมทแล้วกดปุ่ม จะเห็นแสงกะพริบสีม่วงอมขาวปรากฏบนหน้าจอโทรศัพท์
+            </p>
+          </div>
+          <div class="callout callout-warning" style="margin: 0;">
+            <span class="callout-title">ชวนคิด: รีโมทอินฟราเรด vs คลื่นวิทยุ</span>
+            <p style="margin-bottom: 0;">
+              <strong>รีโมทคลื่นวิทยุ</strong> (เช่น เมาส์/คีย์บอร์ดไร้สาย, รีโมทโดรน, รีโมทรถบังคับ) มีข้อดีคือไม่ต้องหันตรงกับตัวรับ ส่งสัญญาณได้ไกลและผ่านสิ่งกีดขวางได้ดีกว่าอินฟราเรด แต่ข้อเสียคืออาจถูกรบกวนจากคลื่นวิทยุความถี่ใกล้เคียงและใช้พลังงานมากกว่า ส่วน<strong>อินฟราเรด</strong>ราคาถูก ประหยัดพลังงาน แต่ต้องชี้ไปยังตัวรับโดยไม่มีวัตถุทึบขวาง
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7.2.2 CT Scan -->
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.2.2</span> เครื่องถ่ายภาพเอกซเรย์คอมพิวเตอร์ (CT Scan)</h3>
+        <p>
+          เครื่องถ่ายภาพเอกซเรย์คอมพิวเตอร์ หรือ <strong>CT Scan (Computed Tomography Scan)</strong> ใช้คลื่นแม่เหล็กไฟฟ้าในช่วง <strong>รังสีเอกซ์ (X-rays)</strong> สร้างภาพของอวัยวะภายในร่างกาย ตัวเครื่องมีลักษณะเป็นกล่องที่มีช่องวงกลมขนาดใหญ่ตรงกลางและมีเตียงแท่นยาวเลื่อนผู้ป่วยเข้าไปภายใน
+        </p>
+        <p>
+          <strong>หลักการทำงาน:</strong> เครื่องจะควบคุมให้แหล่งกำเนิดรังสีเอกซ์หมุนเคลื่อนที่ไปรอบ ๆ ตัวผู้ป่วยพร้อมฉายรังสีไปยังอวัยวะเป้าหมาย รังสีเอกซ์ที่ทะลุผ่านอวัยวะในมุมต่าง ๆ จะถูกตรวจวัดด้วยอุปกรณ์ตรวจวัดที่อยู่ตำแหน่งตรงข้าม จากนั้นระบบคอมพิวเตอร์จะนำข้อมูลจากมุมที่แตกต่างกันหลายสิบภาพมาประมวลผลสร้างเป็น <strong>ภาพตัดขวางและภาพ 3 มิติ</strong> ที่มีมิติความลึก ช่วยให้แพทย์วินิจฉัยความผิดปกติได้ละเอียดและแม่นยำกว่าเครื่องฉายรังสีเอกซ์แบบระนาบ 2 มิติทั่วไป
+        </p>
+        <div class="callout callout-danger">
+          <span class="callout-title">ข้อควรระวังทางการแพทย์ (CT Scan)</span>
+          <p style="margin-bottom: 0;">
+            เนื่องจากรังสีเอกซ์เป็นคลื่นแม่เหล็กไฟฟ้าพลังงานสูง สามารถทะลุผ่านและทำลายเซลล์ของอวัยวะต่าง ๆ ได้ ผู้ที่เข้ารับการตรวจ CT Scan จะได้รับปริมาณรังสีมากกว่าการเอกซเรย์ทั่วไปประมาณ <strong>20 – 100 เท่า</strong> การใช้เครื่องมือนี้จึงต้องอยู่ภายใต้การพิจารณาและดูแลของแพทย์อย่างใกล้ชิด
+          </p>
+        </div>
+      </div>
+
+      <!-- 7.2.3 MRI -->
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.2.3</span> เครื่องถ่ายภาพการสั่นพ้องแม่เหล็ก (MRI)</h3>
+        <p>
+          เครื่องถ่ายภาพการสั่นพ้องแม่เหล็ก หรือ <strong>MRI (Magnetic Resonance Imaging)</strong> ใช้ <strong>สนามแม่เหล็กความเข้มสูง</strong> ร่วมกับคลื่นแม่เหล็กไฟฟ้าในช่วง <strong>คลื่นวิทยุ (radio waves)</strong> เพื่อสร้างภาพอวัยวะภายในร่างกาย มีส่วนประกอบหลักสำคัญ 3 ส่วน ได้แก่ <strong>1) แม่เหล็ก</strong>, <strong>2) เครื่องกำเนิดคลื่นวิทยุ</strong> และ <strong>3) สแกนเนอร์</strong>
+        </p>
+        <ol>
+          <li>แม่เหล็กสร้างสนามแม่เหล็กความเข้มสูงรอบอวัยวะเป้าหมาย ทำให้นิวเคลียสของอะตอมไฮโดรเจน (โปรตอน) ในโมเลกุลน้ำและไขมันภายในเซลล์จัดเรียงตัวตามแนวสนามแม่เหล็ก</li>
+          <li>เครื่องกำเนิดคลื่นวิทยุส่งคลื่นวิทยุที่มีความถี่ตรงกับความถี่ธรรมชาติจนเกิดการ <strong>สั่นพ้อง (resonance)</strong> กับนิวเคลียสไฮโดรเจน ทำให้นิวเคลียสดูดกลืนพลังงานและเปลี่ยนทิศการเรียงตัว</li>
+          <li>เมื่อหยุดส่งคลื่นวิทยุ นิวเคลียสไฮโดรเจนจะคายพลังงานกลับสู่การจัดเรียงตัวเดิมพร้อมปล่อยคลื่นวิทยุออกมา สแกนเนอร์รอบตัวผู้ป่วยจะตรวจวัดคลื่นวิทยุที่ปล่อยออกมาและส่งให้คอมพิวเตอร์ประมวลผลเป็นภาพ 3 มิติ</li>
+        </ol>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>ประเด็นเปรียบเทียบ</th>
+                <th>เครื่อง CT Scan</th>
+                <th>เครื่อง MRI</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>คลื่นแม่เหล็กไฟฟ้าที่ใช้</strong></td>
+                <td>รังสีเอกซ์ (X-rays) พลังงานสูง</td>
+                <td>คลื่นวิทยุ (Radio waves) ร่วมกับสนามแม่เหล็กความเข้มสูง</td>
+              </tr>
+              <tr>
+                <td><strong>กลไกการสร้างภาพ</strong></td>
+                <td>แหล่งกำเนิดหมุนฉายรังสีเอกซ์ผ่านเนื้อเยื่อและกระดูกไปยังตัวตรวจวัดด้านตรงข้าม</td>
+                <td>กระตุ้นนิวเคลียสไฮโดรเจนในน้ำและไขมันให้เกิดการสั่นพ้องและตรวจวัดคลื่นที่คายออกมา</td>
+              </tr>
+              <tr>
+                <td><strong>ผลกระทบต่อเซลล์/ความปลอดภัย</strong></td>
+                <td>มีรังสีไอออไนซ์ปริมาณมาก (20–100 เท่าของ X-ray ทั่วไป) สามารถทำลายเซลล์ได้</td>
+                <td>ไม่ใช้รังสีพลังงานสูง ไม่ทำลายเซลล์ จึงเหมาะกับการตรวจอวัยวะสำคัญ เช่น สมอง</td>
+              </tr>
+              <tr>
+                <td><strong>จุดเด่นในการวินิจฉัย</strong></td>
+                <td>เห็นโครงสร้างกระดูก ปอด และอวัยวะที่มีความหนาแน่นต่างกันชัดเจน รวดเร็ว</td>
+                <td>เห็นรายละเอียดของเนื้อเยื่ออ่อน สมอง ไขสันหลัง เส้นเอ็น ได้คมชัดสูง</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-success">
+          <span class="callout-title">ความรู้เพิ่มเติม: เครื่องเพท (PET Scan) และ PET/CT</span>
+          <p style="margin-bottom: 0;">
+            นอกเหนือจาก CT Scan และ MRI ยังมีเครื่องเพท (PET หรือ Positron Emission Tomography) ที่ตรวจจับ<strong>รังสีแกมมา (gamma rays)</strong> จากสารเภสัชรังสีเพื่อวินิจฉัยการทำงานของเซลล์มะเร็ง หรือใช้ร่วมกันในเครื่อง <strong>PET/CT</strong> (รังสีแกมมา + รังสีเอกซ์) เพื่อระบุตำแหน่งและความผิดปกติของเซลล์ก่อนที่มะเร็งจะลุกลามแพร่กระจาย
+          </p>
+        </div>
+
+        <!-- Check Your Understanding 7.2 -->
+        <div class="check-box">
+          <h4>ตรวจสอบความเข้าใจ 7.2</h4>
+          <div class="qa-item">
+            <div class="qa-question">1. อุปกรณ์ต่อไปนี้ใช้คลื่นแม่เหล็กไฟฟ้าชนิดใด: ก. รีโมทเครื่องปรับอากาศ  ข. เครื่องถ่ายภาพการสั่นพ้องแม่เหล็ก</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              ก. รีโมทเครื่องปรับอากาศใช้ <strong>รังสีอินฟราเรด (IR)</strong><br>
+              ข. เครื่องถ่ายภาพการสั่นพ้องแม่เหล็ก (MRI) ใช้ <strong>คลื่นวิทยุ (Radio waves)</strong> ร่วมกับสนามแม่เหล็กความเข้มสูง
+            </div>
+          </div>
+          <div class="qa-item">
+            <div class="qa-question">2. ภาพที่ได้จากเครื่องถ่ายภาพเอกซเรย์คอมพิวเตอร์แตกต่างจากภาพที่ได้จากเครื่องเอกซเรย์ทั่วไปอย่างไร</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              ภาพจากเครื่องเอกซเรย์ทั่วไปเป็นภาพ 2 มิติจากมุมเดียว ทำให้อวัยวะที่ซ้อนทับกันอาจบดบังกันได้ ส่วนภาพจากเครื่อง CT Scan เป็นภาพ <strong>3 มิติและภาพตัดขวางที่มีมิติของความลึก</strong> ซึ่งประมวลผลจากภาพย่อยหลายสิบมุมรอบตัวผู้ป่วย จึงละเอียดและแม่นยำกว่า
+            </div>
+          </div>
+          <div class="qa-item">
+            <div class="qa-question">3. เพราะเหตุใดการถ่ายภาพด้วยเครื่องถ่ายภาพการสั่นพ้องแม่เหล็กจึงมีอันตรายน้อยกว่าการถ่ายภาพด้วยเครื่องถ่ายภาพเอกซเรย์คอมพิวเตอร์</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              เพราะเครื่อง MRI ใช้สนามแม่เหล็กและคลื่นวิทยุซึ่งมีพลังงานต่ำ ไม่ทำให้เกิดการแตกตัวเป็นไอออนหรือทำลายเซลล์ในร่างกาย ในขณะที่เครื่อง CT Scan ใช้รังสีเอกซ์ที่มีพลังงานสูง (มากกว่าเอกซเรย์ทั่วไป 20–100 เท่า) ซึ่งสามารถทำลายเซลล์และเนื้อเยื่อได้
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- MODULE 7.3 -->
+    <!-- ================================================================== -->
+    <section class="module-section" id="module-7-3">
+      <div class="module-header">
+        <span class="module-kicker">บทเรียนที่ 7.3</span>
+        <h2 class="module-title">การสื่อสารโดยอาศัยคลื่นแม่เหล็กไฟฟ้า</h2>
+        <p style="margin-bottom: 0;">กลไกการส่งและรับข้อมูลผ่านคลื่นวิทยุ ไมโครเวฟ แสงในเส้นใยนำแสง และความสำคัญของสัญญาณแอนะล็อกกับสัญญาณดิจิทัล</p>
+      </div>
+
+      <!-- 7.3.1 Radio Waves -->
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.3.1</span> การสื่อสารโดยอาศัยคลื่นวิทยุ</h3>
+        <p>
+          คลื่นวิทยุเป็นคลื่นแม่เหล็กไฟฟ้าที่นำมาใช้ในการสื่อสารมากที่สุด โดยกระบวนการพื้นฐานประกอบด้วยการแปลงข้อมูล (เสียง ภาพ ข้อความ) เป็นสัญญาณไฟฟ้า แล้วนำไป<strong>ผสมกับคลื่นวิทยุ (Modulation)</strong> ขยายกำลังส่งออกทางสายอากาศ เมื่อถึงเครื่องรับจะแยกคลื่นวิทยุออกแล้วแปลงสัญญาณไฟฟ้ากลับเป็นข้อมูลเดิม
+        </p>
+
+        <h4>1) การกระจายสัญญาณเสียงของสถานีวิทยุ: ระบบ AM และ FM</h4>
+        <figure class="figure-box">
+          <img src="./assets/images/am-fm-ionosphere.svg" alt="การผสมคลื่นแบบ AM และ FM รวมถึงการสะท้อนในชั้นบรรยากาศไอโอโนสเฟียร์และการสื่อสารผ่านดาวเทียม">
+          <figcaption class="figure-caption">
+            รูปที่ 7.4 การผสมคลื่นวิทยุกับสัญญาณไฟฟ้าแบบ AM และ FM (รูป 7.13) พร้อมการสะท้อนของคลื่นวิทยุ AM ในชั้นบรรยากาศไอโอโนสเฟียร์และการส่งผ่านไมโครเวฟสู่ดาวเทียม
+          </figcaption>
+        </figure>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>ลักษณะเปรียบเทียบ</th>
+                <th>ระบบวิทยุเอเอ็ม (AM: Amplitude Modulation)</th>
+                <th>ระบบวิทยุเอฟเอ็ม (FM: Frequency Modulation)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>วิธีการผสมสัญญาณ</strong></td>
+                <td>ปรับแต่ง <strong>แอมพลิจูด</strong> ของคลื่นวิทยุตามสัญญาณเสียง โดยความถี่คลื่นพาหะคงที่</td>
+                <td>ปรับแต่ง <strong>ความถี่</strong> ของคลื่นวิทยุตามสัญญาณเสียง โดยแอมพลิจูดคงที่</td>
+              </tr>
+              <tr>
+                <td><strong>การเดินทางในบรรยากาศ</strong></td>
+                <td>ความถี่ต่ำกว่า สามารถ<strong>สะท้อนกลับจากชั้นบรรยากาศไอโอโนสเฟียร์</strong> และเลี้ยวเบนอ้อมตึกสูง/ภูเขาได้ดี</td>
+                <td>ความถี่สูงกว่า ทะลุผ่านชั้นไอโอโนสเฟียร์ออกไป ส่งสัญญาณอ้อมสิ่งกีดขวางขนาดใหญ่ได้น้อยกว่า</td>
+              </tr>
+              <tr>
+                <td><strong>พื้นที่ครอบคลุม</strong></td>
+                <td><strong>กว้างไกลกว่า</strong> สามารถส่งข้ามภูมิภาคหรือข้ามภูเขาได้</td>
+                <td><strong>แคบกว่า</strong> มักครอบคลุมเฉพาะระดับท้องถิ่นหรือจังหวัด</td>
+              </tr>
+              <tr>
+                <td><strong>ผลต่อสัญญาณรบกวน</strong></td>
+                <td>ถูกรบกวนจากฟ้าแลบ ฟ้าผ่า หรือเครื่องใช้ไฟฟ้าได้ง่าย ทำให้เสียงขาดหายและไม่ชัด</td>
+                <td>ทนทานต่อสัญญาณรบกวนมากกว่า (เพราะสัญญาณรบกวนส่วนใหญ่กระทบแอมพลิจูด ไม่กระทบความถี่) เสียงจึงคมชัดกว่า</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cards-grid-2">
+          <div class="concept-card">
+            <h4>2) การสื่อสารด้วยโทรศัพท์เคลื่อนที่ (Cellular Network)</h4>
+            <p>
+              แบ่งพื้นที่ให้บริการเป็นขอบเขตย่อย ๆ เรียกว่า <strong>เซลล์ (cell)</strong> โดยมี <strong>สถานีฐาน (base station)</strong> ประจำแต่ละเซลล์ เสียงพูดหรือข้อมูลจากโทรศัพท์จะถูกแปลงเป็นสัญญาณไฟฟ้า ผสมกับคลื่นวิทยุ ส่งผ่านสายอากาศขนาดเล็กไปยังสถานีฐานใกล้เคียง แล้วส่งต่อไปยังสถานีฐานปลายทางและเครื่องผู้รับ (พัฒนาต่อเนื่องตั้งแต่ยุค 1G, 2G, 3G, 4G จนถึง 5G ที่รองรับความเร็วสูงและอุปกรณ์จำนวนมาก)
+            </p>
+          </div>
+          <div class="concept-card">
+            <h4>3) อินเทอร์เน็ตไร้สาย (Wi-Fi)</h4>
+            <p style="margin-bottom: 0.4rem;">
+              ใช้คลื่นวิทยุความถี่สูงยิ่งขนาด <strong>$2.4\ \text{GHz}$ หรือ $5\ \text{GHz}$</strong> (ซึ่งความถี่ระดับนี้อยู่ในช่วงไมโครเวฟ จึงไม่รบกวนกับย่านความถี่วิทยุหรือเครือข่ายมือถือทั่วไป) โดยมีอุปกรณ์จัดเส้นทางหรือ <strong>เราเตอร์ (router)</strong> เชื่อมโยงอุปกรณ์หลายชนิดและจัดเส้นทางส่งข้อมูลสู่เครือข่ายอินเทอร์เน็ต
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7.3.2 Microwave -->
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.3.2</span> การสื่อสารโดยอาศัยไมโครเวฟ</h3>
+        <p>
+          <strong>ไมโครเวฟ (microwaves)</strong> ใช้ในการสื่อสารความจุข้อมูลสูง ทั้งในระบบเชื่อมโยงเครือข่ายโทรศัพท์เคลื่อนที่ สถานีทวนสัญญาณภาคพื้นดิน และระบบสื่อสารผ่านดาวเทียม
+        </p>
+        <p>
+          เนื่องจากไมโครเวฟมีความถี่สูงและความยาวคลื่นสั้น จึง<strong>ไม่สามารถเลี้ยวเบนหรือเคลื่อนที่ผ่านสิ่งกีดขวางขนาดใหญ่ได้ดีเท่าคลื่นวิทยุ</strong> การสื่อสารด้วยไมโครเวฟจึงต้องเป็นการส่งสัญญาณในแนวเส้นตรง (<strong>แนวสายตา: Line-of-Sight</strong>) ที่ไม่มีอาคารหรือภูเขามาบดบัง เช่น การตั้งเสาส่ง-รับสัญญาณบนยอดตึกหรือยอดเขา และการรับส่งสัญญาณระหว่าง<strong>จานรับสัญญาณดาวเทียมกับดาวเทียมสื่อสาร</strong>ในวงโคจร
+        </p>
+      </div>
+
+      <!-- 7.3.3 Optical / Fiber Optic -->
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.3.3</span> การสื่อสารโดยอาศัยแสงและเส้นใยนำแสง</h3>
+        <p>
+          แสงมีความถี่สูงมากจึงสามารถขนส่งข้อมูลได้ปริมาณมหาศาลในเวลาอันสั้น แต่แสงไม่สามารถทะลุผ่านวัตถุทึบแสงและถูกรบกวนจากสภาพอากาศได้ง่าย จึงต้องส่งผ่านตัวนำแสงโดยตรงคือ <strong>เส้นใยนำแสง (fiber optic หรือ optical fiber)</strong> ซึ่งส่งสัญญาณไปตามสายที่โค้งงอได้ด้วยหลักการ <strong>การสะท้อนกลับหมด (Total Internal Reflection)</strong>
+        </p>
+
+        <figure class="figure-box">
+          <img src="./assets/images/fiber-optic-tir.svg" alt="ภาพตัดขวางเส้นใยนำแสงแสดงแกนกลาง แคลดดิง เส้นแนวฉาก มุมวิกฤต และการสะท้อนกลับหมด">
+          <figcaption class="figure-caption">
+            รูปที่ 7.5 การสะท้อนกลับหมดภายในเส้นใยนำแสง: แสงเดินทางในแกนกลาง (Core, $n_1$) ตกกระทบรอยต่อกับชั้นหุ้ม (Cladding, $n_2$) ด้วยมุมตกกระทบวัดจากเส้นแนวฉาก $\theta_i &gt; \theta_c$ ทำให้สะท้อนกลับหมดตลอดเส้นทาง
+          </figcaption>
+        </figure>
+
+        <div class="formula-card">
+          <div class="formula-header">เงื่อนไขมุมวิกฤตสำหรับการสะท้อนกลับหมดในเส้นใยนำแสง</div>
+          <div class="formula-display">
+            $$\sin\theta_c = \frac{n_2}{n_1} \quad \text{โดยต้องมี } n_1 &gt; n_2 \text{ และมุมตกกระทบ } \theta_i &gt; \theta_c$$
+          </div>
+          <div class="var-table-title">คำอธิบายตัวแปรและหน่วย SI:</div>
+          <div class="table-responsive" style="margin-bottom: 0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>สัญลักษณ์</th>
+                  <th>ความหมายทางกายภาพ</th>
+                  <th>หน่วย SI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>$\theta_c$</td>
+                  <td>มุมวิกฤต (Critical Angle) ที่รอยต่อระหว่างแกนกลางกับชั้นหุ้ม วัดเทียบกับเส้นแนวฉาก</td>
+                  <td>เรเดียน ($\text{rad}$) หรือ องศา ($^\circ$)</td>
+                </tr>
+                <tr>
+                  <td>$\theta_i$</td>
+                  <td>มุมตกกระทบของแสงที่รอยต่อแกนกลาง-ชั้นหุ้ม วัดเทียบกับเส้นแนวฉาก</td>
+                  <td>เรเดียน ($\text{rad}$) หรือ องศา ($^\circ$)</td>
+                </tr>
+                <tr>
+                  <td>$n_1$</td>
+                  <td>ดัชนีหักเหของแกนกลาง (Core)</td>
+                  <td>ไม่มีหน่วย</td>
+                </tr>
+                <tr>
+                  <td>$n_2$</td>
+                  <td>ดัชนีหักเหของชั้นหุ้ม (Cladding) โดย $n_2 &lt; n_1$</td>
+                  <td>ไม่มีหน่วย</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="callout callout-info">
+          <span class="callout-title">ความรู้เพิ่มเติม: เหตุใดใยแก้วนำแสงระยะไกลจึงนิยมใช้รังสีอินฟราเรด?</span>
+          <p style="margin-bottom: 0;">
+            การสื่อสารระยะใกล้ผ่านเส้นใยนำแสงอาจใช้แสงที่ตามองเห็น แต่สำหรับการสื่อสารระยะทางไกล (เช่น สายเคเบิลใต้น้ำหรือโครงข่ายอินเทอร์เน็ตหลัก) จะใช้คลื่นแม่เหล็กไฟฟ้าในช่วง <strong>รังสีอินฟราเรด</strong> เนื่องจากรังสีอินฟราเรดสูญเสียพลังงานจากการกระเจิงและการดูดกลืนระหว่างเดินทางภายในเส้นใยนำแสงน้อยกว่า จึงส่งไปได้ไกลกว่า
+          </p>
+        </div>
+      </div>
+
+      <!-- 7.3.4 Analog vs Digital -->
+      <div class="subsection">
+        <h3 class="subsection-title"><span class="subsection-num">7.3.4</span> สัญญาณแอนะล็อกและสัญญาณดิจิทัล</h3>
+        <p>
+          สัญญาณไฟฟ้าที่ใช้ส่งผ่านข้อมูลในการสื่อสารแบ่งเป็น 2 ชนิด ได้แก่:
+        </p>
+        <ul>
+          <li><strong>สัญญาณแอนะล็อก (Analog signal):</strong> สัญญาณที่มีค่าต่าง ๆ เปลี่ยนแปลงอย่าง <strong>ต่อเนื่องตามเวลา</strong> เช่น คลื่นเสียงพูด หรือการเปลี่ยนแปลงของความต่างศักย์ไฟฟ้าแบบคลื่นซายน์</li>
+          <li><strong>สัญญาณดิจิทัล (Digital signal):</strong> สัญญาณที่มีค่าเปลี่ยนแปลงเพียง <strong>สองสถานะที่ชัดเจน</strong> เช่น มีหรือไม่มี เปิดหรือปิด หรือระดับลอจิก <code>1</code> และ <code>0</code> โดยไม่มีค่าระหว่างสถานะทั้งสอง</li>
+        </ul>
+
+        <figure class="figure-box">
+          <img src="./assets/images/analog-digital-noise.svg" alt="เปรียบเทียบสัญญาณแอนะล็อกและดิจิทัลเมื่อมีสัญญาณรบกวนและการกรองสัญญาณ">
+          <figcaption class="figure-caption">
+            รูปที่ 7.6 กราฟเปรียบเทียบสัญญาณแอนะล็อกและสัญญาณดิจิทัล (รูป 7.18) รวมถึงผลกระทบของสัญญาณรบกวน (รูป 7.19 และ 7.20)
+          </figcaption>
+        </figure>
+
+        <!-- Interactive Simulation 3: Analog vs Digital Noise Simulator -->
+        <div class="sim-panel" id="sim-signal-noise">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">แบบจำลองเชิงโต้ตอบ 3 • Signal &amp; Noise Simulator</span>
+              <h4 class="sim-title">จำลองผลกระทบของสัญญาณรบกวน (Noise) ต่อสัญญาณแอนะล็อกและดิจิทัล</h4>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="sigResetBtn">ค่าเริ่มต้น</button>
+          </div>
+
+          <div class="canvas-wrapper">
+            <canvas id="signalNoiseCanvas" width="900" height="430" aria-label="แบบจำลองสัญญาณแอนะล็อกและดิจิทัลเมื่อมีสัญญาณรบกวน"></canvas>
+          </div>
+
+          <div class="sim-controls-grid">
+            <div class="control-group">
+              <label for="sigNoiseSlider">ระดับสัญญาณรบกวน (Noise Level): <span class="control-val" id="sigNoiseVal">25%</span></label>
+              <input type="range" id="sigNoiseSlider" min="0" max="90" step="1" value="25">
+            </div>
+            <div class="control-group">
+              <label for="sigFreqSlider">อัตราการส่งข้อมูล / ความถี่: <span class="control-val" id="sigFreqVal">2.0 Hz</span></label>
+              <input type="range" id="sigFreqSlider" min="1.0" max="4.0" step="0.5" value="2.0">
+            </div>
+            <div class="control-group">
+              <label for="sigThresholdSlider">ระดับเกณฑ์กรองสัญญาณดิจิทัล: <span class="control-val" id="sigThresholdVal">50%</span></label>
+              <input type="range" id="sigThresholdSlider" min="25" max="75" step="5" value="50">
+            </div>
+          </div>
+
+          <div class="sim-readout-grid">
+            <div class="readout-box">
+              <span class="readout-label">ความคมชัดสัญญาณแอนะล็อกปลายทาง</span>
+              <span class="readout-value" id="analogFidelityReadout" style="color: #be123c;">75.0% (มีสัญญาณรบกวนปน)</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ความถูกต้องบิตดิจิทัลหลังกรอง</span>
+              <span class="readout-value" id="digitalFidelityReadout" style="color: #059669;">100.0% (แยก 0/1 ได้ครบ)</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ผลสรุปการทดลอง</span>
+              <span class="readout-value" id="sigConclusionReadout" style="font-family: var(--font-body); font-size: 0.92rem;">ดิจิทัลทนทานต่อ Noise ได้ดีกว่าอย่างชัดเจน</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout callout-success">
+          <span class="callout-title">ข้อได้เปรียบของระบบดิจิทัลและการปฏิวัติดิจิทัล (Digital Revolution)</span>
+          <p style="margin-bottom: 0;">
+            จากกิจกรรมที่ 7.1 และหลักการกรองสัญญาณ เมื่อมีสิ่งรบกวน (เช่น ฝนตกฟ้าคะนอง หรือเครื่องจักรทำงานใกล้เคียง) เครื่องรับสัญญาณดิจิทัลสามารถแยกแยะสถานะ <code>0</code> และ <code>1</code> ออกจากสัญญาณรบกวนได้ง่าย จึงส่งผ่านข้อมูลได้ถูกต้องและคมชัดกว่า (เช่น โทรทัศน์ดิจิทัลคมชัดกว่าโทรทัศน์แอนะล็อก) นอกจากนี้ ข้อมูลดิจิทัลยัง<strong>จัดเก็บได้สะดวก เข้าถึงง่าย และประมวลผลปรับปรุงแก้ไขได้หลากหลายโดยไม่สูญเสียความเหมือนต้นฉบับ</strong> นำไปสู่ยุคการปฏิวัติดิจิทัลที่ขับเคลื่อนเศรษฐกิจ สังคม และการศึกษา
+          </p>
+        </div>
+
+        <!-- Check Your Understanding 7.3 -->
+        <div class="check-box">
+          <h4>ตรวจสอบความเข้าใจ 7.3</h4>
+          <div class="qa-item">
+            <div class="qa-question">1. ในการสื่อสารโดยอาศัยคลื่นแม่เหล็กไฟฟ้า ก่อนที่ข้อมูลหรือสารสนเทศจะถูกส่งออกจากผู้ส่งไปยังผู้รับ จะต้องผ่านกระบวนการใดก่อน</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              ข้อมูลหรือสารสนเทศ (เช่น เสียงพูด ภาพ ข้อความ) จะต้องถูก<strong>แปลงเป็นสัญญาณไฟฟ้าก่อน จากนั้นจึงนำสัญญาณไฟฟ้าไปผสมกับคลื่นแม่เหล็กไฟฟ้า</strong> (เช่น คลื่นวิทยุหรือไมโครเวฟ) และขยายกำลังให้สูงขึ้นก่อนกระจายออกจากสายอากาศ
+            </div>
+          </div>
+          <div class="qa-item">
+            <div class="qa-question">2. เพราะเหตุใด การสื่อสารของเครือข่ายโทรศัพท์เคลื่อนที่จึงไม่ใช้แสง</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              เพราะแสงไม่สามารถเคลื่อนที่ทะลุผ่านวัตถุทึบแสง (เช่น อาคาร ผนัง ภูเขา ต้นไม้) ได้ และได้รับผลกระทบจากสภาพแวดล้อม (เช่น ฝน หมอก ฝุ่น) ได้ง่าย ต่างจากคลื่นวิทยุที่สามารถผ่านหรืออ้อมสิ่งกีดขวางในพื้นที่เปิดได้ดี
+            </div>
+          </div>
+          <div class="qa-item">
+            <div class="qa-question">3. สัญญาณแอนะล็อกแตกต่างจากสัญญาณดิจิทัลอย่างไร</div>
+            <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูแนวคำตอบ</button>
+            <div class="qa-answer">
+              สัญญาณแอนะล็อกมีค่าเปลี่ยนแปลงอย่างต่อเนื่องตามเวลา (มีค่าได้หลากหลายต่อเนื่อง) ส่วนสัญญาณดิจิทัลมีค่าเปลี่ยนแปลงเพียงสองสถานะที่ชัดเจน (เช่น 0 กับ 1, มีกับไม่มี, เปิดกับปิด) โดยไม่มีค่าระหว่างสถานะทั้งสอง ทำให้สัญญาณดิจิทัลแยกแยะออกจากสัญญาณรบกวนได้ง่ายกว่า
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- CHAPTER SUMMARY & END-OF-CHAPTER EXERCISES -->
+    <!-- ================================================================== -->
+    <section class="module-section" id="module-summary">
+      <div class="module-header">
+        <span class="module-kicker">บทสรุปและทบทวน</span>
+        <h2 class="module-title">สรุปเนื้อหาบทเรียนและแบบฝึกหัดท้ายบทที่ 7</h2>
+        <p style="margin-bottom: 0;">ประมวลประเด็นสำคัญทั้งหมดของบทที่ 7 ตามมาตรฐาน สสวท. พร้อมแนวเฉลยแบบฝึกหัดท้ายบทครบทั้ง 8 ข้อ</p>
+      </div>
+
+      <div class="callout callout-info">
+        <span class="callout-title">สรุปเนื้อหาสำคัญภายในบทเรียน (สสวท. หน้า 229)</span>
+        <ul style="margin-bottom: 0;">
+          <li>คลื่นแม่เหล็กไฟฟ้าเกิดจากการรบกวนอนุภาคที่มีประจุไฟฟ้า ทำให้มีการส่งผ่านพลังงานในรูปของคลื่นแม่เหล็กไฟฟ้า</li>
+          <li>คลื่นแม่เหล็กไฟฟ้าประกอบด้วยสนามแม่เหล็ก ($\overset{\rightharpoonup}{B}$) และสนามไฟฟ้า ($\overset{\rightharpoonup}{E}$) ที่สะสมพลังงานสำหรับการส่งผ่านจากที่หนึ่งไปยังอีกที่หนึ่ง โดยสนามทั้งสองมีทิศทางตั้งฉากกัน และตั้งฉากกับทิศทางการเคลื่อนที่ของคลื่น ($\overset{\rightharpoonup}{c}$) เคลื่อนที่ได้โดยไม่ต้องอาศัยตัวกลาง มีความเร็วในสุญญากาศประมาณ $300{,}000\ \text{km/s}$ ($c = f\lambda$)</li>
+          <li>เครื่องควบคุมระยะไกลทำงานโดยใช้รังสีอินฟราเรดหรือคลื่นวิทยุ เครื่องถ่ายภาพเอกซเรย์คอมพิวเตอร์ (CT Scan) ทำงานโดยใช้รังสีเอกซ์ ส่วนเครื่องถ่ายภาพการสั่นพ้องแม่เหล็ก (MRI) ทำงานโดยใช้คลื่นวิทยุร่วมกับสนามแม่เหล็กความเข้มสูง</li>
+          <li>การกระจายเสียงของสถานีวิทยุ การส่งและรับสัญญาณโทรศัพท์เคลื่อนที่ รวมทั้งการส่งและรับสัญญาณอินเทอร์เน็ตไร้สายอาศัยคลื่นวิทยุ</li>
+          <li>ไมโครเวฟและแสงใช้ในการส่งและรับสัญญาณดาวเทียม และสัญญาณในเส้นใยนำแสงตามลำดับ</li>
+          <li>สัญญาณที่ใช้ในการสื่อสารมีสองชนิด คือ สัญญาณแอนะล็อกและสัญญาณดิจิทัล</li>
+          <li>สัญญาณแอนะล็อกเป็นสัญญาณที่มีการเปลี่ยนแปลงแบบต่อเนื่อง ส่วนสัญญาณดิจิทัลเป็นสัญญาณที่มีการเปลี่ยนแปลงเพียงสองสถานะ เช่น มีหรือไม่มี เปิดหรือปิด หรือ $1$ หรือ $0$ โดยไม่มีค่าระหว่างสถานะทั้งสอง</li>
+          <li>การส่งผ่านสารสนเทศด้วยสัญญาณดิจิทัลสามารถส่งผ่านได้โดยมีความผิดพลาดน้อยกว่าสัญญาณแอนะล็อก</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title">แบบฝึกหัดท้ายบทที่ 7 (พร้อมแนวเฉลยละเอียด)</h3>
+
+        <div class="qa-item">
+          <div class="qa-question">1. การเปิดหรือปิดสวิตช์ไฟ สามารถส่งผลให้เกิดคลื่นแม่เหล็กไฟฟ้าได้หรือไม่ อย่างไร</div>
+          <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูคำอธิบายเฉลย</button>
+          <div class="qa-answer">
+            <strong>ได้</strong> เพราะขณะเปิดหรือปิดสวิตช์ไฟ กระแสไฟฟ้าในวงจรเกิดการเปลี่ยนแปลงอย่างฉับพลัน ทำให้อิเล็กตรอนในสายไฟเกิดการเคลื่อนที่แบบมีความเร่ง (ถูกรบกวน) จึงเหนี่ยวนำให้เกิดคลื่นแม่เหล็กไฟฟ้าแผ่ออกไปรอบ ๆ (สังเกตได้จากเสียงซ่าในเครื่องรับวิทยุ AM เมื่อมีประกายไฟจากสวิตช์)
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="qa-question">2. ถ้าสนามไฟฟ้า ($\overset{\rightharpoonup}{E}$) ของคลื่นแม่เหล็กไฟฟ้าชี้ในแนวแกน $+y$ และสนามมีการสั่นในระนาบ โดยคลื่นเคลื่อนที่ตามแนวแกน $+z$ หรือ $+x$ สนามแม่เหล็ก ($\overset{\rightharpoonup}{B}$) ของคลื่นแม่เหล็กไฟฟ้าอาจมีทิศทางใดได้บ้าง (เทียบกับรูปท้ายบทข้อ 2 ของ สสวท. ที่ $\overset{\rightharpoonup}{E}$ อยู่ในระนาบ $yz$ ตามแนวแกน $y$)</div>
+          <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูคำอธิบายเฉลย</button>
+          <div class="qa-answer">
+            จากรูปในหนังสือเรียน สนามไฟฟ้า $\overset{\rightharpoonup}{E}$ มีทิศขนานกับแกน $y$ (ขึ้น-ลง) และแปรเปลี่ยนตามแนวแกน $z$ ดังนั้น:<br>
+            • <strong>คลื่นเคลื่อนที่ไปตามแนวแกน $z$</strong> (ไปในทิศ $+z$ หรือ $-z$ ที่ตำแหน่ง $\overset{\rightharpoonup}{E}$ ชี้ $+y$ จะสัมพันธ์กับทิศเคลื่อนที่ตามกฎมือขวา $\overset{\rightharpoonup}{E} \times \overset{\rightharpoonup}{B} \parallel \overset{\rightharpoonup}{c}$)<br>
+            • <strong>สนามแม่เหล็ก ($\overset{\rightharpoonup}{B}$)</strong> ต้องตั้งฉากกับทั้งแกน $y$ (ทิศของ $\overset{\rightharpoonup}{E}$) และแกน $z$ (แนวการเคลื่อนที่) ดังนั้น $\overset{\rightharpoonup}{B}$ จึงมีทิศอยู่ในแนวแกน <strong>$x$</strong> (ทิศ $+x$ หรือ $-x$)
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="qa-question">3. ขั้นตอนการทำงานของเครื่องควบคุมระยะไกล (รีโมท): กดปุ่ม $\rightarrow$ (ก.) $\rightarrow$ ส่งสัญญาณไฟฟ้า $\rightarrow$ ส่วนส่งสัญญาณ (ข.) ในรูปแบบที่สอดคล้องกับคำสั่ง</div>
+          <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูคำอธิบายเฉลย</button>
+          <div class="qa-answer">
+            <strong>(ก.)</strong> แผงวงจรสร้างรหัสคำสั่งและแปลงเป็นสัญญาณไฟฟ้า<br>
+            <strong>(ข.)</strong> ส่งรังสีอินฟราเรด (หรือคลื่นวิทยุ สำหรับรีโมทบางชนิด)
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="qa-question">4. ขั้นตอนการทำงานของเครื่อง CT Scan: แหล่งกำเนิดรังสีเอกซ์เคลื่อนที่ไปรอบ ๆ พร้อมฉายรังสี $\rightarrow$ (ช่องว่าง) $\rightarrow$ ส่งข้อมูลไปยังคอมพิวเตอร์ สำหรับสร้างภาพ 3 มิติ</div>
+          <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูคำอธิบายเฉลย</button>
+          <div class="qa-answer">
+            <strong>ช่องว่าง:</strong> อุปกรณ์ตรวจวัดรังสีเอกซ์ที่อยู่ตำแหน่งตรงข้ามตรวจวัดรังสีเอกซ์ที่ฉายผ่านอวัยวะในมุมต่าง ๆ
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="qa-question">5. เครื่องถ่ายภาพการสั่นพ้องแม่เหล็ก (MRI) ใช้คลื่นแม่เหล็กไฟฟ้าชนิดใดในการสร้างภาพ และคลื่นนั้นมีผลเสียต่อร่างกายผู้ป่วยหรือไม่ อย่างไร</div>
+          <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูคำอธิบายเฉลย</button>
+          <div class="qa-answer">
+            ใช้<strong>คลื่นวิทยุ (Radio waves)</strong> ร่วมกับสนามแม่เหล็กความเข้มสูง โดยคลื่นวิทยุมีพลังงานต่ำจึง<strong>ไม่ทำลายเซลล์และไม่ก่อให้เกิดอันตรายต่ออวัยวะต่าง ๆ</strong> ในร่างกาย (แต่ผู้ป่วยต้องไม่มีโลหะที่ไวต่อแม่เหล็กในร่างกาย)
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="qa-question">6. ระบบเครือข่ายอินเทอร์เน็ตใช้คลื่นแม่เหล็กไฟฟ้าชนิดใดในการรับส่งสารสนเทศ เพราะเหตุใด</div>
+          <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูคำอธิบายเฉลย</button>
+          <div class="qa-answer">
+            ใช้ได้หลายชนิดตามลักษณะเครือข่าย ได้แก่:<br>
+            • <strong>คลื่นวิทยุ / ไมโครเวฟ</strong> (เช่น Wi-Fi ความถี่ $2.4\ \text{GHz}, 5\ \text{GHz}$ หรือเครือข่ายโทรศัพท์เคลื่อนที่) เพราะส่งแบบไร้สายทะลุผนังอาคารหรือพื้นที่กว้างได้สะดวก<br>
+            • <strong>แสงและรังสีอินฟราเรด</strong> ผ่านเส้นใยนำแสง (Fiber Optic) สำหรับโครงข่ายอินเทอร์เน็ตความเร็วสูงและระยะไกล เพราะส่งข้อมูลได้จำนวนมากในเวลาสั้น ๆ และสูญเสียพลังงานต่ำ
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="qa-question">7. การใช้เสียงพูดในการสื่อสารเป็นการสื่อสารด้วยสัญญาณแอนะล็อกหรือสัญญาณดิจิทัล อธิบาย</div>
+          <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูคำอธิบายเฉลย</button>
+          <div class="qa-answer">
+            เป็นการสื่อสารด้วย <strong>สัญญาณแอนะล็อก</strong> เพราะคลื่นเสียงพูดมีความดัง (แอมพลิจูด) และระดับเสียงสูง-ต่ำ (ความถี่) ที่เปลี่ยนแปลงอย่างต่อเนื่องตลอดเวลา ไม่ได้จำกัดอยู่เพียงแค่ 2 สถานะ
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="qa-question">8. เหตุใดโทรทัศน์ที่ใช้ระบบรับสัญญาณดิจิทัล จึงให้ภาพและเสียงที่คมชัดกว่าโทรทัศน์ที่ใช้ระบบรับสัญญาณแอนะล็อก</div>
+          <button type="button" class="btn btn-secondary btn-sm toggle-answer-btn">ดูคำอธิบายเฉลย</button>
+          <div class="qa-answer">
+            เพราะสัญญาณดิจิทัลมีเพียงสองสถานะที่ชัดเจน (0 กับ 1) แม้ในระหว่างการส่งผ่านจะถูกรบกวนจากสิ่งแวดล้อมบ้าง แต่เครื่องรับสามารถกรองและแยกแยะสัญญาณรบกวนออกจากสถานะ 0 และ 1 ได้ง่าย ทำให้ข้อมูลภาพและเสียงที่ถอดรหัสออกมามีความคมชัดและถูกต้องเหมือนต้นฉบับ
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- MODULE 7.5: INTERACTIVE QUIZ ENGINE (2 SETS, 20 QUESTIONS) -->
+    <!-- ================================================================== -->
+    <section class="module-section" id="module-quiz">
+      <div class="module-header">
+        <span class="module-kicker">วัดความรู้ท้ายบทเรียน</span>
+        <h2 class="module-title">แบบทดสอบวัดความรู้เรื่องคลื่นแม่เหล็กไฟฟ้า (จำนวน 20 ข้อ)</h2>
+        <p style="margin-bottom: 0;">เลือกชุดแบบทดสอบที่ต้องการ แสดงคำถามทีละ 1 ข้อ พร้อมระบบตรวจคำตอบทันทีและคำอธิบายเฉลยอย่างละเอียดทุกข้อ</p>
+      </div>
+
+      <div class="quiz-container">
+        <div class="quiz-set-tabs" role="tablist" aria-label="เลือกชุดแบบทดสอบ">
+          <button type="button" class="quiz-set-btn active" id="selectSet1Btn" data-set="1">
+            <span class="quiz-set-title">แบบทดสอบชุดที่ 1 (10 ข้อ)</span>
+            <span class="quiz-set-desc">ส่วนประกอบคลื่น $\overset{\rightharpoonup}{E}, \overset{\rightharpoonup}{B}, \overset{\rightharpoonup}{c}$ สเปกตรัม และอุปกรณ์การแพทย์/รีโมท</span>
+          </button>
+          <button type="button" class="quiz-set-btn" id="selectSet2Btn" data-set="2">
+            <span class="quiz-set-title">แบบทดสอบชุดที่ 2 (10 ข้อ)</span>
+            <span class="quiz-set-desc">การคำนวณ $c=f\lambda$ ระบบ AM/FM ไมโครเวฟ ใยแก้วนำแสง และสัญญาณดิจิทัล</span>
+          </button>
+        </div>
+
+        <div id="quizPlayArea">
+          <div class="quiz-progress-header">
+            <span id="quizSetLabel">ชุดที่ 1 • ข้อที่ 1 จาก 10</span>
+            <span id="quizScoreLive">คะแนนสะสม: 0</span>
+          </div>
+          <div class="quiz-bar-track">
+            <div class="quiz-bar-fill" id="quizProgressFill" style="width: 10%;"></div>
+          </div>
+
+          <div class="quiz-question-card" id="quizQuestionCard">
+            <!-- Question rendered dynamically by app.js -->
+          </div>
+
+          <div class="quiz-feedback" id="quizFeedbackBox" style="display: none;">
+            <!-- Feedback & explanation rendered dynamically by app.js -->
+          </div>
+
+          <div class="quiz-controls-footer">
+            <button type="button" class="btn btn-secondary btn-sm" id="quizRestartBtn">เริ่มชุดนี้ใหม่</button>
+            <div style="display: flex; gap: 0.6rem;">
+              <button type="button" class="btn btn-primary" id="quizSubmitBtn" disabled>ส่งคำตอบ</button>
+              <button type="button" class="btn btn-teal" id="quizNextBtn" style="display: none;">ข้อถัดไป →</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="quizSummaryArea" style="display: none;">
+          <!-- Summary rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-meta">
+        <p><strong>บทที่ 7: คลื่นแม่เหล็กไฟฟ้า</strong> — รายวิชาวิทยาศาสตร์กายภาพ ม.5 เล่ม 2</p>
+        <p>อ้างอิงเนื้อหาตามหลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน และหนังสือเรียน สสวท.</p>
+      </div>
+      <div class="footer-credit">
+        จัดทำโดย ครูสุวรรณษา เดชรักษา
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
