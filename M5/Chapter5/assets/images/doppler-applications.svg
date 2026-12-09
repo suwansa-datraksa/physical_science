@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" width="100%" height="auto" role="img" aria-labelledby="dopp-title dopp-desc">
+  <title id="dopp-title">ปรากฏการณ์ดอปเพลอร์และการประยุกต์ใช้คลื่นเสียง</title>
+  <desc id="dopp-desc">แสดงปรากฏการณ์ดอปเพลอร์เมื่อแหล่งกำเนิดเสียงเคลื่อนที่ โซนาร์ในการเดินเรือประมง และอัลตราซาวนด์ทางการแพทย์</desc>
+  <defs>
+    <marker id="vArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="sonarDown" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="510" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Top Panel: ปรากฏการณ์ดอปเพลอร์ รูป 5.15 -->
+  <rect x="20" y="20" width="880" height="230" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="460" y="45" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="16" font-weight="700" fill="#0f172a">ก. ปรากฏการณ์ดอปเพลอร์: แหล่งกำเนิดเสียงเคลื่อนที่ไปทางขวาและผู้ฟังอยู่นิ่ง (รูป 5.15)</text>
+
+  <!-- Eccentric shifted wavefront circles centered at past positions moving right:
+       Current source at x=530, y=145.
+       Wave 1 (newest, r=28): center (515, 145)
+       Wave 2 (r=56): center (498, 145)
+       Wave 3 (r=84): center (481, 145)
+       Wave 4 (r=112): center (464, 145)
+       Notice right edge spacing = 28 - 17 = 11 px (compressed!); left edge spacing = 28 + 17 = 45 px (stretched!) -->
+  <circle cx="464" cy="145" r="112" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+  <circle cx="481" cy="145" r="84" fill="none" stroke="#64748b" stroke-width="1.8"/>
+  <circle cx="498" cy="145" r="56" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="515" cy="145" r="28" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+
+  <!-- Ambulance box moving right at (505..558, 132..158) -->
+  <rect x="502" y="130" width="54" height="26" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/>
+  <rect x="542" y="134" width="12" height="10" rx="2" fill="#bae6fd"/>
+  <line x1="520" y1="138" x2="520" y2="148" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="515" y1="143" x2="525" y2="143" stroke="#dc2626" stroke-width="2.5"/>
+  <!-- Siren light -->
+  <rect x="524" y="124" width="10" height="6" rx="2" fill="#ef4444"/>
+  <!-- Velocity vector -->
+  <line x1="530" y1="112" x2="585" y2="112" stroke="#dc2626" stroke-width="2.6" marker-end="url(#vArrow)"/>
+  <text x="558" y="102" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="13" font-weight="700" fill="#dc2626">ความเร็วแหล่งกำเนิด vₛ</text>
+
+  <!-- Left Observer (behind source) -->
+  <circle cx="240" cy="136" r="12" fill="#0f766e"/>
+  <rect x="234" y="150" width="12" height="26" rx="4" fill="#0d9488"/>
+  <text x="200" y="196" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="13" font-weight="700" fill="#0f766e">ผู้ฟังด้านหลัง (รถวิ่งออกห่าง)</text>
+  <text x="200" y="216" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12.5" fill="#334155">หน้าคลื่นห่างออก → λ ยาวขึ้น → ความถี่ f' ต่ำลง (เสียงทุ้ม)</text>
+
+  <!-- Right Observer (in front of source) -->
+  <circle cx="715" cy="136" r="12" fill="#b91c1c"/>
+  <rect x="709" y="150" width="12" height="26" rx="4" fill="#dc2626"/>
+  <text x="735" y="196" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="13" font-weight="700" fill="#b91c1c">ผู้ฟังด้านหน้า (รถวิ่งเข้าหา)</text>
+  <text x="735" y="216" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12.5" fill="#334155">หน้าคลื่นอัดชิดกัน → λ สั้นลง → ความถี่ f' สูงขึ้น (เสียงแหลม)</text>
+
+  <!-- Bottom Left: โซนาร์ (SONAR) รูป 5.17 -->
+  <rect x="20" y="265" width="430" height="225" rx="12" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1.5"/>
+  <text x="235" y="290" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">ข. โซนาร์ (SONAR) การเดินเรือและการประมง (รูป 5.17)</text>
+
+  <!-- Sea surface & seabed -->
+  <path d="M 35 335 Q 80 327 125 335 T 215 335 T 305 335 T 395 335 L 435 335 L 435 450 L 35 450 Z" fill="#0284c7" opacity="0.22"/>
+  <path d="M 35 435 L 150 425 L 250 442 L 360 422 L 435 436 L 435 455 L 35 455 Z" fill="#92400e"/>
+
+  <!-- Ship -->
+  <polygon points="180,335 290,335 275,315 195,315" fill="#334155"/>
+  <rect x="215" y="300" width="35" height="15" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Outgoing and returning sonar arcs -->
+  <path d="M 205 352 A 35 35 0 0 0 265 352" fill="none" stroke="#0369a1" stroke-width="2.2"/>
+  <path d="M 190 370 A 55 55 0 0 0 280 370" fill="none" stroke="#0369a1" stroke-width="2.2"/>
+  <path d="M 175 390 A 75 75 0 0 0 295 390" fill="none" stroke="#0369a1" stroke-width="2.2"/>
+
+  <path d="M 205 408 A 45 45 0 0 1 265 408" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>
+  <path d="M 190 385 A 62 62 0 0 1 280 385" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>
+
+  <!-- Fish school -->
+  <ellipse cx="330" cy="390" rx="14" ry="7" fill="#f59e0b"/>
+  <polygon points="344,390 353,384 353,396" fill="#f59e0b"/>
+  <ellipse cx="362" cy="405" rx="12" ry="6" fill="#f59e0b"/>
+  <polygon points="374,405 381,400 381,410" fill="#f59e0b"/>
+
+  <text x="235" y="476" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">คำนวณความลึก d = (v · t) / 2 จากการสะท้อนของคลื่นเสียงใต้น้ำ</text>
+
+  <!-- Bottom Right: อัลตราซาวนด์ทางการแพทย์ (รูป 5.18) & ค้างคาว -->
+  <rect x="470" y="265" width="430" height="225" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="685" y="290" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">ค. คลื่นอัลตราซาวนด์ (&gt; 20,000 Hz) ในธรรมชาติและการแพทย์</text>
+
+  <!-- Medical Ultrasound Probe & Fetus/Kidney box -->
+  <rect x="490" y="308" width="188" height="145" rx="10" fill="#fdf2f8" stroke="#fbcfe8" stroke-width="1.5"/>
+  <text x="584" y="328" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="13" font-weight="700" fill="#9d174d">ด้านการแพทย์ (รูป 5.18)</text>
+  <!-- Probe -->
+  <rect x="572" y="340" width="24" height="16" rx="4" fill="#334155"/>
+  <path d="M 564 366 A 26 26 0 0 0 604 366" fill="none" stroke="#db2777" stroke-width="2"/>
+  <path d="M 552 378 A 40 40 0 0 0 616 378" fill="none" stroke="#db2777" stroke-width="2"/>
+  <ellipse cx="584" cy="404" rx="28" ry="18" fill="#fbcfe8" stroke="#db2777" stroke-width="1.5"/>
+  <text x="584" y="408" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11.5" font-weight="700" fill="#831843">ตรวจครรภ์ / สลายนิ่ว</text>
+  <text x="584" y="442" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#475569">ไม่เหมาะกับกระดูกและปอด</text>
+
+  <!-- Bat Echolocation box -->
+  <rect x="692" y="308" width="188" height="145" rx="10" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.5"/>
+  <text x="786" y="328" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="13" font-weight="700" fill="#5b21b6">ค้างคาวหาเหยื่อ (Echolocation)</text>
+  <!-- Stylized Bat -->
+  <path d="M 720 385 Q 735 360 748 380 Q 755 372 762 380 Q 775 360 790 385 Q 765 390 755 398 Q 745 390 720 385 Z" fill="#312e81"/>
+  <!-- Ultrasound waves toward insect -->
+  <path d="M 796 374 A 18 18 0 0 1 796 396" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <path d="M 808 368 A 26 26 0 0 1 808 402" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <path d="M 820 362 A 34 34 0 0 1 820 408" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <!-- Reflected waves -->
+  <path d="M 835 372 A 22 22 0 0 0 835 398" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="852" cy="385" r="5" fill="#f59e0b"/>
+  <text x="786" y="438" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#475569">ปล่อยคลื่นอัลตราซาวนด์ระบุตำแหน่ง</text>
+
+  <text x="685" y="476" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">ใช้หลักการสะท้อนและพลังงานคลื่นเสียงความถี่สูง (&gt; 20 kHz)</text>
+</svg>

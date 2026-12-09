@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="100%" height="auto" role="img" aria-labelledby="hear-title hear-desc">
+  <title id="hear-title">ความเข้มเสียง ช่วงความถี่ของสิ่งมีชีวิต และกราฟขีดเริ่มการได้ยินกับขีดเริ่มความเจ็บปวด</title>
+  <desc id="hear-desc">รวมภาพสำคัญในบทที่ 5.2 ได้แก่ รูป 5.7 การแผ่กำลังเสียงทรงกลม รูป 5.8 ช่วงความถี่ของสิ่งมีชีวิต และรูป 5.9 กราฟระดับเสียงกับความถี่ต่อการได้ยินของมนุษย์</desc>
+  <rect width="920" height="560" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Top Left: รูป 5.7 การแผ่กำลังเสียงแบบผิวทรงกลม -->
+  <rect x="20" y="20" width="380" height="250" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="210" y="45" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="15" font-weight="700" fill="#0f172a">ก. การแผ่กำลังเสียงเป็นผิวทรงกลม (รูป 5.7)</text>
+
+  <!-- Point source at (75, 165) -->
+  <circle cx="75" cy="165" r="6" fill="#dc2626"/>
+  <text x="75" y="190" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#dc2626">แหล่งกำเนิด (P)</text>
+
+  <!-- Concentric arcs for R, 2R, 3R -->
+  <path d="M 145 112 A 88 88 0 0 1 145 218" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <path d="M 218 82 A 168 168 0 0 1 218 248" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <path d="M 295 58 A 245 245 0 0 1 295 272" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Cone rays -->
+  <line x1="75" y1="165" x2="345" y2="95" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="75" y1="165" x2="345" y2="235" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="75" y1="165" x2="352" y2="165" stroke="#0284c7" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Patch A at R (x~152) -->
+  <polygon points="155,144 167,139 167,191 155,186" fill="#bae6fd" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="161" y="170" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="13" font-weight="700" fill="#0369a1">A</text>
+
+  <!-- Patch B at 2R (x~238, 4x area) -->
+  <polygon points="236,123 255,116 255,214 236,207" fill="#fef08a" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="245" y="170" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="13" font-weight="700" fill="#854d0e">B</text>
+
+  <text x="122" y="138" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">R</text>
+  <text x="200" y="114" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">2R</text>
+  <text x="278" y="92" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">3R</text>
+
+  <text x="210" y="256" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12.5" font-weight="600" fill="#334155">ระยะห่าง 2 เท่า → พื้นที่รับเสียง 4 เท่า → ความเข้มเสียงเหลือ 1/4 เท่า (I = P / 4πR²)</text>
+
+  <!-- Top Right: รูป 5.8 ช่วงความถี่ของสิ่งมีชีวิต -->
+  <rect x="415" y="20" width="485" height="250" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="657" y="45" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="15" font-weight="700" fill="#0f172a">ข. ช่วงความถี่เสียงที่ผลิตและได้ยินของสิ่งมีชีวิต (รูป 5.8)</text>
+
+  <!-- Legend -->
+  <rect x="520" y="56" width="14" height="10" rx="2" fill="#38bdf8"/>
+  <text x="539" y="65" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11.5" fill="#0f172a">ช่วงการรับรู้ของเสียง (Hz)</text>
+  <rect x="690" y="56" width="14" height="10" rx="2" fill="#1e293b"/>
+  <text x="709" y="65" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11.5" fill="#0f172a">ช่วงที่ผลิตเสียง (Hz)</text>
+
+  <!-- Axis scale 0 to 160k Hz mapped to x=495..845 (350px) -->
+  <line x1="495" y1="80" x2="860" y2="80" stroke="#94a3b8" stroke-width="1"/>
+  <text x="495" y="75" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10" fill="#64748b">0</text>
+  <text x="550" y="75" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10" fill="#64748b">25k</text>
+  <text x="605" y="75" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10" fill="#64748b">50k</text>
+  <text x="660" y="75" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10" fill="#64748b">75k</text>
+  <text x="715" y="75" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10" fill="#64748b">100k</text>
+  <text x="770" y="75" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10" fill="#64748b">125k</text>
+  <text x="825" y="75" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10" fill="#64748b">150k Hz</text>
+
+  <!-- Species rows -->
+  <!-- 1. คน -->
+  <text x="488" y="102" text-anchor="end" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">คน</text>
+  <rect x="495" y="88" width="44" height="10" fill="#38bdf8"/>
+  <rect x="495" y="99" width="8" height="9" fill="#1e293b"/>
+  <text x="545" y="101" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#334155">รับรู้ 20–20,000 | ผลิต 85–1,100</text>
+
+  <!-- 2. โลมา -->
+  <text x="488" y="132" text-anchor="end" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">โลมา</text>
+  <rect x="496" y="118" width="329" height="10" fill="#38bdf8"/>
+  <rect x="510" y="129" width="249" height="9" fill="#1e293b"/>
+  <text x="830" y="127" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10.5" fill="#0369a1">150–150k</text>
+  <text x="764" y="138" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="10.5" fill="#334155">7k–120k</text>
+
+  <!-- 3. สุนัข -->
+  <text x="488" y="162" text-anchor="end" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">สุนัข</text>
+  <rect x="495" y="148" width="110" height="10" fill="#38bdf8"/>
+  <rect x="496" y="159" width="8" height="9" fill="#1e293b"/>
+  <text x="611" y="161" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#334155">รับรู้ 15–50,000 | ผลิต 452–1,080</text>
+
+  <!-- 4. แมว -->
+  <text x="488" y="192" text-anchor="end" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">แมว</text>
+  <rect x="495" y="178" width="143" height="10" fill="#38bdf8"/>
+  <rect x="497" y="189" width="9" height="9" fill="#1e293b"/>
+  <text x="644" y="191" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#334155">รับรู้ 60–65,000 | ผลิต 760–1,520</text>
+
+  <!-- 5. ค้างคาว -->
+  <text x="488" y="222" text-anchor="end" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">ค้างคาว</text>
+  <rect x="497" y="208" width="262" height="10" fill="#38bdf8"/>
+  <rect x="517" y="219" width="242" height="9" fill="#1e293b"/>
+  <text x="765" y="221" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#334155">1k–120k / ผลิต 10k–120k</text>
+
+  <!-- 6. หนู -->
+  <text x="488" y="252" text-anchor="end" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">หนู</text>
+  <rect x="495" y="238" width="33" height="10" fill="#38bdf8"/>
+  <rect x="510" y="249" width="205" height="9" fill="#1e293b"/>
+  <text x="721" y="251" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#334155">รับรู้ 100–15k | ผลิต 7k–100k</text>
+
+  <!-- Bottom Full Panel: รูป 5.9 กราฟความสัมพันธ์ระหว่างระดับเสียงและความถี่ -->
+  <rect x="20" y="285" width="880" height="255" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="460" y="310" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">ค. ความสัมพันธ์ระหว่างระดับเสียง (dB) และความถี่ (Hz) ต่อการได้ยินของมนุษย์ (รูป 5.9)</text>
+
+  <!-- Plot area: x from 110 to 840 (log10(20)=1.301 to log10(20000)=4.301 -> span=3.0), y from 330 (140 dB) to 495 (0 dB), 510 (-12 dB) -->
+  <!-- Horizontal Gridlines (y = 495 - dB * 1.15) -->
+  <!-- 120 dB: y=357, 100 dB: y=380, 80 dB: y=403, 60 dB: y=426, 40 dB: y=449, 20 dB: y=472, 0 dB: y=495 -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="110" y1="334" x2="840" y2="334"/>
+    <line x1="110" y1="357" x2="840" y2="357"/>
+    <line x1="110" y1="380" x2="840" y2="380"/>
+    <line x1="110" y1="403" x2="840" y2="403"/>
+    <line x1="110" y1="426" x2="840" y2="426"/>
+    <line x1="110" y1="449" x2="840" y2="449"/>
+    <line x1="110" y1="472" x2="840" y2="472"/>
+    <line x1="110" y1="495" x2="840" y2="495" stroke="#94a3b8" stroke-width="1.4"/>
+  </g>
+
+  <!-- Vertical Log Gridlines: x = 110 + (log10(f) - 1.301)/3 * 730
+       20->110, 50->207, 100->280, 200->353, 500->450, 1000->523, 2000->596, 5000->693, 10000->767, 20000->840 -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="110" y1="334" x2="110" y2="508" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="207" y1="334" x2="207" y2="508"/>
+    <line x1="280" y1="334" x2="280" y2="508"/>
+    <line x1="353" y1="334" x2="353" y2="508"/>
+    <line x1="450" y1="334" x2="450" y2="508"/>
+    <line x1="523" y1="334" x2="523" y2="508"/>
+    <line x1="596" y1="334" x2="596" y2="508"/>
+    <line x1="693" y1="334" x2="693" y2="508"/>
+    <line x1="767" y1="334" x2="767" y2="508"/>
+    <line x1="840" y1="334" x2="840" y2="508"/>
+  </g>
+
+  <!-- Y Axis Labels -->
+  <g font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#475569" text-anchor="end">
+    <text x="103" y="361">120</text>
+    <text x="103" y="384">100</text>
+    <text x="103" y="407">80</text>
+    <text x="103" y="430">60</text>
+    <text x="103" y="453">40</text>
+    <text x="103" y="476">20</text>
+    <text x="103" y="499">0</text>
+  </g>
+  <text x="48" y="420" text-anchor="middle" transform="rotate(-90,48,420)" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">ระดับเสียง (dB)</text>
+
+  <!-- X Axis Labels -->
+  <g font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="11" fill="#475569" text-anchor="middle">
+    <text x="110" y="523">20</text>
+    <text x="207" y="523">50</text>
+    <text x="280" y="523">100</text>
+    <text x="353" y="523">200</text>
+    <text x="450" y="523">500</text>
+    <text x="523" y="523">1,000</text>
+    <text x="596" y="523">2,000</text>
+    <text x="693" y="523">5,000</text>
+    <text x="767" y="523">10,000</text>
+    <text x="840" y="523">20,000</text>
+  </g>
+  <text x="475" y="537" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#0f172a">ความถี่เสียง (Hz)</text>
+
+  <!-- Shaded Audible Area -->
+  <path d="M 110 342 C 207 346, 400 355, 523 356 C 650 357, 760 358, 840 364 L 840 460 C 790 484, 720 492, 693 498 C 650 504, 596 499, 523 493 C 450 487, 353 475, 280 462 C 207 438, 150 405, 110 398 Z"
+        fill="#e0f2fe" opacity="0.55"/>
+
+  <!-- Music Region & Speech Region -->
+  <ellipse cx="470" cy="422" rx="220" ry="38" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" opacity="0.85"/>
+  <text x="315" y="422" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#b45309">การแสดงดนตรี</text>
+
+  <ellipse cx="520" cy="436" rx="115" ry="20" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" opacity="0.9"/>
+  <text x="520" y="440" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12" font-weight="700" fill="#15803d">การสนทนา</text>
+
+  <!-- Threshold of Pain Curve (~130 dB at 50 Hz, ~120 dB at 1000-10000 Hz) -->
+  <path d="M 110 342 C 207 346, 400 355, 523 356 C 650 357, 760 358, 840 364" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <text x="560" y="348" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12.5" font-weight="700" fill="#dc2626">ขีดเริ่มของการเจ็บปวด (~120–130 dB)</text>
+
+  <!-- Threshold of Hearing Curve (~50 dB at 50 Hz, ~0 dB at 1k, <0 dB at 2k-5k, ~10 dB at 10k) -->
+  <path d="M 110 398 C 150 405, 180 426, 207 438 C 250 456, 353 475, 450 487 C 523 494, 596 501, 650 503 C 693 500, 740 486, 767 483 C 805 478, 825 466, 840 460"
+        fill="none" stroke="#0284c7" stroke-width="3"/>
+  <text x="340" y="490" text-anchor="middle" font-family="'Sarabun','Noto Sans Thai',sans-serif" font-size="12.5" font-weight="700" fill="#0369a1">ขีดเริ่มของการได้ยิน (ไวที่สุดที่ 2,000–5,000 Hz)</text>
+</svg>
