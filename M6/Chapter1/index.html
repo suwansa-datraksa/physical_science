@@ -2,1298 +2,332 @@
 <html lang="th">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>แรงในธรรมชาติ | วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 บทที่ 2</title>
-  <meta name="description"
-    content="บทเรียนออนไลน์แบบมีปฏิสัมพันธ์ วิชาฟิสิกส์ วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 บทที่ 2 เรื่อง แรงในธรรมชาติ พร้อมแบบจำลองฟิสิกส์เสมือนจริงและแบบทดสอบท้ายบทเรียน 20 ข้อ">
-
-  <!-- Google Fonts: Sarabun & Prompt -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&family=Sarabun:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap"
-    rel="stylesheet">
-
-  <!-- KaTeX for High-Precision Physics LaTeX Rendering -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
-    integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
-    integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
-    crossorigin="anonymous"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
-    integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
-    crossorigin="anonymous"></script>
-
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <meta name="description"
+        content="สื่อการเรียนการสอน เรื่อง เอกภพและกาแล็กซี วิชาวิทยาศาสตร์โลกและอวกาศ ระดับชั้นมัธยมศึกษาปีที่ 4 - 6 จัดทำโดย ครูสุวรรณษา เดชรักษา">
+    <title>เอกภพและกาแล็กซี | ครูสุวรรณษา</title>
+    <!-- Google Fonts for Thai (Prompt) and English (Outfit) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Prompt:wght@300;400;500;700&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Prompt:wght@300;400;500;700&display=swap"
+            rel="stylesheet">
+    </noscript>
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
 
-  <!-- Sticky Navbar -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="brand">
-        <div class="brand-icon">⚛</div>
-        <span>แรงในธรรมชาติ • ม.5</span>
-      </a>
-
-      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนู">☰</button>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#sec1" class="nav-link">1. แรงโน้มถ่วง</a></li>
-        <li><a href="#sec2" class="nav-link">2. สนามแม่เหล็ก</a></li>
-        <li><a href="#sec3" class="nav-link">3. แรงแม่เหล็ก</a></li>
-        <li><a href="#sec4" class="nav-link">4. การเหนี่ยวนำ</a></li>
-        <li><a href="#sec5" class="nav-link">5. แรงนิวเคลียร์</a></li>
-        <li><a href="#sec6" class="nav-link">สรุปบทเรียน</a></li>
-        <li><a href="#sec7" class="nav-link nav-cta">📝 ทำแบบทดสอบ (20 ข้อ)</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <header class="hero-section" id="hero">
-    <div class="container hero-content">
-      <div class="hero-badge">📚 วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 • บทที่ 2</div>
-      <h1 class="hero-title">บทเรียนปฏิสัมพันธ์ <span>แรงในธรรมชาติ</span></h1>
-      <p class="hero-desc">
-        เรียนรู้ลึกซึ้งถึง 4 แรงพื้นฐานที่ขับเคลื่อนเอกภพ ตั้งแต่แรงดึงดูดของดวงดาว วงโคจรของดาวเทียม
-        ปฏิสัมพันธ์แม่เหล็กไฟฟ้า มอเตอร์และเครื่องกำเนิดไฟฟ้า จนถึงแรงนิวเคลียร์ระดับอนุภาคควาร์ก
-        พร้อมสื่อทดลองเสมือนจริงในเบราว์เซอร์
-      </p>
-
-      <div class="hero-actions">
-        <a href="#sec1" class="btn btn-primary">🚀 เริ่มต้นบทเรียน</a>
-        <a href="#sec-lab1" class="btn btn-outline">🔬 สื่อทดลองเสมือนจริง</a>
-        <a href="#sec7" class="btn btn-outline">📝 ทำแบบทดสอบวัดผล</a>
-      </div>
-
-      <div class="hero-stats">
-        <div class="stat-card">
-          <div class="stat-icon">🪐</div>
-          <div>
-            <div class="stat-val">4 แรงหลัก</div>
-            <div class="stat-lbl">พื้นฐานของจักรวาล</div>
-          </div>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">Astro<span class="gradient-text">Edu</span></div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#origin" class="nav-link">วิวัฒนาการเอกภพ</a></li>
+                <li><a href="#evidence" class="nav-link">หลักฐานบิกแบง</a></li>
+                <li><a href="#galaxies" class="nav-link">กาแล็กซี</a></li>
+                <li><a href="#milky-way" class="nav-link">ทางช้างเผือก</a></li>
+            </ul>
         </div>
-        <div class="stat-card">
-          <div class="stat-icon">🔬</div>
-          <div>
-            <div class="stat-val">3 Labs</div>
-            <div class="stat-lbl">แบบจำลอง Canvas 60fps</div>
-          </div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-icon">💡</div>
-          <div>
-            <div class="stat-val">14 กราฟิก</div>
-            <div class="stat-lbl">เวกเตอร์คุณภาพสูง</div>
-          </div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-icon">🎯</div>
-          <div>
-            <div class="stat-val">20 ข้อ</div>
-            <div class="stat-lbl">คลังข้อสอบพร้อมเฉลยละเอียด</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Objectives Banner -->
-      <div class="objectives-banner">
-        <div class="objectives-header">
-          <h3 style="font-size: 1.25rem;">🎯 จุดประสงค์การเรียนรู้ประจำบทเรียน (ตามหลักสูตรแกนกลาง สสวท.)</h3>
-        </div>
-        <ul class="objectives-list">
-          <li><span class="badge">ข้อ 1</span> อธิบายสนามโน้มถ่วง แรงโน้มถ่วง และการเคลื่อนที่ของดาวเทียมรอบโลก</li>
-          <li><span class="badge">ข้อ 2</span> นำความรู้เรื่องแรงโน้มถ่วงไปประยุกต์ใช้ในงานก่อสร้าง พลังงาน และการแพทย์
-          </li>
-          <li><span class="badge">ข้อ 3</span> อธิบายสนามแม่เหล็กรอบลวดตรง ลวดวงกลม และโซเลนอยด์ด้วยกฎมือขวา</li>
-          <li><span class="badge">ข้อ 4</span> อธิบายแรงแม่เหล็กกระทำต่อประจุไฟฟ้าและลวดตัวนำ รวมถึงหลักการของมอเตอร์ DC
-          </li>
-          <li><span class="badge">ข้อ 5</span> อธิบายอีเอ็มเอฟเหนี่ยวนำ กฎของฟาราเดย์ กฎของเลนซ์ และเครื่องกำเนิดไฟฟ้า
-          </li>
-          <li><span class="badge">ข้อ 6</span> อธิบายสมบัติ กลไก
-            และการใช้ประโยชน์จากแรงนิวเคลียร์อย่างอ่อนและแรงนิวเคลียร์อย่างเข้มในนิวเคลียส</li>
-        </ul>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main Content Body -->
-  <main>
-
-    <!-- ====================================================================
-         SECTION 1: แรงโน้มถ่วงกับการเคลื่อนที่ของวัตถุต่าง ๆ รอบโลก
-         ==================================================================== -->
-    <section class="lesson-section" id="sec1">
-      <div class="container">
-        <span class="section-badge">หัวข้อที่ 2.1</span>
-        <h2 class="section-title">แรงโน้มถ่วงกับการเคลื่อนที่ของวัตถุต่าง ๆ รอบโลก</h2>
-        <p class="section-subtitle">
-          ทำความเข้าใจแรงดึงดูดระหว่างมวล กฎความโน้มถ่วงสากลของนิวตัน ความเร็วหลุดพ้นและวงโคจรของดาวเทียม
-          ตลอดจนการประยุกต์ใช้ในงานก่อสร้าง การผลิตกระแสไฟฟ้า และการพยาบาล
-        </p>
-
-        <div class="content-grid content-grid-2col">
-          <!-- Text Content -->
-          <div>
-            <div class="card">
-              <h3 class="card-title">2.1.1 แรงโน้มถ่วงกับแรงดึงดูดระหว่างมวล</h3>
-              <p>
-                ในบริเวณที่มี <strong>สนามโน้มถ่วง (Gravitational Field)</strong> วัตถุใดๆ
-                ที่มีมวลจะได้รับแรงโน้มถ่วงกระทำต่อวัตถุนั้น
-                โดยมีทิศพุ่งเข้าหาศูนย์กลางของวัตถุที่เป็นแหล่งกำเนิดสนามโน้มถ่วงเสมอ เช่น ผู้เล่นกระโดดบันจีจัมป์
-                หรือการที่ลูกแอปเปิลตกลงสู่พื้นโลก
-              </p>
-              <p>
-                <strong>เซอร์ไอแซก นิวตัน (Sir Isaac Newton)</strong> ได้ค้นพบว่า
-                แรงโน้มถ่วงดังกล่าวเป็นผลสืบเนื่องมาจากแรงดึงดูดระหว่างมวล
-                ตาม <strong>กฎความโน้มถ่วงสากล (Newton's Law of Universal Gravitation)</strong> ซึ่งระบุว่า:
-              </p>
-              <blockquote>
-                <em>"มวลทุกคู่ในเอกภพจะดึงดูดซึ่งกันและกันด้วยแรงที่มีขนาดแปรผันตรงกับผลคูณของมวลทั้งสองก้อน
-                  และแปรผกผันกับกำลังสองของระยะห่างระหว่างจุดศูนย์กลางมวลของวัตถุทั้งสอง"</em>
-              </blockquote>
-
-              <!-- KaTeX Formula Box with Strictly Formatted Overset Rightarrow Vector -->
-              <div class="formula-box">
-                <div class="formula-display">
-                  $$\overset{\rightharpoonup}{F}_G = -G \frac{m_1 m_2}{r^2} \overset{\rightharpoonup}{r}_{12} \quad
-                  \implies \quad F_G = G \frac{m_1 m_2}{r^2}$$
-                </div>
-                <table class="variable-table">
-                  <thead>
-                    <tr>
-                      <th>สัญลักษณ์</th>
-                      <th>ความหมายทางกายภาพ</th>
-                      <th>หน่วยเอสไอ (SI Unit)</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>$\overset{\rightharpoonup}{F}_G$</td>
-                      <td>เวกเตอร์แรงดึงดูดระหว่างมวลทั้งสองก้อน</td>
-                      <td>นิวตัน ($\text{N}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$G$</td>
-                      <td>ค่าคงตัวความโน้มถ่วงสากล ($6.6743 \times 10^{-11}$)</td>
-                      <td>$\text{N}\cdot\text{m}^2/\text{kg}^2$</td>
-                    </tr>
-                    <tr>
-                      <td>$m_1, m_2$</td>
-                      <td>มวลของวัตถุก้อนที่หนึ่งและก้อนที่สอง</td>
-                      <td>กิโลกรัม ($\text{kg}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$r$</td>
-                      <td>ระยะห่างระหว่างจุดศูนย์กลางมวลของวัตถุทั้งสอง</td>
-                      <td>เมตร ($\text{m}$)</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <!-- Callout Think -->
-              <div class="callout callout-think">
-                <div class="callout-icon">💭</div>
-                <div class="callout-content">
-                  <div class="callout-title">ชวนคิดจากแบบเรียน (หน้า 42):</div>
-                  <p>
-                    ระหว่างมวลสองก้อน เช่น โลกกับดวงจันทร์
-                    แรงดึงดูดที่กระทำกับมวลแต่ละก้อนมีขนาดเท่ากันแต่มีทิศทางตรงกันข้าม
-                    หากพิจารณาตามกฎการเคลื่อนที่ของนิวตัน แรงคู่นี้เรียกว่า <strong>แรงคู่กิริยา-ปฏิกิริยา
-                      (Action-Reaction Pair)</strong>
-                    ตามกฎการเคลื่อนที่ข้อที่ 3 ของนิวตัน นั่นคือ
-                    โลกดึงดูดดวงจันทร์ด้วยขนาดแรงเท่ากันเป๊ะกับที่ดวงจันทร์ดึงดูดโลก!
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Graphic Card -->
-          <div>
-            <div class="card">
-              <div class="image-container">
-                <img src="./assets/images/universal-gravitation.svg" alt="กฎความโน้มถ่วงสากลของนิวตัน" loading="lazy">
-                <div class="image-caption">รูปที่ 2.1: แรงดึงดูดระหว่างมวลของโลกกับดวงจันทร์
-                  ซึ่งเป็นแรงคู่กิริยา-ปฏิกิริยาที่มีขนาดเท่ากันในทิศตรงข้าม</div>
-              </div>
-
-              <h4 style="margin: 1.5rem 0 0.75rem; color: var(--primary-800);">2.1.2
-                การเคลื่อนที่ของดาวเทียมและดวงจันทร์รอบโลก</h4>
-              <p>
-                เมื่อดาวเทียมโคจรรอบโลก <strong>แรงโน้มถ่วงของโลกจะทำหน้าที่เป็น "แรงสู่ศูนย์กลาง"
-                  ($\overset{\rightharpoonup}{F}_c$)</strong>
-                คอยดึงรั้งดาวเทียมให้เบี่ยงเบนจากแนวเส้นตรงกลายเป็นแนวเส้นโค้งวงกลมล้อมรอบโลกอย่างต่อเนื่อง
-              </p>
-
-              <div class="formula-box">
-                <div class="formula-display">
-                  $$F_c = F_G \implies \frac{m v^2}{r} = G \frac{M m}{r^2} \implies v = \sqrt{\frac{G M}{r}}$$
-                </div>
-                <table class="variable-table">
-                  <tbody>
-                    <tr>
-                      <td>$v$</td>
-                      <td>อัตราเร็วในการโคจรของดาวเทียม</td>
-                      <td>เมตรต่อวินาที ($\text{m/s}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$M$</td>
-                      <td>มวลของโลก ($5.972 \times 10^{24}$)</td>
-                      <td>กิโลกรัม ($\text{kg}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$r$</td>
-                      <td>รัศมีวงโคจรวัดจากจุดศูนย์กลางโลก ($R_E + h$)</td>
-                      <td>เมตร ($\text{m}$)</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="image-container">
-                <img src="./assets/images/orbital-motion.svg" alt="การเคลื่อนที่ของดาวเทียมรอบโลก" loading="lazy">
-                <div class="image-caption">รูปที่ 2.2:
-                  ความสัมพันธ์ระหว่างความเร็วในแนวสัมผัสและแรงโน้มถ่วงที่ทำหน้าที่เป็นแรงสู่ศูนย์กลาง</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Section 2.1.3 Applications -->
-        <div class="card" style="margin-top: 2rem;">
-          <h3 class="card-title">2.1.3 การประยุกต์ใช้ประโยชน์จากแรงโน้มถ่วงและสนามโน้มถ่วง</h3>
-          <p>
-            มนุษย์ได้นำความเข้าใจเรื่องสนามโน้มถ่วงและแรงโน้มถ่วงของโลกมาประยุกต์ใช้ประโยชน์ในหลากหลายมิติของชีวิตประจำวัน
-            เทคโนโลยี และการสาธารณสุข:
-          </p>
-
-          <div class="image-container">
-            <img src="./assets/images/gravity-applications.svg"
-              alt="การประยุกต์ใช้แรงโน้มถ่วงในงานก่อสร้าง การผลิตไฟฟ้า และการแพทย์" loading="lazy">
-            <div class="image-caption">รูปที่ 2.3: 3 ด้านหลักของการนำแรงโน้มถ่วงไปประยุกต์ใช้ในชีวิตจริงและวิชาชีพ</div>
-          </div>
-
-          <div
-            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
-            <div
-              style="background: var(--neutral-50); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--secondary-500);">
-              <h4 style="color: var(--secondary-600); margin-bottom: 0.5rem;">1. ด้านงานวิศวกรรมและการก่อสร้าง</h4>
-              <p style="font-size: 0.92rem; color: var(--neutral-700);">
-                การใช้ <strong>ลูกดิ่ง (Plumb Bob)</strong> ทิ้งตัวลงตามแนวดิ่งเพื่อหาแนวฉากกับผิวโลกอย่างแม่นยำ
-                การคำนวณการถ่ายเทน้ำหนักโครงสร้างอาคาร สะพาน และการลงเสาเข็ม
-                เพื่อป้องกันอาคารทรุดเอียงเนื่องจากแรงโน้มถ่วง
-              </p>
-            </div>
-            <div
-              style="background: var(--neutral-50); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--accent-green);">
-              <h4 style="color: var(--accent-green); margin-bottom: 0.5rem;">2. ด้านการผลิตพลังงานไฟฟ้า</h4>
-              <p style="font-size: 0.92rem; color: var(--neutral-700);">
-                <strong>เขื่อนพลังน้ำ (Hydroelectric Dam):</strong> กักเก็บน้ำในที่สูงเพื่อสะสมพลังงานศักย์โน้มถ่วง
-                ($E_p = mgh$)
-                แล้วปล่อยให้น้ำไหลลงมาเปลี่ยนเป็นพลังงานจลน์หมุนกังหันเครื่องกำเนิดไฟฟ้า
-                รวมถึง <strong>โรงไฟฟ้าพลังงานน้ำขึ้น-น้ำลง (Tidal Power)</strong>
-                ที่ใช้แรงดึงดูดของดวงจันทร์และดวงอาทิตย์
-              </p>
-            </div>
-            <div
-              style="background: var(--neutral-50); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid #a855f7;">
-              <h4 style="color: #7e22ce; margin-bottom: 0.5rem;">3. ด้านการแพทย์และการพยาบาล</h4>
-              <p style="font-size: 0.92rem; color: var(--neutral-700);">
-                <strong>การให้สารน้ำทางหลอดเลือดดำ (IV Drip):</strong> แขวนถุงน้ำเกลือให้อยู่สูงกว่าระดับหัวใจ
-                เพื่อให้ความดันเนื่องจากน้ำหนักของเหลว ($P = \rho gh$)
-                สูงกว่าความดันเลือดในหลอดเลือดดำ ช่วยดันสารน้ำเข้าสู่ร่างกายผู้ป่วยได้อย่างปลอดภัย
-                ตลอดจนการจัดท่านอนยกขาสูงเพื่อช่วยให้เลือดไหลเวียนกลับสู่หัวใจได้ง่ายขึ้น
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- LAB 1: Canvas Orbit Simulator -->
-        <div class="sim-wrapper" id="sec-lab1">
-          <div class="sim-header">
-            <div class="sim-title-group">
-              <span class="sim-badge">Interactive Lab 1</span>
-              <div class="sim-title">แบบจำลองวงโคจรของดาวเทียมรอบโลก (Satellite Orbit Simulator)</div>
-            </div>
-            <span style="font-size: 0.85rem; color: #94a3b8;">ฟิสิกส์การโคจร 2 มิติ • คำนวณความเร็วและแรงสู่ศูนย์กลางแบบ
-              Real-Time</span>
-          </div>
-
-          <div class="sim-body">
-            <div class="sim-canvas-area">
-              <canvas id="orbitCanvas" class="sim-canvas"></canvas>
-            </div>
-
-            <div class="sim-controls-panel">
-              <h4
-                style="font-size: 1.1rem; color: var(--neutral-900); border-bottom: 1px solid var(--neutral-200); padding-bottom: 0.5rem;">
-                ⚙️ แผงควบคุมวงโคจร
-              </h4>
-
-              <!-- Presets -->
-              <div class="control-group">
-                <span class="control-label">วงโคจรมาตรฐาน:</span>
-                <div class="btn-group-toggle">
-                  <button type="button" class="btn-toggle orbit-preset-btn" data-alt="400">ISS (400 km)</button>
-                  <button type="button" class="btn-toggle orbit-preset-btn active" data-alt="2000">LEO (2,000
-                    km)</button>
-                  <button type="button" class="btn-toggle orbit-preset-btn" data-alt="20200">GPS (20,200 km)</button>
-                  <button type="button" class="btn-toggle orbit-preset-btn" data-alt="35786">GEO (35,786 km)</button>
-                </div>
-              </div>
-
-              <!-- Altitude Slider -->
-              <div class="control-group">
-                <div class="control-label">
-                  <span>ระดับความสูง (h):</span>
-                  <span id="orbitAltitudeVal" class="control-val">2,000 km</span>
-                </div>
-                <input type="range" id="orbitAltitude" class="control-slider" min="300" max="36000" step="100"
-                  value="2000">
-              </div>
-
-              <!-- Speed Multiplier Slider -->
-              <div class="control-group">
-                <div class="control-label">
-                  <span>ตัวคูณอัตราเร็ว (v / v₀):</span>
-                  <span id="orbitSpeedVal" class="control-val">1.00x</span>
-                </div>
-                <input type="range" id="orbitSpeed" class="control-slider" min="0.4" max="1.6" step="0.02" value="1.0">
-              </div>
-
-              <!-- Realtime Readouts -->
-              <div class="readout-card">
-                <div class="readout-row">
-                  <span>อัตราเร็วโคจร (v):</span>
-                  <span id="readOrbitSpeed">6.90 km/s</span>
-                </div>
-                <div class="readout-row">
-                  <span>คาบการโคจร (T):</span>
-                  <span id="readOrbitPeriod">2.12 ชม.</span>
-                </div>
-                <div class="readout-row">
-                  <span>ความเร่งโน้มถ่วง (g):</span>
-                  <span id="readOrbitGravity">5.68 m/s²</span>
-                </div>
-                <div class="readout-row">
-                  <span>สถานะวงโคจร:</span>
-                  <span id="readOrbitStatus"><span
-                      style="color:#10b981; font-weight:700;">วงโคจรวงกลมเสถียร</span></span>
-                </div>
-              </div>
-
-              <!-- Action buttons -->
-              <div class="sim-btn-row">
-                <button type="button" id="orbitPlayBtn" class="btn btn-primary" style="flex:1;">⏸ พัก</button>
-                <button type="button" id="orbitResetBtn" class="btn btn-outline" style="flex:1;">🔄 รีเซ็ต</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 2: สนามแม่เหล็กจากเส้นลวดที่มีกระแสไฟฟ้าผ่าน
-         ==================================================================== -->
-    <section class="lesson-section" id="sec2">
-      <div class="container">
-        <span class="section-badge">หัวข้อที่ 2.2</span>
-        <h2 class="section-title">สนามแม่เหล็กจากเส้นลวดที่มีกระแสไฟฟ้าผ่าน</h2>
-        <p class="section-subtitle">
-          การค้นพบครั้งประวัติศาสตร์ของฮานส์ คริสเตียน เออร์สเตด สนามแม่เหล็กรอบลวดตรง ลวดวงกลม และขดลวดโซเลนอยด์
-          พร้อมการใช้กฎมือขวา
-        </p>
-
-        <div class="content-grid content-grid-2col">
-          <div>
-            <div class="card">
-              <h3 class="card-title">การค้นพบของเออร์สเตด และกฎมือขวา</h3>
-              <p>
-                ในปี พ.ศ. 2363 <strong>ฮานส์ คริสเตียน เออร์สเตด (Hans Christian Oersted)</strong> นักฟิสิกส์ชาวเดนมาร์ก
-                ค้นพบว่าเมื่อปล่อยกระแสไฟฟ้าผ่านเส้นลวดตัวนำ เข็มทิศที่วางอยู่ใกล้ๆ
-                จะเกิดการเบนออกจากแนวทิศเหนือ-ใต้เดิม
-                แสดงให้เห็นว่า <strong>"กระแสไฟฟ้าทำให้เกิดสนามแม่เหล็กขึ้นรอบเส้นลวดตัวนำ"</strong>
-              </p>
-
-              <div class="callout callout-insight">
-                <div class="callout-icon">🧭</div>
-                <div class="callout-content">
-                  <div class="callout-title">กฎมือขวาสำหรับลวดตัวนำตรง (Right-Hand Grip Rule):</div>
-                  <p>
-                    ใช้มือขวากำรอบเส้นลวดตัวนำ โดยให้ <strong>หัวแม่มือชี้ไปในทิศทางของกระแสไฟฟ้า
-                      ($\overset{\rightharpoonup}{I}$)</strong>
-                    ทิศทางการวนของ <strong>ปลายนิ้วทั้งสี่</strong> จะชี้ทิศทางของเส้นสนามแม่เหล็ก
-                    ($\overset{\rightharpoonup}{B}$) ที่วนรอบเส้นลวดตัวนำนั้น
-                    และหากกลับทิศทางกระแสไฟฟ้า ทิศทางของสนามแม่เหล็กก็จะกลับตรงกันข้ามทันที
-                  </p>
-                </div>
-              </div>
-
-              <div class="image-container">
-                <img src="./assets/images/oersted-experiment.svg" alt="การทดลองของเออร์สเตดและกฎมือขวา" loading="lazy">
-                <div class="image-caption">รูปที่ 2.4:
-                  การทดลองของเออร์สเตดและการใช้กฎมือขวาหาทิศทางสนามแม่เหล็กรอบลวดตัวนำตรง</div>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div class="card">
-              <h3 class="card-title">สนามแม่เหล็กของขดลวดโซเลนอยด์ (Solenoid)</h3>
-              <p>
-                เมื่อนำลวดตัวนำมาพันเป็นเกลียวทรงกระบอกเรียกว่า <strong>โซเลนอยด์ (Solenoid)</strong>
-                สนามแม่เหล็กจากแต่ละวงลวดจะรวมกันเสริมความเข้มขึ้น:
-              </p>
-              <ul style="padding-left: 1.25rem; margin-bottom: 1rem; color: var(--neutral-700);">
-                <li><strong>ภายในโซเลนอยด์:</strong> เส้นสนามแม่เหล็กจะมีทิศทางขนานกับแกนกลาง หนาแน่น
-                  และมีความสม่ำเสมอสูงมาก</li>
-                <li><strong>ภายนอกโซเลนอยด์:</strong> เส้นสนามจะวนพุ่งออกจากปลายขั้วหนึ่งไปยังอีกขั้วหนึ่ง เสมือนเป็น
-                  <strong>แท่งแม่เหล็กถาวร</strong>
-                </li>
-              </ul>
-
-              <div class="formula-box">
-                <div class="formula-display">
-                  $$B = \mu_0 n I = \mu_0 \left(\frac{N}{L}\right) I$$
-                </div>
-                <table class="variable-table">
-                  <tbody>
-                    <tr>
-                      <td>$B$</td>
-                      <td>ความเข้มสนามแม่เหล็กภายในโซเลนอยด์</td>
-                      <td>เทสลา ($\text{T}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$I$</td>
-                      <td>กระแสไฟฟ้าที่ไหลผ่านขดลวด</td>
-                      <td>แอมแปร์ ($\text{A}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$n = N/L$</td>
-                      <td>จำนวนรอบขดลวดต่อหนึ่งหน่วยความยาว</td>
-                      <td>รอบต่อเมตร ($\text{m}^{-1}$)</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="image-container">
-                <img src="./assets/images/solenoid-field.svg" alt="สนามแม่เหล็กของขดลวดโซเลนอยด์" loading="lazy">
-                <div class="image-caption">รูปที่ 2.5: สนามแม่เหล็กภายในและภายนอกโซเลนอยด์
-                  พร้อมการใช้กฎมือขวาหาขั้วเหนือ-ใต้</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- LAB 2: Magnetic Field Visualizer -->
-        <div class="sim-wrapper" id="sec-lab2">
-          <div class="sim-header">
-            <div class="sim-title-group">
-              <span class="sim-badge">Interactive Lab 2</span>
-              <div class="sim-title">แบบจำลองสนามแม่เหล็กจากกระแสไฟฟ้าและกฎมือขวา</div>
-            </div>
-            <span style="font-size: 0.85rem; color: #94a3b8;">เปลี่ยนชนิดตัวนำ ปรับกระแสไฟฟ้า
-              และคลิก/ลากเข็มทิศสำรวจสนามแม่เหล็ก</span>
-          </div>
-
-          <div class="sim-body">
-            <div class="sim-canvas-area">
-              <canvas id="magneticCanvas" class="sim-canvas"></canvas>
-            </div>
-
-            <div class="sim-controls-panel">
-              <h4
-                style="font-size: 1.1rem; color: var(--neutral-900); border-bottom: 1px solid var(--neutral-200); padding-bottom: 0.5rem;">
-                ⚙️ การตั้งค่าตัวนำไฟฟ้า
-              </h4>
-
-              <!-- Conductor Type Toggle -->
-              <div class="control-group">
-                <span class="control-label">ชนิดตัวนำ:</span>
-                <div class="btn-group-toggle">
-                  <button type="button" class="btn-toggle mag-type-btn active" data-type="wire">ลวดตรงยาว</button>
-                  <button type="button" class="btn-toggle mag-type-btn" data-type="loop">ลวดวงกลม</button>
-                  <button type="button" class="btn-toggle mag-type-btn" data-type="solenoid">โซเลนอยด์</button>
-                </div>
-              </div>
-
-              <!-- Current Slider -->
-              <div class="control-group">
-                <div class="control-label">
-                  <span>กระแสไฟฟ้า (I):</span>
-                  <span id="magCurrentVal" class="control-val">+5.0 A</span>
-                </div>
-                <input type="range" id="magCurrent" class="control-slider" min="-10" max="10" step="0.5" value="5">
-                <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--neutral-400);">
-                  <span>-10A (กลับทิศ)</span>
-                  <span>0A (ไม่มีกระแส)</span>
-                  <span>+10A (ทิศตรง)</span>
-                </div>
-              </div>
-
-              <!-- Realtime Readouts -->
-              <div class="readout-card">
-                <div class="readout-row">
-                  <span>สนามแม่เหล็กที่เข็มทิศ (B):</span>
-                  <span id="readMagB">0.82 mT</span>
-                </div>
-                <div class="readout-row">
-                  <span>ทิศทางสนามแม่เหล็ก:</span>
-                  <span id="readMagDir" style="color:var(--primary-700);">วนทวนเข็มนาฬิกา (CCW)</span>
-                </div>
-              </div>
-
-              <div class="callout callout-insight" style="padding: 0.75rem 1rem; margin: 0.5rem 0;">
-                <div style="font-size: 0.85rem;">
-                  <strong>การทดสอบ:</strong> คลิกหรือลากเมาส์ไปบนพื้นที่ผืนผ้าใบเพื่อย้ายเข็มทิศสำรวจ
-                  สังเกตว่าหัวเข็มสีแดง (ขั้วเหนือ) จะชี้ตามทิศทางของเส้นสนามแม่เหล็กเสมอ
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 3: แรงแม่เหล็กกระทำต่อประจุและลวดตัวนำ & มอเตอร์ DC
-         ==================================================================== -->
-    <section class="lesson-section" id="sec3">
-      <div class="container">
-        <span class="section-badge">หัวข้อที่ 2.3</span>
-        <h2 class="section-title">แรงแม่เหล็กที่กระทำกับอนุภาคที่มีประจุไฟฟ้า เส้นลวดตัวนำ และมอเตอร์ DC</h2>
-        <p class="section-subtitle">
-          กลไกแรงลอเรนซ์ การเบี่ยงเบนของลำอนุภาคในหลอดรังสีแคโทด แรงคู่ควบกระทำต่อขดลวด
-          และโครงสร้างการทำงานของมอเตอร์ไฟฟ้ากระแสตรง
-        </p>
-
-        <div class="content-grid content-grid-2col">
-          <div>
-            <div class="card">
-              <h3 class="card-title">3.1 แรงแม่เหล็กกระทำต่ออนุภาคที่มีประจุไฟฟ้า</h3>
-              <p>
-                เมื่ออนุภาคที่มีประจุไฟฟ้า $q$ เคลื่อนที่ด้วยความเร็ว $\overset{\rightharpoonup}{v}$
-                เข้าไปในบริเวณที่มีสนามแม่เหล็ก $\overset{\rightharpoonup}{B}$
-                จะเกิด <strong>แรงแม่เหล็ก (Magnetic Force หรือ Lorentz Force)</strong> กระทำต่ออนุภาคนั้น:
-              </p>
-
-              <div class="formula-box">
-                <div class="formula-display">
-                  $$\overset{\rightharpoonup}{F}_B = q (\overset{\rightharpoonup}{v} \times
-                  \overset{\rightharpoonup}{B}) \quad \implies \quad F_B = |q| v B \sin\theta$$
-                </div>
-                <table class="variable-table">
-                  <tbody>
-                    <tr>
-                      <td>$\overset{\rightharpoonup}{F}_B$</td>
-                      <td>เวกเตอร์แรงแม่เหล็กกระทำต่อประจุ</td>
-                      <td>นิวตัน ($\text{N}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$q$</td>
-                      <td>ขนาดของประจุไฟฟ้าของอนุภาค</td>
-                      <td>คูลอมบ์ ($\text{C}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$\overset{\rightharpoonup}{v}$</td>
-                      <td>เวกเตอร์ความเร็วของอนุภาค</td>
-                      <td>เมตรต่อวินาที ($\text{m/s}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$\overset{\rightharpoonup}{B}$</td>
-                      <td>เวกเตอร์สนามแม่เหล็ก</td>
-                      <td>เทสลา ($\text{T}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$\theta$</td>
-                      <td>มุมระหว่างเวกเตอร์ $\overset{\rightharpoonup}{v}$ และ $\overset{\rightharpoonup}{B}$</td>
-                      <td>องศา ($\text{deg}$)</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="callout callout-warn">
-                <div class="callout-icon">⚠️</div>
-                <div class="callout-content">
-                  <div class="callout-title">ข้อสังเกตสำคัญทางฟิสิกส์:</div>
-                  <ul style="padding-left: 1.25rem; font-size: 0.9rem;">
-                    <li>ถ้า $\overset{\rightharpoonup}{v} \parallel \overset{\rightharpoonup}{B}$ ($\theta = 0^\circ$
-                      หรือ $180^\circ$) จะได้ $F_B = 0$ อนุภาคเคลื่อนที่เป็นแนวเส้นตรงเดิม</li>
-                    <li>ถ้า $\overset{\rightharpoonup}{v} \perp \overset{\rightharpoonup}{B}$ ($\theta = 90^\circ$)
-                      แรงแม่เหล็กตั้งฉากกับความเร็วตลอดเวลา ทำให้อนุภาคเคลื่อนที่เป็น <strong>แนวโค้งวงกลม</strong>
-                      ด้วยรัศมี $r = \frac{mv}{|q|B}$</li>
-                    <li>สำหรับประจุลบ เช่น อิเล็กตรอน ทิศทางของแรง $\overset{\rightharpoonup}{F}_B$ จะ
-                      <strong>ตรงกันข้ามกับกฎมือขวา</strong> เสมอ
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="image-container">
-                <img src="./assets/images/lorentz-charge-deflection.svg"
-                  alt="การเบี่ยงเบนของอนุภาคประจุไฟฟ้าในสนามแม่เหล็ก" loading="lazy">
-                <div class="image-caption">รูปที่ 2.6: การเบี่ยงเบนของประจุบวก ประจุลบ
-                  และอนุภาคเป็นกลางในสนามแม่เหล็กที่มีทิศพุ่งเข้า</div>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div class="card">
-              <h3 class="card-title">3.2 แรงกระทำต่อลวดตัวนำ & มอเตอร์ไฟฟ้ากระแสตรง</h3>
-              <p>
-                เนื่องจากกระแสไฟฟ้าในลวดคือการเคลื่อนที่ของประจุไฟฟ้า เมื่อลวดตัวนำที่มีกระแส $I$ ยาว $L$
-                วางอยู่ในสนามแม่เหล็ก $B$ จะเกิดแรงแม่เหล็กกระทำต่อลวดตัวนำ:
-              </p>
-
-              <div class="formula-box">
-                <div class="formula-display">
-                  $$\overset{\rightharpoonup}{F} = I (\overset{\rightharpoonup}{L} \times \overset{\rightharpoonup}{B})
-                  \quad \implies \quad F = I L B \sin\theta$$
-                </div>
-              </div>
-
-              <div class="image-container">
-                <img src="./assets/images/wire-magnetic-force.svg" alt="แรงแม่เหล็กกระทำต่อลวดตัวนำที่มีกระแสไฟฟ้าผ่าน"
-                  loading="lazy">
-                <div class="image-caption">รูปที่ 2.7: แรงแม่เหล็กกระทำต่อเส้นลวดเดี่ยว
-                  และแรงดึงดูด/ผลักกันระหว่างลวดตัวนำขนานสองเส้น</div>
-              </div>
-
-              <h4 style="margin: 1.5rem 0 0.5rem; color: var(--primary-800);">หลักการทำงานของมอเตอร์ไฟฟ้ากระแสตรง (DC
-                Motor)</h4>
-              <p>
-                เมื่อวางขดลวดตัวนำรูปสี่เหลี่ยมในสนามแม่เหล็กแล้วจ่ายกระแสไฟฟ้าเข้าไป
-                แรงแม่เหล็กที่กระทำต่อด้านตรงข้ามของขดลวดจะมีทิศทางตรงกันข้าม เกิดเป็น <strong>โมเมนต์ของแรงคู่ควบ
-                  (Couple Torque)</strong> บิดให้ขดลวดหมุนรอบแกน
-              </p>
-              <p>
-                <strong>คอมมิวเทเตอร์แบบผ่าซีก (Split-ring Commutator) ร่วมกับแปรงสัมผัส (Brushes):</strong>
-                ทำหน้าที่สำคัญที่สุดคือ สลับทิศทางการไหลของกระแสไฟฟ้าในขดลวดทุกๆ ครึ่งรอบ (180 องศา)
-                เพื่อให้โมเมนต์ของแรงคู่ควบมีทิศทางเดิมอย่างต่อเนื่อง ทำให้มอเตอร์หมุนไปในทิศทางเดียวได้อย่างไม่ติดขัด
-              </p>
-
-              <div class="image-container">
-                <img src="./assets/images/dc-motor-working.svg" alt="ส่วนประกอบและหลักการทำงานของมอเตอร์ DC"
-                  loading="lazy">
-                <div class="image-caption">รูปที่ 2.8: ส่วนประกอบหลักของมอเตอร์ไฟฟ้ากระแสตรง
-                  และหน้าที่ของคอมมิวเทเตอร์แบบผ่าซีก</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- LAB 3: Lorentz Force Deflection Simulator -->
-        <div class="sim-wrapper" id="sec-lab3">
-          <div class="sim-header">
-            <div class="sim-title-group">
-              <span class="sim-badge">Interactive Lab 3</span>
-              <div class="sim-title">แบบจำลองแรงแม่เหล็กกระทำต่ออนุภาคประจุ (Lorentz Deflection Lab)</div>
-            </div>
-            <span style="font-size: 0.85rem; color: #94a3b8;">ปล่อยอนุภาคโปรตอน อิเล็กตรอน แอลฟา และนิวตรอน
-              สำรวจแนวทางเดินโค้ง 2D</span>
-          </div>
-
-          <div class="sim-body">
-            <div class="sim-canvas-area">
-              <canvas id="lorentzCanvas" class="sim-canvas"></canvas>
-            </div>
-
-            <div class="sim-controls-panel">
-              <h4
-                style="font-size: 1.1rem; color: var(--neutral-900); border-bottom: 1px solid var(--neutral-200); padding-bottom: 0.5rem;">
-                ⚙️ ตั้งค่าห้องทดลองอนุภาค
-              </h4>
-
-              <!-- Particle Type Selector -->
-              <div class="control-group">
-                <span class="control-label">ชนิดอนุภาค:</span>
-                <div class="btn-group-toggle">
-                  <button type="button" class="btn-toggle particle-type-btn active" data-particle="proton">โปรตอน
-                    (+q)</button>
-                  <button type="button" class="btn-toggle particle-type-btn" data-particle="electron">อิเล็กตรอน
-                    (-q)</button>
-                  <button type="button" class="btn-toggle particle-type-btn" data-particle="alpha">แอลฟา (+2q)</button>
-                  <button type="button" class="btn-toggle particle-type-btn" data-particle="neutron">นิวตรอน
-                    (0)</button>
-                </div>
-              </div>
-
-              <!-- Magnetic Field Direction Toggle -->
-              <div class="control-group">
-                <span class="control-label">ทิศทางสนามแม่เหล็ก:</span>
-                <button type="button" id="lorentzBDirBtn" class="btn btn-outline" style="width:100%; font-size:0.9rem;">
-                  พุ่งเข้าจอ ⊗
-                </button>
-              </div>
-
-              <!-- B Field Slider -->
-              <div class="control-group">
-                <div class="control-label">
-                  <span>ความเข้มสนามแม่เหล็ก (B):</span>
-                  <span id="lorentzBVal" class="control-val">1.0 T</span>
-                </div>
-                <input type="range" id="lorentzB" class="control-slider" min="0.1" max="3.0" step="0.1" value="1.0">
-              </div>
-
-              <!-- Speed Slider -->
-              <div class="control-group">
-                <div class="control-label">
-                  <span>อัตราเร็วอนุภาค (v):</span>
-                  <span id="lorentzVVal" class="control-val">500 km/s</span>
-                </div>
-                <input type="range" id="lorentzV" class="control-slider" min="100" max="1500" step="50" value="500">
-              </div>
-
-              <!-- Realtime Readouts -->
-              <div class="readout-card">
-                <div class="readout-row">
-                  <span>แรงแม่เหล็ก (F_B):</span>
-                  <span id="readLorentzForce">8.00 × 10⁻¹⁴ N</span>
-                </div>
-                <div class="readout-row">
-                  <span>รัศมีความโค้ง (r):</span>
-                  <span id="readLorentzRadius">0.52 cm</span>
-                </div>
-                <div class="readout-row">
-                  <span>คาบการหมุน (T):</span>
-                  <span id="readLorentzPeriod">65.50 ns</span>
-                </div>
-              </div>
-
-              <div class="sim-btn-row">
-                <button type="button" id="lorentzFireBtn" class="btn btn-primary" style="flex:1;">🚀 ยิงอนุภาค</button>
-                <button type="button" id="lorentzResetBtn" class="btn btn-outline" style="flex:1;">🔄 ล้างจอ</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 4: การเหนี่ยวนำแม่เหล็กไฟฟ้า & การประยุกต์
-         ==================================================================== -->
-    <section class="lesson-section" id="sec4">
-      <div class="container">
-        <span class="section-badge">หัวข้อที่ 2.4</span>
-        <h2 class="section-title">การเหนี่ยวนำแม่เหล็กไฟฟ้า (Electromagnetic Induction)</h2>
-        <p class="section-subtitle">
-          กฎของฟาราเดย์และกฎของเลนซ์ หลักการทำงานของเครื่องกำเนิดไฟฟ้า AC/DC เตาแม่เหล็กไฟฟ้า บัตร RFID และหม้อแปลงไฟฟ้า
-        </p>
-
-        <div class="content-grid content-grid-2col">
-          <div>
-            <div class="card">
-              <h3 class="card-title">4.1 กฎของฟาราเดย์ และกฎของเลนซ์</h3>
-              <p>
-                ในปี พ.ศ. 2374 <strong>ไมเคิล ฟาราเดย์ (Michael Faraday)</strong> ค้นพบว่า
-                เมื่อมีการเปลี่ยนแปลงของฟลักซ์แม่เหล็ก
-                ($\Delta\Phi_B$) ที่ตัดผ่านขดลวดตัวนำ จะทำให้เกิด <strong>แรงเคลื่อนไฟฟ้าเหนี่ยวนำ (Induction EMF:
-                  $\mathcal{E}$)</strong>
-                และกระแสไฟฟ้าเหนี่ยวนำขึ้นในขดลวดนั้น
-              </p>
-
-              <div class="formula-box">
-                <div class="formula-display">
-                  $$\mathcal{E} = -N \frac{\Delta \Phi_B}{\Delta t} \quad \text{โดยที่} \quad \Phi_B =
-                  \overset{\rightharpoonup}{B} \cdot \overset{\rightharpoonup}{A} = B A \cos\theta$$
-                </div>
-                <table class="variable-table">
-                  <tbody>
-                    <tr>
-                      <td>$\mathcal{E}$</td>
-                      <td>แรงเคลื่อนไฟฟ้าเหนี่ยวนำ (อีเอ็มเอฟ)</td>
-                      <td>โวลต์ ($\text{V}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$N$</td>
-                      <td>จำนวนรอบของขดลวดตัวนำ</td>
-                      <td>รอบ (turns)</td>
-                    </tr>
-                    <tr>
-                      <td>$\Phi_B$</td>
-                      <td>ฟลักซ์แม่เหล็กที่ตัดผ่านพื้นที่ขดลวด</td>
-                      <td>เวเบอร์ ($\text{Wb}$)</td>
-                    </tr>
-                    <tr>
-                      <td>$\Delta t$</td>
-                      <td>ช่วงเวลาที่มีการเปลี่ยนแปลงฟลักซ์</td>
-                      <td>วินาที ($\text{s}$)</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="image-container">
-                <img src="./assets/images/faraday-induction.svg" alt="การทดลองการเหนี่ยวนำของฟาราเดย์" loading="lazy">
-                <div class="image-caption">รูปที่ 2.9: การเคลื่อนแท่งแม่เหล็กเข้า-ออกจากขดลวดทำให้เข็มแกลแวนอมิเตอร์เบน
-                  แสดงการเกิดกระแสไฟฟ้าเหนี่ยวนำ</div>
-              </div>
-
-              <div class="callout callout-insight">
-                <div class="callout-icon">🧲</div>
-                <div class="callout-content">
-                  <div class="callout-title">กฎของเลนซ์ (Lenz's Law - เครื่องหมายลบในสูตร):</div>
-                  <p>
-                    <strong>ไฮน์ริช เลนซ์ (Heinrich Lenz)</strong> สรุปทิศทางของกระแสเหนี่ยวนำไว้ว่า:
-                    <em>"กระแสไฟฟ้าเหนี่ยวนำที่เกิดขึ้นในขดลวด จะมีทิศทางที่สร้างสนามแม่เหล็กขึ้นมาเพื่อ
-                      <strong>ต้านการเปลี่ยนแปลงของฟลักซ์แม่เหล็กเดิม</strong> ที่ทำให้เกิดมันเสมอ"</em>
-                  </p>
-                </div>
-              </div>
-
-              <div class="image-container">
-                <img src="./assets/images/lenz-law.svg" alt="กฎของเลนซ์ต้านการเปลี่ยนแปลงฟลักซ์แม่เหล็ก" loading="lazy">
-                <div class="image-caption">รูปที่ 2.10: กฎของเลนซ์ - เคลื่อนขั้ว N เข้า ขดลวดสร้างขั้ว N ผลักต้าน;
-                  ดึงขั้ว N ออก ขดลวดสร้างขั้ว S ดูดรั้ง</div>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div class="card">
-              <h3 class="card-title">4.2 เครื่องกำเนิดไฟฟ้า (Generators) & การประยุกต์ใช้</h3>
-              <p>
-                <strong>เครื่องกำเนิดไฟฟ้า (Generator / Alternator):</strong>
-                ทำงานโดยอาศัยหลักการหมุนขดลวดตัดผ่านสนามแม่เหล็ก
-                ทำให้ฟลักซ์แม่เหล็กที่ผ่านระนาบขดลวดเปลี่ยนแปลงตลอดเวลา เปลี่ยนพลังงานกลเป็นพลังงานไฟฟ้า:
-              </p>
-              <ul style="padding-left: 1.25rem; margin-bottom: 1rem; color: var(--neutral-700);">
-                <li><strong>เครื่องกำเนิดไฟฟ้ากระแสสลับ (AC):</strong> ใช้วงแหวนลื่น (Slip rings) 2 วง
-                  ได้รูปคลื่นไฟฟ้าไซน์สลับทิศทาง</li>
-                <li><strong>เครื่องกำเนิดไฟฟ้ากระแสตรง (DC):</strong> ใช้วงแหวนผ่าซีก (Split-ring commutator)
-                  ได้กระแสทิศทางเดียวกระเพื่อม</li>
-              </ul>
-
-              <div class="image-container">
-                <img src="./assets/images/ac-dc-generator.svg" alt="เปรียบเทียบเครื่องกำเนิดไฟฟ้ากระแสสลับและกระแสตรง"
-                  loading="lazy">
-                <div class="image-caption">รูปที่ 2.11: เปรียบเทียบโครงสร้างวงแหวนลื่น (AC) และคอมมิวเทเตอร์ผ่าซีก (DC)
-                  พร้อมรูปคลื่นสัญญาณ</div>
-              </div>
-
-              <h4 style="margin: 1.5rem 0 0.5rem; color: var(--primary-800);">การประยุกต์ใช้ในเทคโนโลยีปัจจุบัน</h4>
-              <div class="image-container">
-                <img src="./assets/images/induction-cooker.svg" alt="หลักการทำงานของเตาแม่เหล็กไฟฟ้า" loading="lazy">
-                <div class="image-caption">รูปที่ 2.12: โครงสร้างภายในของเตาแม่เหล็กไฟฟ้าและการเกิดกระแสไหลวน (Eddy
-                  Currents)</div>
-              </div>
-
-              <div
-                style="display:flex; flex-direction:column; gap:0.75rem; font-size:0.92rem; color:var(--neutral-700);">
-                <div
-                  style="background:var(--neutral-50); padding:0.85rem; border-radius:var(--radius-sm); border-left:3px solid var(--primary-600);">
-                  <strong>1. เตาแม่เหล็กไฟฟ้า (Induction Cooker):</strong> ขดลวดใต้เตาได้รับกระแสสลับความถี่สูง
-                  เกิดสนามแม่เหล็กสลับทะลุก้นหม้อโลหะ เหนี่ยวนำให้เกิด <em>กระแสไหลวน (Eddy Current)</em>
-                  และความต้านทานเปลี่ยนเป็นความร้อนตามกฎของจูล ผิวเตาไม่ร้อน
-                </div>
-                <div
-                  style="background:var(--neutral-50); padding:0.85rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-green);">
-                  <strong>2. บัตรแตะและระบบ RFID:</strong> เครื่องอ่านส่งสนามแม่เหล็กออกมา เมื่อนำบัตรแตะเข้าไปใกล้
-                  ขดลวดเสาอากาศภายในบัตรจะเกิดกระแสเหนี่ยวนำหล่อเลี้ยงไมโครชิปให้ส่งรหัสข้อมูลกลับมาได้โดยไม่ต้องมีแบตเตอรี่ในบัตร
-                </div>
-                <div
-                  style="background:var(--neutral-50); padding:0.85rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-purple);">
-                  <strong>3. หม้อแปลงไฟฟ้า (Transformer):</strong>
-                  แปลงแรงดันไฟฟ้าตามอัตราส่วนรอบของขดลวดปฐมภูมิและทุติยภูมิบนแกนเหล็ก $\frac{V_1}{V_2} =
-                  \frac{N_1}{N_2}$
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 5: แรงนิวเคลียร์อย่างอ่อนและแรงนิวเคลียร์อย่างเข้ม (Fundamental Nuclear Forces)
-         ==================================================================== -->
-    <section class="lesson-section" id="sec5">
-      <div class="container">
-        <span class="section-badge">หัวข้อที่ 2.5</span>
-        <h2 class="section-title">แรงนิวเคลียร์อย่างอ่อนและแรงนิวเคลียร์อย่างเข้ม (Fundamental Nuclear Forces)</h2>
-        <p class="section-subtitle">
-          สำรวจสองแรงพื้นฐานที่กระทำภายในแกนกลางของอะตอม การสลายให้อนุภาคบีตา การเปลี่ยนชนิดควาร์ก
-          และเสถียรภาพของนิวเคลียส
-        </p>
-
-        <div class="content-grid content-grid-2col">
-          <!-- 5.1 Weak Force -->
-          <div>
-            <div class="card">
-              <h3 class="card-title">5.1 แรงนิวเคลียร์อย่างอ่อน (Weak Nuclear Force)</h3>
-              <p>
-                <strong>แรงนิวเคลียร์อย่างอ่อน (Weak Force)</strong> เป็นแรงพื้นฐานที่เกิดขึ้นในระยะสั้นยิ่งยวด (ประมาณ
-                $10^{-18}$ เมตร หรือเล็กกว่า $0.1\%$ ของขนาดนิวคลีออน)
-                แรงนี้ไม่ได้ทำหน้าที่ดึงดูดหรือผลักให้อนุภาคติดกัน แต่ทำหน้าที่เป็นกลไกสำคัญในการ
-                <strong>เปลี่ยนชนิดของอนุภาค (Particle Decay & Quark Flavor Change)</strong>:
-              </p>
-
-              <div class="formula-box">
-                <div class="formula-display">
-                  $$d \xrightarrow{\text{แรงนิวเคลียร์อย่างอ่อน}} u + W^- \to u + e^- + \bar{\nu}_e$$
-                  $$n\,(udd) \longrightarrow p\,(uud) + e^- + \bar{\nu}_e$$
-                </div>
-                <table class="variable-table">
-                  <tbody>
-                    <tr>
-                      <td>$n \to p$</td>
-                      <td>การสลายของนิวตรอนกลายเป็นโปรตอน</td>
-                      <td>การสลายให้อนุภาคบีตาลบ ($\beta^-$)</td>
-                    </tr>
-                    <tr>
-                      <td>$W^-$</td>
-                      <td>เกจโบซอนสื่อแรงนิวเคลียร์อย่างอ่อน (อนุภาคนำแรง)</td>
-                      <td>สลายตัวเป็นอิเล็กตรอนและปฏิแอนตินิวทริโน</td>
-                    </tr>
-                    <tr>
-                      <td>$e^-$</td>
-                      <td>อนุภาคอิเล็กตรอน หรือรังสีบีตา ($\beta$)</td>
-                      <td>ประจุลบ ($ -1e $)</td>
-                    </tr>
-                    <tr>
-                      <td>$\bar{\nu}_e$</td>
-                      <td>อิเล็กตรอนแอนตินิวทริโน</td>
-                      <td>อนุภาคไร้ประจุ มวลน้อยมาก</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="image-container">
-                <img src="./assets/images/weak-force-beta-decay.svg" alt="กลไกการสลายตัวบีตาและแรงนิวเคลียร์อย่างอ่อน"
-                  loading="lazy">
-                <div class="image-caption">รูปที่ 2.13:
-                  กลไกแรงนิวเคลียร์อย่างอ่อนในการเปลี่ยนชนิดควาร์กดาวน์เป็นควาร์กอัปในการสลายให้อนุภาคบีตา</div>
-              </div>
-
-              <div class="callout callout-insight">
-                <div class="callout-icon">⏳</div>
-                <div class="callout-content">
-                  <div class="callout-title">การประยุกต์ใช้ประโยชน์จากแรงนิวเคลียร์อย่างอ่อน:</div>
-                  <ul style="padding-left: 1.25rem; font-size: 0.9rem;">
-                    <li><strong>การหาอายุทางโบราณคดีด้วยคาร์บอน-14 (Radiocarbon Dating):</strong> นิวเคลียสของ
-                      $^{14}\text{C}$ จะสลายตัวกลายเป็น $^{14}\text{N}$
-                      ด้วยแรงนิวเคลียร์อย่างอ่อนอย่างสม่ำเสมอตามครึ่งชีวิต $5,730$ ปี</li>
-                    <li><strong>ปฏิกิริยานิวเคลียร์ฟิวชันในแกนดวงอาทิตย์:</strong>
-                      การเปลี่ยนโปรตอนเป็นนิวตรอนในวัฏจักรโปรตอน-โปรตอน ทำให้เกิดพลังงานแสงสว่างและแสงแดดส่องมายังโลก
-                    </li>
-                    <li><strong>การแพทย์นิวเคลียร์:</strong> ใช้ไอโซโทปรังสีในการตรวจวินิจฉัยโรคขั้นสูง เช่น การสแกน PET
-                      (Positron Emission Tomography)</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 5.2 Strong Force -->
-          <div>
-            <div class="card">
-              <h3 class="card-title">5.2 แรงนิวเคลียร์อย่างเข้ม (Strong Nuclear Force)</h3>
-              <p>
-                <strong>แรงนิวเคลียร์อย่างเข้ม (Strong Force)</strong> เป็นแรงที่มีความแข็งแกร่งที่สุดในธรรมชาติ
-                มีบทบาทหลัก 2 ระดับ:
-              </p>
-              <ol style="padding-left: 1.25rem; margin-bottom: 1rem; color: var(--neutral-700);">
-                <li><strong>แรงนิวเคลียร์อย่างเข้มระดับมูลฐาน (Fundamental Strong Force):</strong> ยึดเหนี่ยวควาร์ก 3
-                  ตัวให้อยู่รวมกันเป็นโปรตอน ($uud$) และนิวตรอน ($udd$) โดยมี <strong>กลูออน (Gluon)</strong>
-                  เป็นอนุภาคสื่อแรง</li>
-                <li><strong>แรงนิวเคลียร์ตกค้าง (Residual Strong Force):</strong> ยึดเหนี่ยวนิวคลีออน (โปรตอนและนิวตรอน)
-                  ให้อยู่รวมกันภายในนิวเคลียส <strong>เอาชนะแรงผลักทางไฟฟ้าระหว่างประจุบวกของโปรตอน</strong></li>
-              </ol>
-
-              <div class="image-container">
-                <img src="./assets/images/strong-force-quark-nucleus.svg"
-                  alt="แรงนิวเคลียร์อย่างเข้มและเสถียรภาพของนิวเคลียส" loading="lazy">
-                <div class="image-caption">รูปที่ 2.14: โครงสร้างนิวเคลียส ควาร์ก และการเปรียบเทียบ 4
-                  แรงพื้นฐานในธรรมชาติ</div>
-              </div>
-
-              <div class="callout callout-think">
-                <div class="callout-icon">💡</div>
-                <div class="callout-content">
-                  <div class="callout-title">คำถามท้ายบทจากหนังสือเรียน:</div>
-                  <p>
-                    <em>"นิวเคลียสของอะตอม 2 อะตอมที่อยู่ติดกัน จะมีแรงนิวเคลียร์กระทำต่อกันหรือไม่?"</em><br>
-                    <strong>คำตอบ:</strong> <em>ไม่มี</em> เนื่องจากแรงนิวเคลียร์ (แรงนิวเคลียร์อย่างเข้ม)
-                    มีระยะทำการสั้นมากเพียงประมาณ $10^{-15}$ เมตร (ขนาดเส้นผ่านศูนย์กลางของนิวเคลียสเท่านั้น)
-                    เมื่ออยู่นอกนิวเคลียส แรงนี้จะลดลงจนเป็นศูนย์อย่างรวดเร็ว จึงไม่ส่งผลต่ออะตอมข้างเคียง
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 6: สรุปเนื้อหาบทเรียน (Chapter Summary)
-         ==================================================================== -->
-    <section class="lesson-section" id="sec6">
-      <div class="container">
-        <span class="section-badge">สรุปภาพรวมบทเรียน</span>
-        <h2 class="section-title">ตารางเปรียบเทียบ 4 แรงพื้นฐานในธรรมชาติ และสรุปสูตรฟิสิกส์</h2>
-        <p class="section-subtitle">
-          รวบรวมแก่นแท้ของเนื้อหาทั้งหมดในบทที่ 2 สรุปสมบัติ ความแรง อนุภาคนำแรง และสมการฟิสิกส์ที่สำคัญ
-        </p>
-
-        <!-- 4 Forces Matrix Table -->
-        <div class="table-responsive">
-          <table class="custom-table">
-            <thead>
-              <tr>
-                <th>แรงพื้นฐาน (Force)</th>
-                <th>ความแรงสัมพัทธ์</th>
-                <th>ระยะทำการ (Range)</th>
-                <th>อนุภาคสื่อแรง (Carrier)</th>
-                <th>บทบาทและปรากฏการณ์สำคัญในธรรมชาติ</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>1. แรงนิวเคลียร์อย่างเข้ม (Strong)</strong></td>
-                <td><span style="color:#16a34a; font-weight:700;">1 (แรงที่สุด)</span></td>
-                <td>$\approx 10^{-15}\text{ m}$ (ขนาดนิวเคลียส)</td>
-                <td>กลูออน (Gluon)</td>
-                <td>ยึดควาร์กเป็นโปรตอน/นิวตรอน ยึดนิวคลีออนให้อยู่ในนิวเคลียสอย่างเสถียร</td>
-              </tr>
-              <tr>
-                <td><strong>2. แรงแม่เหล็กไฟฟ้า (Electromagnetic)</strong></td>
-                <td>$\approx 10^{-2}$</td>
-                <td>อนันต์ ($\infty$) แปรผกผัน $r^2$</td>
-                <td>โฟตอน (Photon)</td>
-                <td>แรงระหว่างประจุ โครงสร้างอะตอม เคมี สภาพต้านทาน มอเตอร์ และเครื่องกำเนิดไฟฟ้า</td>
-              </tr>
-              <tr>
-                <td><strong>3. แรงนิวเคลียร์อย่างอ่อน (Weak)</strong></td>
-                <td>$\approx 10^{-13}$</td>
-                <td>$\approx 10^{-18}\text{ m}$ (ภายในนิวคลีออน)</td>
-                <td>โบซอน $W^+, W^-, Z^0$</td>
-                <td>การเปลี่ยนชนิดควาร์ก การสลายให้อนุภาคบีตา ฟิวชันในดวงอาทิตย์ การหาอายุคาร์บอน-14</td>
-              </tr>
-              <tr>
-                <td><strong>4. แรงโน้มถ่วง (Gravitational)</strong></td>
-                <td><span style="color:#ea580c; font-weight:700;">$\approx 10^{-38}$ (อ่อนที่สุด)</span></td>
-                <td>อนันต์ ($\infty$) แปรผกผัน $r^2$</td>
-                <td>กราวิตอน (Graviton - ทฤษฎี)</td>
-                <td>ดึงดูดมวล วงโคจรดาวเคราะห์ ดาวเทียม กระแสน้ำขึ้น-น้ำลง และวิวัฒนาการดาราจักร</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <!-- Formula Cheat Cards Grid -->
-        <div class="summary-grid">
-          <div class="summary-card">
-            <div class="summary-card-header">
-              <div class="summary-card-num">1</div>
-              <h4 class="summary-card-title">แรงโน้มถ่วง & วงโคจร</h4>
-            </div>
-            <div class="summary-card-body">
-              <ul>
-                <li>แรงดึงดูดมวล: $F_G = G \frac{m_1 m_2}{r^2}$</li>
-                <li>แรงสู่ศูนย์กลาง: $F_c = \frac{m v^2}{r}$</li>
-                <li>ความเร็ววงโคจร: $v = \sqrt{\frac{G M}{r}}$</li>
-                <li>คาบวงโคจร: $T^2 \propto r^3$ (กฎเคปเลอร์)</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="summary-card">
-            <div class="summary-card-header">
-              <div class="summary-card-num">2</div>
-              <h4 class="summary-card-title">สนามแม่เหล็ก & กระแส</h4>
-            </div>
-            <div class="summary-card-body">
-              <ul>
-                <li>ลวดตรง: หัวแม่มือตาม $I$, นิ้วทั้งสี่วนตาม $B$</li>
-                <li>โซเลนอยด์: $B = \mu_0 n I$ (สนามสม่ำเสมอในแกน)</li>
-                <li>นิ้วทั้งสี่กำตาม $I$, หัวแม่มือชี้ทางขั้วเหนือ N</li>
-                <li>กระแสทิศเดียวกันดูดกัน, สวนทางกันผลักกัน</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="summary-card">
-            <div class="summary-card-header">
-              <div class="summary-card-num">3</div>
-              <h4 class="summary-card-title">แรงแม่เหล็ก & มอเตอร์</h4>
-            </div>
-            <div class="summary-card-body">
-              <ul>
-                <li>แรงกระทำต่อประจุ: $\overset{\rightharpoonup}{F}_B = q(\overset{\rightharpoonup}{v} \times
-                  \overset{\rightharpoonup}{B})$</li>
-                <li>รัศมีวงกลม: $r = \frac{m v}{|q| B}$</li>
-                <li>แรงบนลวดตัวนำ: $F = I L B \sin\theta$</li>
-                <li>คอมมิวเทเตอร์ผ่าซีก: สลับขั้วทุก $180^\circ$ ให้หมุนต่อ</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="summary-card">
-            <div class="summary-card-header">
-              <div class="summary-card-num">4</div>
-              <h4 class="summary-card-title">การเหนี่ยวนำแม่เหล็กไฟฟ้า</h4>
-            </div>
-            <div class="summary-card-body">
-              <ul>
-                <li>ฟาราเดย์: $\mathcal{E} = -N \frac{\Delta \Phi_B}{\Delta t}$</li>
-                <li>เลนซ์: กระแสเหนี่ยวนำต้านการเปลี่ยนแปลงเดิม</li>
-                <li>เตาแม่เหล็ก: เหนี่ยวนำ Eddy Current ในก้นหม้อ</li>
-                <li>หม้อแปลงไฟฟ้า: $\frac{V_1}{V_2} = \frac{N_1}{N_2}$</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION 7: แบบทดสอบวัดความรู้ท้ายบทเรียน (Interactive Quizzes)
-         ==================================================================== -->
-    <section class="quiz-section" id="sec7">
-      <div class="container">
-        <div class="quiz-wrapper">
-          <div style="text-align: center; margin-bottom: 2rem;">
-            <span class="section-badge">วัดผลการเรียนรู้</span>
-            <h2 class="section-title">แบบทดสอบวัดความรู้ท้ายบทเรียน (20 ข้อ)</h2>
-            <p style="color: var(--neutral-600); max-width: 650px; margin: 0 auto;">
-              ทดสอบความเข้าใจทางฟิสิกส์ด้วยข้อสอบปรนัย 4 ตัวเลือก แบ่งออกเป็น 2 ชุดคำถาม
-              แสดงผลทีละ 1 ข้อ พร้อมระบบเฉลยและอธิบายหลักการทางฟิสิกส์ทีละขั้นตอนในทันที
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div id="stars-container"></div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle fade-up" style="animation-delay: 0.2s;">วิทยาศาสตร์โลกและอวกาศ ม.4-6</h2>
+            <h1 class="hero-title fade-up" style="animation-delay: 0.4s;">เอกภพ <br>& <span
+                    class="gradient-text">กาแล็กซี</span></h1>
+            <p class="hero-instructor fade-up" style="animation-delay: 0.6s;">จัดทำโดย <span>ครูสุวรรณษา เดชรักษา</span>
             </p>
-          </div>
-
-          <!-- Quiz Set Switcher Tabs -->
-          <div class="quiz-tabs">
-            <button type="button" class="quiz-tab-btn active" id="quizTabSet1">ชุดที่ 1: แรงโน้มถ่วงและสนามแม่เหล็ก (10
-              ข้อ)</button>
-            <button type="button" class="quiz-tab-btn" id="quizTabSet2">ชุดที่ 2: มอเตอร์ การเหนี่ยวนำ และแรงนิวเคลียร์
-              (10 ข้อ)</button>
-          </div>
-
-          <!-- Main Quiz Card -->
-          <div class="quiz-card">
-
-            <!-- Question Screen -->
-            <div id="quizQuestionScreen">
-              <div class="quiz-header">
-                <span class="quiz-progress-text" id="quizProgressText">ชุดที่ 1 • ข้อที่ 1 จาก 10</span>
-                <span class="quiz-score-live" id="quizScoreLive">คะแนนสะสม: 0 / 0</span>
-              </div>
-
-              <div class="quiz-progress-bar">
-                <div class="quiz-progress-fill" id="quizProgressFill"></div>
-              </div>
-
-              <!-- Question Text -->
-              <h3 class="question-text" id="quizQuestionText">กำลังโหลดคำถาม...</h3>
-
-              <!-- Options Container -->
-              <div class="options-list" id="quizOptionsContainer"></div>
-
-              <!-- Instant Feedback Box -->
-              <div class="feedback-box" id="quizFeedbackBox">
-                <div class="feedback-header" id="quizFeedbackHeader">คำอธิบายทางฟิสิกส์</div>
-                <div class="feedback-desc" id="quizFeedbackDesc"></div>
-              </div>
-
-              <!-- Footer Buttons -->
-              <div class="quiz-footer">
-                <button type="button" id="quizSubmitBtn" class="btn btn-primary" disabled>ยืนยันคำตอบ</button>
-                <button type="button" id="quizNextBtn" class="btn btn-primary" style="display:none;">ข้อถัดไป ➔</button>
-              </div>
+            <div class="hero-btn-container fade-up" style="animation-delay: 0.8s;">
+                <a href="#origin" class="btn primary-btn">เริ่มต้นเรียนรู้</a>
             </div>
-
-            <!-- Quiz Summary Screen -->
-            <div class="quiz-summary-screen" id="quizSummaryScreen">
-              <div class="summary-score-badge" id="summaryScoreBadge">10/10</div>
-              <h3 class="summary-title">สรุปผลการทดสอบของคุณ</h3>
-              <p class="summary-feedback-msg" id="summaryFeedbackMsg">ยอดเยี่ยมมาก!</p>
-
-              <!-- Detailed Question Breakdown -->
-              <div class="summary-breakdown-list" id="summaryBreakdown"></div>
-
-              <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-top:2rem;">
-                <button type="button" id="quizRetryBtn" class="btn btn-outline">🔄 ทำแบบทดสอบชุดนี้อีกครั้ง</button>
-                <button type="button" id="quizNextSetBtn" class="btn btn-primary">⏩ ทำแบบทดสอบชุดถัดไป</button>
-              </div>
-            </div>
-
-          </div>
         </div>
-      </div>
+    </header>
+
+    <!-- Origin & Evolution -->
+    <section class="section" id="origin">
+        <div class="container">
+            <h2 class="section-title">การกำเนิดและวิวัฒนาการ<span class="gradient-text">ของเอกภพ</span></h2>
+            <p class="section-desc">ทฤษฎีบิกแบง (Big Bang Theory) เป็นทฤษฎีที่ได้รับการยอมรับมากที่สุดในปัจจุบัน
+                อธิบายว่าเอกภพกำเนิดจากจุดที่มีขนาดเล็กมาก มีความหนาแน่นและอุณหภูมิสูงมาก ก่อนที่จะขยายตัวและเย็นตัวลง
+                จนเกิดเป็นสสารและโครงสร้างระดับมหาภาคอย่างกาแล็กซี</p>
+
+            <!-- Timeline Static Image -->
+            <div class="timeline-image-wrapper" style="text-align: center; margin-bottom: 3rem;">
+                <img src="./image/timeline.jpg" alt="แผนภาพไทม์ไลน์วิวัฒนาการเอกภพ"
+                    style="max-width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            </div>
+
+            <div class="interactive-container">
+                <div class="interactive-header">
+                    <h3>2D Animation: ไทม์ไลน์วิวัฒนาการเอกภพ</h3>
+                    <p>เลื่อนแถบด้านล่าง หรือคลิกที่ปุ่มเหตุการณ์ เพื่อดูการเปลี่ยนแปลงของเอกภพ</p>
+                </div>
+
+                <!-- Timeline Animation Canvas/View -->
+                <div class="timeline-view" id="timeline-view">
+                    <!-- Dynamic Universe Body -->
+                    <div class="universe-core" id="universe-core"></div>
+                    <div class="universe-particles" id="universe-particles"></div>
+
+                    <div class="timeline-infobox" id="info-box">
+                        <h4 id="info-time">0 วินาที</h4>
+                        <h3 class="gradient-text" id="info-title">เกิดบิกแบง (Big Bang)</h3>
+                        <p id="info-desc">จุดเริ่มต้นของเวลาและสสาร เอกภพมีอุณหภูมิและความหนาแน่นเป็นอนันต์</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Controls -->
+                <div class="timeline-controls">
+                    <input type="range" id="time-slider" class="range-slider" min="0" max="5" value="0" step="1">
+                    <div class="timeline-stops">
+                        <button class="stop-btn" data-step="0">บิกแบง</button>
+                        <button class="stop-btn" data-step="1">10<sup>-43</sup>s</button>
+                        <button class="stop-btn" data-step="2">3 นาที</button>
+                        <button class="stop-btn" data-step="3">380,000 ปี</button>
+                        <button class="stop-btn" data-step="4">1 พันล้านปี</button>
+                        <button class="stop-btn" data-step="5">ปัจจุบัน</button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-  </main>
+    <!-- Evidence of Big Bang -->
+    <section class="section bg-darker" id="evidence">
+        <div class="container">
+            <h2 class="section-title">หลักฐานที่สนับสนุน<span class="gradient-text">ทฤษฎีบิกแบง</span></h2>
 
-  <!-- Site Footer with Prominent Credit -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <h4>แรงในธรรมชาติ • ฟิสิกส์ ม.5</h4>
-          <p>
-            เว็บไซต์สื่อการเรียนรู้ฟิสิกส์แบบมีปฏิสัมพันธ์ (Interactive Physics EdTech)
-            ออกแบบตามหลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี
-          </p>
-          <div class="footer-credit-box">
-            <div class="footer-credit-title">จัดทำโดย ครูสุวรรณษา เดชรักษา</div>
-            <div class="footer-credit-sub">กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</div>
-          </div>
+            <div class="card-grid">
+                <!-- Expansion Evidence -->
+                <div class="glass-card">
+                    <div class="card-icon">📈</div>
+                    <h3>การขยายตัวของเอกภพ</h3>
+                    <p><strong>กฎฮับเบิล (Hubble's Law):</strong> เอ็ดวิน ฮับเบิล
+                        พบว่ากาแล็กซีที่อยู่ไกลออกไปมีความเร็วถอยห่างจากเรามากกว่ากาแล็กซีที่อยู่ใกล้
+                        ซึ่งแปลว่าเอกภพกำลังขยายตัวอยู่ในทุกทิศทางเหมือนลูกโป่งที่ถูกเป่าลม</p>
+                    <div class="diagram-placeholder expansion-anim">
+                        <div class="balloon-dot dot-1"></div>
+                        <div class="balloon-dot dot-2"></div>
+                        <div class="balloon-dot dot-3"></div>
+                        <div class="balloon-grid"></div>
+                    </div>
+                </div>
+
+                <!-- CMB Evidence -->
+                <div class="glass-card">
+                    <div class="card-icon">📻</div>
+                    <h3>ไมโครเวฟพื้นหลัง (CMB)</h3>
+                    <p><strong>Cosmic Microwave Background:</strong>
+                        คลื่นแม่เหล็กไฟฟ้าที่ยังหลงเหลือจากช่วงเวลาที่เอกภพมีอายุ 380,000 ปี หลังบิกแบง
+                        สอดคล้องกับการคำนวณอุณหภูมิที่เย็นลงเหลือประมาณ 2.73 เคลวินในปัจจุบัน</p>
+                    <div class="image-wrapper">
+                        <img src="./image/Cosmic_Microwave_Background_CMB.jpeg" alt="ไมโครเวฟพื้นหลังจากอวกาศ (CMB)"
+                            loading="lazy" decoding="async" style="border-radius: 8px; width: 100%;">
+                        <div class="caption">แผนที่ CMB จากดาวเทียม WMAP แสดงการกระจายตัวของอุณหภูมิในเอกภพยุคต้น</div>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="footer-links">
-          <h5>สารบัญบทเรียน</h5>
-          <ul>
-            <li><a href="#sec1">1. แรงโน้มถ่วงและการโคจร</a></li>
-            <li><a href="#sec2">2. สนามแม่เหล็กรอบลวดตัวนำ</a></li>
-            <li><a href="#sec3">3. แรงแม่เหล็กและมอเตอร์ไฟฟ้า</a></li>
-            <li><a href="#sec4">4. การเหนี่ยวนำแม่เหล็กไฟฟ้า</a></li>
-            <li><a href="#sec5">5. แรงนิวเคลียร์อย่างอ่อนและแรงนิวเคลียร์อย่างเข้มในนิวเคลียส</a></li>
-            <li><a href="#sec6">6. สรุปเปรียบเทียบ 4 แรงพื้นฐาน</a></li>
-            <li><a href="#sec7">7. แบบทดสอบวัดความรู้ 20 ข้อ</a></li>
-          </ul>
+    <!-- Galaxies -->
+    <section class="section" id="galaxies">
+        <div class="container">
+            <h2 class="section-title">กาแล็กซี <span class="gradient-text">(Galaxies)</span></h2>
+            <p class="section-desc">การจำแนกประเภทของกาแล็กซีตามสัณฐานฮับเบิล (Hubble sequence)
+                เป็นระบบจัดหมวดหมู่ที่เสนอโดย เอ็ดวิน ฮับเบิล ในปี ค.ศ. 1926 โดยแบ่งกาแล็กซีตามรูปร่างปรากฏ 4 กลุ่มหลัก
+            </p>
+
+            <!-- ชนิดกาแลคซี่ -->
+            <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin-bottom: 2.5rem;">
+                <div style="flex: 1 1 340px; max-width: 560px; text-align: center;">
+                    <img src="./image/ชนิดกาแลคซี่.jpg" alt="ชนิดกาแลคซี่" loading="lazy"
+                        style="width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.5);">
+                    <p style="margin-top: 0.75rem; color: var(--text-muted, #aaa); font-size: 0.9rem;">
+                        การจำแนกชนิดของกาแล็กซีตามรูปร่าง</p>
+                </div>
+                <div style="flex: 1 1 340px; max-width: 560px; text-align: center;">
+                    <img src="./image/ประเภทของกาแล็กซี.jpg" alt="ประเภทของกาแล็กซี" loading="lazy"
+                        style="width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.5);">
+                    <p style="margin-top: 0.75rem; color: var(--text-muted, #aaa); font-size: 0.9rem;">
+                        แผนภาพลำดับฮับเบิล (Hubble Tuning Fork Diagram)</p>
+                </div>
+            </div>
+
+            <div class="galaxy-grid">
+                <!-- 1. กาแล็กซีรูปวงรี (รวม 2 รูปในช่องเดียว) -->
+                <div class="galaxy-card">
+                    <div style="display: flex; gap: 4px;">
+                        <img src="./image/กาแล็กซีรูปวงรี (Elliptical Galaxy) A_galactic_mega-merger.jpg"
+                            alt="กาแล็กซีรูปวงรี - galactic mega-merger" loading="lazy" decoding="async"
+                            style="width: 50%; height: 160px; object-fit: cover; border-bottom: 2px solid var(--primary);">
+                        <img src="./image/กาแล็กซีรูปวงรี (Elliptical Galaxy) IC_1101.jpg" alt="กาแล็กซีรูปวงรี IC 1101"
+                            loading="lazy" decoding="async"
+                            style="width: 50%; height: 160px; object-fit: cover; border-bottom: 2px solid var(--primary);">
+                    </div>
+                    <div class="galaxy-info">
+                        <h3>1. กาแล็กซีรูปวงรี (Elliptical)</h3>
+                        <p>มีรูปร่างกลมจนถึงรีแบน (E0-E7) ไม่มีโครงสร้างจานแขนกังหัน
+                            มักประกอบด้วยดาวฤกษ์เก่าแก่สีแดงและมีฝุ่นก๊าซในปริมาณน้อยมาก ตัวอย่าง: <strong>M87</strong>
+                            (ซ้าย) และ <strong>IC 1101</strong> — หนึ่งในกาแล็กซีที่ใหญ่ที่สุดที่รู้จัก
+                            เส้นผ่านศูนย์กลางกว่า 6 ล้านปีแสง (ขวา)</p>
+                    </div>
+                </div>
+                <!-- 2. กาแล็กซีรูปเลนส์ -->
+                <div class="galaxy-card">
+                    <img src="./image/กาแล็กซีรูปเลนส์ (Lenticular).jpg" alt="กาแล็กซีรูปเลนส์" loading="lazy"
+                        decoding="async" style="background: black; max-width: 100%; height: auto;">
+                    <div class="galaxy-info">
+                        <h3>2. กาแล็กซีรูปเลนส์ (Lenticular)</h3>
+                        <p>สัณฐานกึ่งกลางระหว่างวงรีและกังหัน (S0/SB0) มีส่วนป่องตรงกลางและมีจาน
+                            แต่ไม่มีแขนกังหันที่ชัดเจน อัตราเกิดดาวฤกษ์ใหม่ต่ำ ตัวอย่าง: กาแล็กซีหมวกปีก (Sombrero)</p>
+                    </div>
+                </div>
+                <!-- 3. กาแล็กซีกังหัน -->
+                <div class="galaxy-card">
+                    <img src="./image/กาแล็กซีกังหัน (Spiral).jpg" alt="กาแล็กซีกังหัน" loading="lazy" decoding="async"
+                        style="max-width: 100%; height: auto;">
+                    <div class="galaxy-info">
+                        <h3>3. กาแล็กซีกังหัน (Spiral)</h3>
+                        <p>ลักษณะคล้ายจานแบน ตรงกลางป่อง มีแขนยื่นออกมาหมุนวน อุดมไปด้วยสสารระหว่างดาวและดาวฤกษ์เกิดใหม่
+                            ตัวอย่าง: ทางช้างเผือก (ชนิดมีคาน), แอนโดรเมดา</p>
+                    </div>
+                </div>
+                <!-- 4. กาแล็กซีไร้รูปทรง -->
+                <div class="galaxy-card">
+                    <img src="./image/กาแล็กซีไร้รูปทรง (Irregular).jpg" alt="กาแล็กซีไร้รูปทรง" loading="lazy"
+                        decoding="async" style="max-width: 100%; height: 55%;">
+                    <div class="galaxy-info">
+                        <h3>4. กาแล็กซีไร้รูปทรง (Irregular)</h3>
+                        <p>ไม่มีรูปร่างเรขาคณิตที่ชัดเจน (Irr) มักมีขนาดเล็ก
+                            มีสสารระหว่างดาวจำนวนมากและมีการก่อตัวของดาวฤกษ์หนาแน่น ตัวอย่าง: เมฆแมเจลแลนใหญ่</p>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="footer-refs">
-          <h5>เอกสารและแหล่งอ้างอิง</h5>
-          <ul>
-            <li>หนังสือเรียนรายวิชาพื้นฐานวิทยาศาสตร์และเทคโนโลยี วิทยาศาสตร์กายภาพ ม.5 เล่ม 2 (สสวท.)</li>
-            <li>คู่มือครูรายวิชาพื้นฐานวิทยาศาสตร์กายภาพ ชั้นมัธยมศึกษาปีที่ 5 บทที่ 2 แรงในธรรมชาติ</li>
-            <li>มาตรฐานการเรียนรู้ ว 2.2 เข้าใจธรรมชาติของแรงในชีวิตประจำวัน ผลของแรง การเคลื่อนที่แบบต่าง ๆ</li>
-            <li>KaTeX Math Engine (LaTeX Web Component)</li>
-            <li>HTML5 Canvas 2D Physics Rendering Engine</li>
-          </ul>
+    <!-- Milky Way -->
+    <section class="section bg-darker" id="milky-way">
+        <div class="container">
+            <h2 class="section-title">กาแล็กซี<span class="gradient-text">ทางช้างเผือก</span></h2>
+            <p class="section-desc">กาแล็กซีที่เรดิโอระบบสุริยะของเราอาศัยอยู่ เป็นกาแล็กซีกังหันแบบมีคาน (Barred Spiral
+                Galaxy)</p>
+
+            <div class="mw-container">
+                <!-- Top View -->
+                <div class="mw-diagram glass-card">
+                    <h3>มุมมองด้านบน (Top View)</h3>
+                    <div class="diagram-box">
+                        <img src="./image/Milky_Way_Arms.svg2.jpg" class="mw-bg" alt="กาแล็กซีทางช้างเผือก มุมมองด้านบน"
+                            loading="lazy" decoding="async"
+                            style="border-radius: 12px; height: 120%; object-fit: contain;">
+                        <!-- Pointers -->
+                    </div>
+                    <!-- Milky Way Arms diagram -->
+                    <div style="margin-top: 1.25rem; text-align: center;">
+                        <img src="./image/Milky_Way_Arms.svg.png" alt="แขนกังหันของทางช้างเผือก" loading="lazy"
+                            decoding="async"
+                            style="width: 100%; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,0.45);">
+                        <p style="margin-top: 0.6rem; color: var(--text-muted, #aaa); font-size: 0.88rem;">
+                            แผนที่แขนกังหันของทางช้างเผือก: แขนนอร์มา, แขนสกูตัม-เซนทอร์รัส, แขนคาไรนา-ซาจิทาเรียส,
+                            แขนโอไรออน (ที่ระบบสุริยะอยู่) และแขนเพอร์ซีอัส</p>
+                    </div>
+                    <ul class="mw-facts">
+                        <li><strong>เส้นผ่านศูนย์กลาง:</strong> ประมาณ 100,000 ปีแสง</li>
+                        <li><strong>ระบบสุริยะ:</strong> อยู่ห่างจากศูนย์กลาง ~30,000 ปีแสง (บนแขนโอไรออน)</li>
+                    </ul>
+                </div>
+
+                <!-- Side View with real image -->
+                <div class="mw-diagram glass-card">
+                    <h3>มุมมองด้านข้าง (Side View)</h3>
+                    <div class="diagram-box" style="padding: 0; overflow: hidden;">
+                        <img src="./image/องค์ประกอบ กาแล็กซีทางช้างเผือก.jpg"
+                            alt="องค์ประกอบกาแล็กซีทางช้างเผือก มุมมองด้านข้าง" loading="lazy" decoding="async"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;">
+                    </div>
+                    <div style="margin-top: 1.25rem; text-align: center;">
+                        <img src="./image/Milky_Way_side_view.png"
+                            alt="กาแล็กซีทางช้างเผือก มุมมองด้านข้าง แสดงโครงสร้างชั้น" loading="lazy" decoding="async"
+                            style="width: 100%; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,0.35);">
+                        <p style="margin-top: 0.6rem; color: var(--text-muted); font-size: 0.88rem;">มุมมองด้านข้าง
+                            แสดงโครงสร้างจาน (Disk) ส่วนป่อง (Bulge) และเฮโล (Halo) ของทางช้างเผือก</p>
+                    </div>
+                    <ul class="mw-facts">
+                        <li><strong>ส่วนป่อง (Bulge):</strong> หนาแน่นด้วยดาวฤกษ์อายุมาก</li>
+                        <li><strong>จาน (Disk):</strong> บริเวณที่มีแก็ส ฝุ่น และดาวฤกษ์อายุน้อย</li>
+                        <li><strong>เฮโล (Halo):</strong> ทรงกลมล้อมรอบ มีกระจุกดาวทรงกลมกระจายตัวอยู่</li>
+                    </ul>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
 
-      <div class="footer-bottom">
-        <div>&copy; 2026 บทเรียนออนไลน์วิทยาศาสตร์กายภาพ ม.5 • พัฒนาเพื่อการศึกษาไทย</div>
-        <div>พร้อมใช้งานบน GitHub Pages ทันที</div>
-      </div>
-    </div>
-  </footer>
+    <!-- Quiz Section -->
+    <section class="section" id="quiz">
+        <div class="container">
+            <h2 class="section-title">แบบทดสอบความรู้ <span class="gradient-text">(Quiz)</span></h2>
+            <p class="section-desc">ทดสอบความเข้าใจเรื่องเอกภพและกาแล็กซี (จำนวน 10 ข้อ)</p>
 
-  <!-- Application Logic -->
-  <script src="app.js"></script>
+            <div class="quiz-container glass-card">
+                <div id="quiz-ui">
+                    <div class="quiz-header">
+                        <span id="quiz-progress">ข้อ 1 / 10</span>
+                        <div class="score-display">คะแนน: <span id="quiz-score">0</span></div>
+                    </div>
+
+                    <div class="quiz-body">
+                        <h3 id="quiz-question">กำลังโหลดคำถาม...</h3>
+                        <div class="quiz-options" id="quiz-options">
+                            <!-- Options will be populated by JS -->
+                        </div>
+                        <div id="quiz-explanation" class="quiz-explanation hidden">
+                        </div>
+                    </div>
+
+                    <div class="quiz-footer">
+                        <button id="next-question-btn" class="btn primary-btn hidden">ข้อถัดไป</button>
+                    </div>
+                </div>
+
+                <div id="quiz-result" class="hidden text-center">
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">สรุปคะแนนของคุณ</h3>
+                    <div class="final-score" id="final-score">0 / 10</div>
+                    <p id="passing-status" class="passing-status"></p>
+                    <button id="restart-quiz-btn" class="btn primary-btn"
+                        style="margin-top: 2rem;">ทำแบบทดสอบอีกครั้ง</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <h3>สื่อการเรียนการสอนรายวิชาวิทยาศาสตร์โลกและอวกาศ (ดาราศาสตร์)</h3>
+            <p>เนื้อหาสำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 4 - 6</p>
+            <div class="footer-credit">
+                <span>จัดทำโดย</span> <strong>ครูสุวรรณษา เดชรักษา</strong>
+            </div>
+            <p class="copyright">&copy; <span id="year"></span> สงวนลิขสิทธิ์</p>
+        </div>
+    </footer>
+
+    <script src="./main.js" defer></script>
 </body>
 
 </html>
