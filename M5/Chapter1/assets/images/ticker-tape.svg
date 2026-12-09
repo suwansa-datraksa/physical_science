@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="320" viewBox="0 0 800 320">
+  <defs>
+    <clipPath id="clip-path-1">
+      <path d="M742.8 89 L754.8 89 L754.8 101 L742.8 101 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path d="M742.8 169 L754.8 169 L754.8 181 L742.8 181 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path d="M742.8 249 L754.8 249 L754.8 261 L742.8 261 Z"/>
+    </clipPath>
+  </defs>
+  <title>ticker-tape.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M12 0 L788 0 C794.627 0 800 5.373 800 12 L800 308 C800 314.627 794.627 320 788 320 L12 320 C5.373 320 0 314.627 0 308 L0 12 C0 5.373 5.373 0 12 0 Z" fill="#ffffff" stroke="#e2e8f0"/>
+    <text transform="matrix(1 0 0 1 400 32)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="16" font-weight="bold" fill="#1e293b" text-anchor="middle"><tspan x="0" y="0">การวิเคราะห์การเคลื่อนที่จากจุดบนแถบกระดาษเคาะสัญญาณเวลา (Ticker Tape)</tspan></text>
+    <text transform="matrix(1 0 0 1 400 52)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="13" fill="#475569" text-anchor="middle"><tspan x="0" y="0">คันเคาะสั่นด้วยความถี่คงตัว 50 ครั้งต่อวินาที (ช่วงเวลาแต่ละช่วงจุดเท่ากับ 1/50 วินาที)</tspan></text>
+    <g>
+      <text transform="matrix(1 0 0 1 40 91)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="16" font-weight="bold" fill="#1e293b"><tspan x="0" y="0">1. อัตราเร็วคงตัว (Constant Speed: a = 0)</tspan></text>
+      <text transform="matrix(1 0 0 1 440 91)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="13" fill="#475569"><tspan x="0" y="0">ระยะห่างระหว่างจุดเท่ากันสม่ำเสมอตลอดแถบ</tspan></text>
+      <polygon class="tape" points="40,101 760,101 760,137 40,137" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 2"/>
+      <circle class="dot" cx="80" cy="119" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="160" cy="119" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="240" cy="119" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="320" cy="119" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="400" cy="119" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="480" cy="119" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="560" cy="119" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="640" cy="119" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="720" cy="119" r="4.5" fill="#dc2626"/>
+      <line class="arrow" x1="720" y1="95" x2="750" y2="95" fill="#000000" stroke="#2563eb" stroke-width="2"/>
+      <g clip-path="url(#clip-path-1)">
+        <polygon points="742.8,90.2 754.8,95 742.8,99.8" fill="#2563eb"/>
+      </g>
+      <text transform="matrix(1 0 0 1 720 89)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="12" font-weight="600" fill="#2563eb"><tspan x="0" y="0">ทิศการดึง</tspan></text>
+    </g>
+    <g>
+      <text transform="matrix(1 0 0 1 40 251.917)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="16" font-weight="bold" fill="#1e293b"><tspan x="0" y="0">3. อัตราเร็วเพิ่มขึ้น (ความเร่ง a &gt; 0)</tspan></text>
+      <text transform="matrix(1 0 0 1 440 251)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="13" fill="#475569"><tspan x="0" y="0">ระยะห่างระหว่างจุดเพิ่มขึ้นเรื่อย ๆ ในทิศที่ดึง</tspan></text>
+      <polygon class="tape" points="40,181 760,181 760,217 40,217" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 2"/>
+      <circle class="dot" cx="80" cy="199" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="100" cy="199" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="135" cy="199" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="190" cy="199" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="265" cy="199" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="365" cy="199" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="490" cy="199" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="640" cy="199" r="4.5" fill="#dc2626"/>
+      <line class="arrow" x1="720" y1="175" x2="750" y2="175" fill="#000000" stroke="#2563eb" stroke-width="2"/>
+      <g clip-path="url(#clip-path-2)">
+        <polygon points="742.8,170.2 754.8,175 742.8,179.8" fill="#2563eb"/>
+      </g>
+      <text transform="matrix(1 0 0 1 720 169)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="12" font-weight="600" fill="#2563eb"><tspan x="0" y="0">ทิศการดึง</tspan></text>
+    </g>
+    <g>
+      <text transform="matrix(1 0 0 1 40 171.917)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="16" font-weight="bold" fill="#1e293b"><tspan x="0" y="0">2. อัตราเร็วลดลง (ความเร่งตรงข้ามการเคลื่อนที่ a &lt; 0)</tspan></text>
+      <text transform="matrix(1 0 0 1 440 171)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="13" fill="#475569"><tspan x="0" y="0">ระยะห่างระหว่างจุดแคบลงเรื่อย ๆ ตามการเคลื่อนที่</tspan></text>
+      <polygon class="tape" points="40,261 760,261 760,297 40,297" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 2"/>
+      <circle class="dot" cx="80" cy="279" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="230" cy="279" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="355" cy="279" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="455" cy="279" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="530" cy="279" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="585" cy="279" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="625" cy="279" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="655" cy="279" r="4.5" fill="#dc2626"/>
+      <circle class="dot" cx="675" cy="279" r="4.5" fill="#dc2626"/>
+      <line class="arrow" x1="720" y1="255" x2="750" y2="255" fill="#000000" stroke="#2563eb" stroke-width="2"/>
+      <g clip-path="url(#clip-path-3)">
+        <polygon points="742.8,250.2 754.8,255 742.8,259.8" fill="#2563eb"/>
+      </g>
+      <text transform="matrix(1 0 0 1 720 249)" x="0" y="0" xml:space="preserve" font-family="Prompt, sans-serif" font-size="12" font-weight="600" fill="#2563eb"><tspan x="0" y="0">ทิศการดึง</tspan></text>
+    </g>
+  </g>
+</svg>

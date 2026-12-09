@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="360" viewBox="0 0 800 360">
+  <defs>
+    <clipPath id="clip-path-1">
+      <path d="M354.2 81 L372.2 81 L372.2 99 L354.2 99 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path d="M289 144.2 L289 162.2 L271 162.2 L271 144.2 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path d="M399 269.2 L399 287.2 L381 287.2 L381 269.2 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path d="M335.8 209 L317.8 209 L317.8 191 L335.8 191 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <path d="M161 130.8 L161 112.8 L179 112.8 L179 130.8 Z"/>
+    </clipPath>
+    <clipPath id="clip-path-6">
+      <path d="M224.2 191 L242.2 191 L242.2 209 L224.2 209 Z"/>
+    </clipPath>
+  </defs>
+  <title>circular-motion.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M12 0 L788 0 C794.627 0 800 5.373 800 12 L800 348 C800 354.627 794.627 360 788 360 L12 360 C5.373 360 0 354.627 0 348 L0 12 C0 5.373 5.373 0 12 0 Z" fill="#ffffff" stroke="#e2e8f0"/>
+    <text transform="matrix(1 0 0 1 400 30)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="26" font-weight="bold" fill="#1e293b" text-anchor="middle"><tspan x="0" y="0">การเคลื่อนที่แบบวงกลม (Circular Motion)</tspan></text>
+    <text transform="matrix(1 0 0 1 399 50.95)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="17" fill="#475569" text-anchor="middle"><tspan x="0" y="0">แรงลัพธ์และควาเร่งมีทิศพุ่งเข้าสู่ศูนย์กลางเสมอ ส่วนความเร็วอยู่ในแนวเส้นสัมผัสตั้งฉากกับแรง</tspan></text>
+    <path class="circle-path" d="M390 200 C390 260.751 340.751 310 280 310 C219.249 310 170 260.751 170 200 C170 139.249 219.249 90 280 90 C340.751 90 390 139.249 390 200 Z" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+    <circle cx="280" cy="200" r="5" fill="#0f172a"/>
+    <rect class="badge-bg" x="235" y="212" width="90" height="20" fill="#ffffff" stroke="#cbd5e1"/>
+    <text transform="matrix(1 0 0 1 280 226)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="19" fill="#64748b" text-anchor="middle"><tspan x="0" y="0">จุดศูนย์กลาง (O)</tspan></text>
+    <circle cx="280" cy="90" r="8" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
+    <line class="v-arr" x1="280" y1="90" x2="365" y2="90" fill="#000000" stroke="#2563eb" stroke-width="3"/>
+    <g clip-path="url(#clip-path-1)">
+      <polygon points="354.2,82.8 372.2,90 354.2,97.2" fill="#2563eb"/>
+    </g>
+    <rect class="badge-bg" x="375" y="78" width="80" height="24" fill="#ffffff" stroke="#93c5fd"/>
+    <text transform="matrix(1 0 0 1 415 96)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="19" font-weight="bold" fill="#2563eb" text-anchor="middle"><tspan x="0" y="0">v (ความเร็ว)</tspan></text>
+    <line class="fc-arr" x1="280" y1="90" x2="280" y2="155" fill="#000000" stroke="#dc2626" stroke-width="3"/>
+    <g clip-path="url(#clip-path-2)">
+      <polygon points="287.2,144.2 280,162.2 272.8,144.2" fill="#dc2626"/>
+    </g>
+    <rect class="badge-bg" x="290" y="132" width="60" height="22" fill="#ffffff" stroke="#fca5a5"/>
+    <text transform="matrix(1 0 0 1 320 147)" x="2.147" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="19" font-weight="bold" fill="#dc2626" text-anchor="middle"><tspan x="2.147" y="0">F  , a </tspan></text>
+    <circle cx="390" cy="200" r="8" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
+    <line class="v-arr" x1="390" y1="200" x2="390" y2="280" fill="#000000" stroke="#2563eb" stroke-width="3"/>
+    <g clip-path="url(#clip-path-3)">
+      <polygon points="397.2,269.2 390,287.2 382.8,269.2" fill="#2563eb"/>
+    </g>
+    <rect class="badge-bg" x="376" y="285" width="28" height="20" fill="#ffffff" stroke="#93c5fd"/>
+    <text transform="matrix(1 0 0 1 390 299)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="19" font-weight="bold" fill="#2563eb" text-anchor="middle"><tspan x="0" y="0">v</tspan></text>
+    <line class="fc-arr" x1="390" y1="200" x2="325" y2="200" fill="#000000" stroke="#dc2626" stroke-width="3"/>
+    <g clip-path="url(#clip-path-4)">
+      <polygon points="335.8,207.2 317.8,200 335.8,192.8" fill="#dc2626"/>
+    </g>
+    <rect class="badge-bg" x="328" y="173" width="55" height="20" fill="#ffffff" stroke="#fca5a5"/>
+    <text transform="matrix(1 0 0 1 355 187)" x="2.147" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="19" font-weight="bold" fill="#dc2626" text-anchor="middle"><tspan x="2.147" y="0">F  , a </tspan></text>
+    <circle cx="170" cy="200" r="8" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
+    <line class="v-arr" x1="170" y1="200" x2="170" y2="120" fill="#000000" stroke="#2563eb" stroke-width="3"/>
+    <g clip-path="url(#clip-path-5)">
+      <polygon points="162.8,130.8 170,112.8 177.2,130.8" fill="#2563eb"/>
+    </g>
+    <rect class="badge-bg" x="156" y="96" width="28" height="20" fill="#ffffff" stroke="#93c5fd"/>
+    <text transform="matrix(1 0 0 1 170 109)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="19" font-weight="bold" fill="#2563eb" text-anchor="middle"><tspan x="0" y="0">v</tspan></text>
+    <line class="fc-arr" x1="170" y1="200" x2="235" y2="200" fill="#000000" stroke="#dc2626" stroke-width="3"/>
+    <g clip-path="url(#clip-path-6)">
+      <polygon points="224.2,192.8 242.2,200 224.2,207.2" fill="#dc2626"/>
+    </g>
+    <rect class="badge-bg" x="190" y="175" width="35" height="20" fill="#ffffff" stroke="#fca5a5"/>
+    <text transform="matrix(1 0 0 1 207 188)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="19" font-weight="bold" fill="#dc2626" text-anchor="middle"><tspan x="0" y="0">F</tspan></text>
+    <polyline points="292,90 292,102 280,102" fill="none" stroke="#64748b" stroke-width="1.5"/>
+    <g>
+      <path d="M505.072 85 L739.072 85 C743.49 85 747.072 88.582 747.072 93 L747.072 307 C747.072 311.418 743.49 315 739.072 315 L505.072 315 C500.654 315 497.072 311.418 497.072 307 L497.072 93 C497.072 88.582 500.654 85 505.072 85 Z" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text transform="matrix(1 0 0 1 517.072 115)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="24" font-weight="bold" fill="#0f172a"><tspan x="0" y="0">หลักการสำคัญ:</tspan></text>
+      <text transform="matrix(1 0 0 1 517.072 143)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="20" fill="#334155"><tspan x="0" y="0">• </tspan><tspan x="8.64" y="0" font-weight="bold" fill="#dc2626">แรงสู่ศูนย์กลาง (F )</tspan></text>
+      <text transform="matrix(1 0 0 1 529.072 165)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="18" fill="#64748b"><tspan x="0" y="0">ทิศเข้าหาจุดศูนย์กลางเสมอ</tspan></text>
+      <text transform="matrix(1 0 0 1 517.072 195)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="20" fill="#334155"><tspan x="0" y="0">• </tspan><tspan x="8.64" y="0" font-weight="bold" fill="#dc2626">ความเร่งสู่ศูนย์กลาง (a )</tspan></text>
+      <text transform="matrix(1 0 0 1 529.072 215)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="18" fill="#64748b"><tspan x="0" y="0">ทิศทางเดียวกับแรงสู่ศูนย์กลาง</tspan></text>
+      <text transform="matrix(1 0 0 1 517.072 245)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="20" fill="#334155"><tspan x="0" y="0">• </tspan><tspan x="8.64" y="0" font-weight="bold" fill="#2563eb">ความเร็วขณะหนึ่ง (v)</tspan></text>
+      <text transform="matrix(1 0 0 1 529.072 265)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="18" fill="#64748b"><tspan x="0" y="0">มีทิศสัมผัสกับส่วนโค้ง และ</tspan></text>
+      <text transform="matrix(1 0 0 1 529.072 285.504)" x="0" y="0" xml:space="preserve" font-family="&apos;TH Sarabun New&apos;, sans-serif" font-size="18" font-weight="bold" font-style="italic" fill="#059669"><tspan x="0" y="0">ตั้งฉาก (90°) กับแรงสู่ศูนย์กลาง</tspan></text>
+    </g>
+    <text transform="matrix(1 0 0 1 359.2 190.55)" x="1.695" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle"><tspan x="1.695" y="0">c      c </tspan></text>
+    <text transform="matrix(1 0 0 1 325 150.25)" x="1.695" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle"><tspan x="1.695" y="0">c      c </tspan></text>
+    <text transform="matrix(1 0 0 1 209.375 191.25)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle"><tspan x="0" y="0">c</tspan></text>
+    <text transform="matrix(1 0 0 1 623.674 146.5)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle"><tspan x="0" y="0">c</tspan></text>
+    <text transform="matrix(1 0 0 1 653.26 197.8)" x="0" y="0" xml:space="preserve" font-family="&apos;TH SarabunPSK&apos;, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle"><tspan x="0" y="0">c</tspan></text>
+  </g>
+</svg>
