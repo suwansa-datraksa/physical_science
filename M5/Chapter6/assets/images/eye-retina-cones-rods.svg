@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="100%" height="auto" role="img" aria-labelledby="title-eye desc-eye">
+  <title id="title-eye">รูป 6.3 ส่วนประกอบของนัยน์ตามนุษย์ จอตา เซลล์รูปแท่ง และเซลล์รูปกรวย</title>
+  <desc id="desc-eye">โครงสร้างนัยน์ตามนุษย์แสดงเลนส์ตา จอตา (Retina) เส้นประสาทตา และรายละเอียดเซลล์รูปแท่งกับเซลล์รูปกรวย 3 ชนิดที่ไวต่อแสงสีน้ำเงิน เขียว แดง</desc>
+  <defs>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <radialGradient id="eyeVitreous" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="82%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="420" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="480" y="38" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="18" font-weight="700" fill="#0f172a">รูป 6.3 ส่วนประกอบของนัยน์ตามนุษย์ บริเวณจอตา เซลล์รูปแท่ง และเซลล์รูปกรวย</text>
+
+  <!-- Left Panel: Eye Cross Section -->
+  <rect x="20" y="56" width="440" height="344" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="240" y="84" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15" font-weight="700" fill="#0369a1">โครงสร้างของนัยน์ตาและการเกิดภาพบนจอตา</text>
+
+  <!-- Light rays entering eye -->
+  <line x1="36" y1="196" x2="128" y2="196" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arr-sky)"/>
+  <line x1="36" y1="244" x2="128" y2="244" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arr-sky)"/>
+  <text x="72" y="182" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" font-weight="700" fill="#b45309">แสงจากวัตถุ</text>
+
+  <!-- Eyeball Outer Sclera & Retina -->
+  <circle cx="242" cy="220" r="102" fill="url(#eyeVitreous)" stroke="#94a3b8" stroke-width="7"/>
+  <!-- Retina arc at back -->
+  <path d="M 225 121 A 99 99 0 1 1 225 319" fill="none" stroke="#eab308" stroke-width="5"/>
+  <!-- Optic Nerve -->
+  <path d="M 332 246 L 420 278 L 412 302 L 322 268 Z" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+
+  <!-- Cornea bulge & Lens -->
+  <path d="M 145 174 Q 112 220 145 266" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+  <!-- Iris -->
+  <rect x="148" y="176" width="10" height="26" rx="4" fill="#334155"/>
+  <rect x="148" y="238" width="10" height="26" rx="4" fill="#334155"/>
+  <!-- Crystalline Lens -->
+  <ellipse cx="174" cy="220" rx="14" ry="38" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+
+  <!-- Focused light rays onto Retina -->
+  <line x1="174" y1="196" x2="340" y2="220" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="174" y1="244" x2="340" y2="220" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="340" cy="220" r="5" fill="#dc2626"/>
+
+  <!-- Labels for Eye -->
+  <line x1="174" y1="178" x2="152" y2="115" stroke="#64748b" stroke-width="1.2"/>
+  <text x="150" y="110" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">เลนส์ตา</text>
+
+  <line x1="278" y1="128" x2="298" y2="108" stroke="#64748b" stroke-width="1.2"/>
+  <text x="330" y="110" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#b45309">จอตา (Retina)</text>
+
+  <line x1="380" y1="286" x2="380" y2="335" stroke="#64748b" stroke-width="1.2"/>
+  <text x="372" y="352" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">เส้นประสาทตา</text>
+  <text x="372" y="370" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" fill="#475569">(ส่งสัญญาณไปสมอง)</text>
+
+  <!-- Right Panel: Rod & Cone Cells -->
+  <rect x="478" y="56" width="462" height="344" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="709" y="84" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15" font-weight="700" fill="#0369a1">เซลล์รับแสงบริเวณจอตา (Photoreceptor Cells)</text>
+
+  <!-- Rod Cell Box -->
+  <rect x="498" y="102" width="194" height="278" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="595" y="128" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15" font-weight="700" fill="#0f172a">เซลล์รูปแท่ง (Rod Cell)</text>
+  <!-- Rod SVG Shape -->
+  <g transform="translate(575, 146)">
+    <rect x="10" y="0" width="20" height="48" rx="4" fill="#334155"/>
+    <line x1="12" y1="10" x2="28" y2="10" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="12" y1="20" x2="28" y2="20" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="12" y1="30" x2="28" y2="30" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="17" y="48" width="6" height="10" fill="#64748b"/>
+    <ellipse cx="20" cy="70" rx="11" ry="14" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="20" cy="70" r="5" fill="#334155"/>
+    <path d="M 20 84 L 20 100 M 20 100 L 12 108 M 20 100 L 28 108" stroke="#475569" stroke-width="2" fill="none"/>
+  </g>
+  <text x="595" y="280" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" font-weight="700" fill="#334155">• รับรู้ความมืดและความสว่าง</text>
+  <text x="595" y="302" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#475569">• ทำงานได้ดีในที่มีแสงน้อย</text>
+  <text x="595" y="324" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#475569">• ไม่เกี่ยวข้องกับการเห็นสี</text>
+  <rect x="520" y="340" width="150" height="26" rx="6" fill="#e2e8f0"/>
+  <text x="595" y="357" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12" font-weight="700" fill="#1e293b">ภาพขาว-ดำ / เข้ม-จาง</text>
+
+  <!-- Cone Cells Box -->
+  <rect x="708" y="102" width="214" height="278" rx="10" fill="#f0f9ff" stroke="#7dd3fc"/>
+  <text x="815" y="128" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15" font-weight="700" fill="#0369a1">เซลล์รูปกรวย (Cone Cells)</text>
+
+  <!-- Blue Cone -->
+  <g transform="translate(724, 150)">
+    <polygon points="18,0 8,42 28,42" fill="#2563eb"/>
+    <ellipse cx="18" cy="58" rx="11" ry="13" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+    <path d="M 18 71 L 18 86 L 12 94 M 18 86 L 24 94" stroke="#1d4ed8" stroke-width="2" fill="none"/>
+    <text x="18" y="112" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">ไวแสงน้ำเงิน</text>
+  </g>
+  <!-- Green Cone -->
+  <g transform="translate(797, 150)">
+    <polygon points="18,0 8,42 28,42" fill="#16a34a"/>
+    <ellipse cx="18" cy="58" rx="11" ry="13" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+    <path d="M 18 71 L 18 86 L 12 94 M 18 86 L 24 94" stroke="#15803d" stroke-width="2" fill="none"/>
+    <text x="18" y="112" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#15803d">ไวแสงเขียว</text>
+  </g>
+  <!-- Red Cone -->
+  <g transform="translate(870, 150)">
+    <polygon points="18,0 8,42 28,42" fill="#dc2626"/>
+    <ellipse cx="18" cy="58" rx="11" ry="13" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+    <path d="M 18 71 L 18 86 L 12 94 M 18 86 L 24 94" stroke="#b91c1c" stroke-width="2" fill="none"/>
+    <text x="18" y="112" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">ไวแสงแดง</text>
+  </g>
+
+  <text x="815" y="286" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">• รับรู้สี 3 ชนิด (น้ำเงิน เขียว แดง)</text>
+  <text x="815" y="308" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#334155">• ทำงานได้ดีในที่แสงสว่างเพียงพอ</text>
+  <text x="815" y="330" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#334155">• ทำงานร่วมกันเพื่อแปลสีอื่น ๆ</text>
+  <rect x="728" y="344" width="174" height="24" rx="6" fill="#0284c7"/>
+  <text x="815" y="360" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">กระตุ้นร่วมกัน → สมองแปลผลสี</text>
+</svg>

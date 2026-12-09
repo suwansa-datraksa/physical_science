@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="100%" height="auto" role="img" aria-labelledby="title-add desc-add">
+  <title id="title-add">รูป 6.6 การผสมแสงสีปฐมภูมิ (Additive Color Mixing) และแสงสีเติมเต็ม</title>
+  <desc id="desc-add">แผนภาพวงกลมเวนน์แสดงการผสมแสงสีปฐมภูมิ แดง เขียว น้ำเงิน ได้แสงสีทุติยภูมิ เหลือง แดงม่วง น้ำเงินเขียว และแสงขาวตรงกลาง พร้อมตารางคู่แสงสีเติมเต็ม</desc>
+
+  <rect width="960" height="420" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Left Panel: RGB Additive Venn Diagram on Dark Background -->
+  <rect x="18" y="18" width="462" height="384" rx="12" fill="#0f172a"/>
+  <text x="249" y="46" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="16" font-weight="700" fill="#ffffff">รูป 6.6 การผสมแสงสีปฐมภูมิ (Additive Mixing)</text>
+
+  <!-- True additive overlap using SVG screen-like explicit regions -->
+  <!-- Base circles with mix-blend-mode: screen inside isolated group -->
+  <g style="isolation: isolate;">
+    <circle cx="249" cy="166" r="88" fill="#ff0000" style="mix-blend-mode: screen;"/>
+    <circle cx="196" cy="256" r="88" fill="#00ff00" style="mix-blend-mode: screen;"/>
+    <circle cx="302" cy="256" r="88" fill="#0000ff" style="mix-blend-mode: screen;"/>
+  </g>
+
+  <!-- Labels inside Venn Diagram -->
+  <text x="249" y="128" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="16" font-weight="800" fill="#ffffff">แดง (R)</text>
+  <text x="156" y="282" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="16" font-weight="800" fill="#0f172a">เขียว (G)</text>
+  <text x="342" y="282" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="16" font-weight="800" fill="#ffffff">น้ำเงิน (B)</text>
+
+  <text x="195" y="198" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="800" fill="#0f172a">เหลือง</text>
+  <text x="303" y="198" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="800" fill="#ffffff">แดงม่วง</text>
+  <text x="249" y="294" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13.5" font-weight="800" fill="#0f172a">น้ำเงินเขียว</text>
+  <text x="249" y="228" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="16" font-weight="800" fill="#0f172a">ขาว</text>
+
+  <text x="249" y="382" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12.5" fill="#cbd5e1">แสงสีปฐมภูมิ (แดง เขียว น้ำเงิน) ผสมกันในสัดส่วนเหมาะสม → แสงขาว</text>
+
+  <!-- Right Panel: Details & Complementary Colors -->
+  <rect x="496" y="18" width="446" height="384" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="719" y="48" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="16" font-weight="700" fill="#0f172a">สรุปหลักการผสมแสงสีและแสงสีเติมเต็ม</text>
+
+  <!-- Secondary Light Colors -->
+  <rect x="516" y="64" width="406" height="148" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="532" y="88" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#0369a1">1. การเกิดแสงสีทุติยภูมิ (กระตุ้นเซลล์รูปกรวย 2 ชนิดร่วมกัน)</text>
+
+  <circle cx="536" cy="116" r="10" fill="#ef4444"/><text x="552" y="121" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">+</text>
+  <circle cx="574" cy="116" r="10" fill="#22c55e"/><text x="590" y="121" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">=</text>
+  <circle cx="614" cy="116" r="10" fill="#facc15" stroke="#ca8a04"/>
+  <text x="632" y="121" font-family="Sarabun, sans-serif" font-size="13" fill="#334155">แสงสีเหลือง (Yellow) → กระตุ้นกรวยแดง + เขียว</text>
+
+  <circle cx="536" cy="152" r="10" fill="#ef4444"/><text x="552" y="157" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">+</text>
+  <circle cx="574" cy="152" r="10" fill="#2563eb"/><text x="590" y="157" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">=</text>
+  <circle cx="614" cy="152" r="10" fill="#e879f9" stroke="#a21caf"/>
+  <text x="632" y="157" font-family="Sarabun, sans-serif" font-size="13" fill="#334155">แสงสีแดงม่วง (Magenta) → กรวยแดง + น้ำเงิน</text>
+
+  <circle cx="536" cy="188" r="10" fill="#22c55e"/><text x="552" y="193" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">+</text>
+  <circle cx="574" cy="188" r="10" fill="#2563eb"/><text x="590" y="193" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">=</text>
+  <circle cx="614" cy="188" r="10" fill="#22d3ee" stroke="#0891b2"/>
+  <text x="632" y="193" font-family="Sarabun, sans-serif" font-size="13" fill="#334155">แสงสีน้ำเงินเขียว (Cyan) → กรวยเขียว + น้ำเงิน</text>
+
+  <!-- Complementary Light Pairs -->
+  <rect x="516" y="228" width="406" height="154" rx="10" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="532" y="252" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#0369a1">2. แสงสีเติมเต็ม (Complementary Colors of Light)</text>
+  <text x="532" y="272" font-family="Sarabun, sans-serif" font-size="12.5" fill="#475569">แสงสีคู่ใดเมื่อนำมาผสมกันในสัดส่วนเหมาะสมแล้วได้ "แสงขาว"</text>
+
+  <circle cx="540" cy="298" r="9" fill="#ef4444"/><text x="556" y="303" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">+</text>
+  <circle cx="576" cy="298" r="9" fill="#22d3ee" stroke="#0891b2"/><text x="592" y="303" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">=</text>
+  <circle cx="614" cy="298" r="9" fill="#ffffff" stroke="#64748b"/>
+  <text x="632" y="303" font-family="Sarabun, sans-serif" font-size="13" font-weight="600" fill="#0f172a">แสงสีแดง + แสงสีน้ำเงินเขียว = แสงขาว</text>
+
+  <circle cx="540" cy="330" r="9" fill="#22c55e"/><text x="556" y="335" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">+</text>
+  <circle cx="576" cy="330" r="9" fill="#e879f9" stroke="#a21caf"/><text x="592" y="335" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">=</text>
+  <circle cx="614" cy="330" r="9" fill="#ffffff" stroke="#64748b"/>
+  <text x="632" y="335" font-family="Sarabun, sans-serif" font-size="13" font-weight="600" fill="#0f172a">แสงสีเขียว + แสงสีแดงม่วง = แสงขาว</text>
+
+  <circle cx="540" cy="362" r="9" fill="#2563eb"/><text x="556" y="367" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">+</text>
+  <circle cx="576" cy="362" r="9" fill="#facc15" stroke="#ca8a04"/><text x="592" y="367" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">=</text>
+  <circle cx="614" cy="362" r="9" fill="#ffffff" stroke="#64748b"/>
+  <text x="632" y="367" font-family="Sarabun, sans-serif" font-size="13" font-weight="600" fill="#0f172a">แสงสีน้ำเงิน + แสงสีเหลือง = แสงขาว</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="100%" height="auto" role="img" aria-labelledby="title-sub desc-sub">
+  <title id="title-sub">รูป 6.8 การผสมสารสีปฐมภูมิ และ รูป 6.9 การสะท้อนแสงสีของวัตถุสารสีเหลืองและสารสีน้ำเงินเขียว</title>
+  <desc id="desc-sub">แผนภาพวงกลมเวนน์การผสมสารสีปฐมภูมิ เหลือง แดงม่วง น้ำเงินเขียว ได้สารสีทุติยภูมิ เขียว แดง น้ำเงิน และสีดำตรงกลาง พร้อมแผนภาพรังสีสะท้อนแสงของวัตถุสีเหลืองและสีน้ำเงินเขียว</desc>
+  <defs>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="440" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Left Panel: รูป 6.7 & 6.8 CMY Venn Diagram -->
+  <rect x="18" y="18" width="446" height="404" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="241" y="46" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">รูป 6.7–6.8 การผสมสารสีปฐมภูมิ (Subtractive Mixing)</text>
+
+  <!-- White paper stage -->
+  <g style="isolation: isolate;">
+    <circle cx="241" cy="162" r="82" fill="#ffff00" style="mix-blend-mode: multiply;"/>
+    <circle cx="192" cy="244" r="82" fill="#00ffff" style="mix-blend-mode: multiply;"/>
+    <circle cx="290" cy="244" r="82" fill="#ff00ff" style="mix-blend-mode: multiply;"/>
+  </g>
+  <!-- Subtle outlines for clarity -->
+  <circle cx="241" cy="162" r="82" fill="none" stroke="#eab308" stroke-width="1.2"/>
+  <circle cx="192" cy="244" r="82" fill="none" stroke="#06b6d4" stroke-width="1.2"/>
+  <circle cx="290" cy="244" r="82" fill="none" stroke="#d946ef" stroke-width="1.2"/>
+
+  <!-- Labels inside CMY diagram -->
+  <text x="241" y="124" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15" font-weight="800" fill="#0f172a">เหลือง (3)</text>
+  <text x="150" y="266" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="800" fill="#0f172a">น้ำเงินเขียว (2)</text>
+  <text x="332" y="266" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="800" fill="#ffffff">แดงม่วง (1)</text>
+
+  <text x="190" y="194" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="800" fill="#ffffff">เขียว</text>
+  <text x="292" y="194" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="800" fill="#ffffff">แดง</text>
+  <text x="241" y="280" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="800" fill="#ffffff">น้ำเงิน</text>
+  <text x="241" y="220" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="16" font-weight="800" fill="#ffffff">ดำ</text>
+
+  <!-- Complementary pigments box -->
+  <rect x="34" y="342" width="414" height="66" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="241" y="363" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0369a1">สารสีเติมเต็ม (Complementary Pigments → ผสมกันได้สีดำ)</text>
+  <text x="241" y="383" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12" fill="#334155">• สารสีเขียว + สารสีแดงม่วง = สีดำ   • สารสีน้ำเงิน + สารสีเหลือง = สีดำ</text>
+  <text x="241" y="400" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="12" fill="#334155">• สารสีแดง + สารสีน้ำเงินเขียว = สีดำ   • สารสีปฐมภูมิ 3 สี = สีดำ</text>
+
+  <!-- Right Panel: รูป 6.9 ก & ข + Mechanism -->
+  <rect x="480" y="18" width="462" height="404" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="711" y="46" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">รูป 6.9 การสะท้อนและดูดกลืนแสงสีของสารสี</text>
+
+  <!-- 6.9 ก. Yellow Object -->
+  <rect x="498" y="64" width="206" height="176" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="601" y="86" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#92400e">ก. วัตถุสีเหลือง (รับแสงขาว)</text>
+  <!-- Incident White -->
+  <line x1="534" y1="104" x2="594" y2="176" stroke="#334155" stroke-width="2.5" marker-end="url(#arr-s)"/>
+  <text x="526" y="110" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#334155">แสงขาว</text>
+  <!-- Reflected G & R -->
+  <line x1="598" y1="176" x2="646" y2="106" stroke="#16a34a" stroke-width="2.5"/>
+  <line x1="604" y1="176" x2="660" y2="108" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="650" y="100" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#15803d">แสงสีเขียว + แสงสีแดง</text>
+  <!-- Yellow block -->
+  <rect x="530" y="176" width="142" height="32" rx="4" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="601" y="197" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#0f172a">วัตถุสีเหลือง</text>
+  <text x="601" y="226" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" fill="#78350f">ดูดกลืนแสงสีน้ำเงินไว้</text>
+
+  <!-- 6.9 ข. Cyan Object -->
+  <rect x="718" y="64" width="206" height="176" rx="10" fill="#ecfeff" stroke="#a5f3fc"/>
+  <text x="821" y="86" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#155e75">ข. วัตถุสีน้ำเงินเขียว</text>
+  <!-- Incident White -->
+  <line x1="754" y1="104" x2="814" y2="176" stroke="#334155" stroke-width="2.5" marker-end="url(#arr-s)"/>
+  <text x="746" y="110" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#334155">แสงขาว</text>
+  <!-- Reflected G & B -->
+  <line x1="818" y1="176" x2="866" y2="106" stroke="#16a34a" stroke-width="2.5"/>
+  <line x1="824" y1="176" x2="880" y2="108" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="870" y="100" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">แสงสีเขียว + แสงสีน้ำเงิน</text>
+  <!-- Cyan block -->
+  <rect x="750" y="176" width="142" height="32" rx="4" fill="#06b6d4" stroke="#0891b2" stroke-width="1.5"/>
+  <text x="821" y="197" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#ffffff">วัตถุสีน้ำเงินเขียว</text>
+  <text x="821" y="226" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="11.5" fill="#164e63">ดูดกลืนแสงสีแดงไว้</text>
+
+  <!-- Explanation of mixing Yellow + Cyan = Green -->
+  <rect x="498" y="256" width="426" height="152" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="711" y="280" text-anchor="middle" font-family="Sarabun, sans-serif" font-size="14" font-weight="700" fill="#166534">เหตุใดผสมสารสีเหลือง + สารสีน้ำเงินเขียว จึงได้สารสีเขียว?</text>
+  <text x="514" y="306" font-family="Sarabun, sans-serif" font-size="12.5" fill="#1e293b">1. สารสีเหลือง: สะท้อน <tspan font-weight="700" fill="#dc2626">แดง</tspan> + <tspan font-weight="700" fill="#16a34a">เขียว</tspan> (ดูดกลืนแสงสีน้ำเงิน)</text>
+  <text x="514" y="330" font-family="Sarabun, sans-serif" font-size="12.5" fill="#1e293b">2. สารสีน้ำเงินเขียว: สะท้อน <tspan font-weight="700" fill="#2563eb">น้ำเงิน</tspan> + <tspan font-weight="700" fill="#16a34a">เขียว</tspan> (ดูดกลืนแสงสีแดง)</text>
+  <text x="514" y="356" font-family="Sarabun, sans-serif" font-size="12.5" fill="#1e293b">3. เมื่อผสมรวมกัน: สีน้ำเงินและสีแดงต่างถูกดูดกลืนไว้</text>
+  <text x="530" y="382" font-family="Sarabun, sans-serif" font-size="13" font-weight="700" fill="#15803d">→ จึงเหลือเพียง "แสงสีเขียว" ที่สะท้อนออกมาเข้าตา!</text>
+</svg>
